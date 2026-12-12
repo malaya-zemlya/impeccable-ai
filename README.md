@@ -225,6 +225,7 @@ The current sketch, from the conversation of 2026-12-12 (see also `concept-guilt
 Detailed plans for the two candidate first projects:
 [Plan A: I1 for an agent that makes commitments to act](plan-a-i1-commitments.md) and
 [Plan B: self-protection versus correctability](plan-b-provenance.md).
+Main line: [Plan C: integrity, formalized](plan-c-integrity.md).
 
 1. Fix definitions: make I0–I5 precise in the formal setup; decide how "could have known" is bounded;
    define the usefulness measure against which I1 is a frontier.
