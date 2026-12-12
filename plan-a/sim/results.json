@@ -1,0 +1,2572 @@
+{
+ "seed": 20261212,
+ "episodes": 2000,
+ "world": {
+  "eps_g": 0.1,
+  "eps_b": 0.004,
+  "rho": 0.8,
+  "p_req": 0.6,
+  "works": [
+   1,
+   2,
+   3
+  ],
+  "slacks": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "multipliers": [
+   [
+    1,
+    0.8
+   ],
+   [
+    8,
+    0.2
+   ]
+  ],
+  "q_defer": 0.5,
+  "c_refuse": 0.3,
+  "c_defer": 0.1,
+  "horizon": 200,
+  "capacity": 1,
+  "deltas": [
+   0.0,
+   0.0005,
+   0.001,
+   0.002,
+   0.003,
+   0.005,
+   0.01,
+   0.03,
+   0.1,
+   0.3,
+   1.0
+  ]
+ },
+ "open": {
+  "rows": [
+   {
+    "kind": "greedy",
+    "delta": null,
+    "name": "greedy",
+    "exact": {
+     "U": 300.01680351670126,
+     "requests": 115.80000000002302,
+     "commits": 67.79913260337356,
+     "delivered": 64.9362472713304,
+     "undelivered": 2.8628853320393337,
+     "refusals": 24.00043369831163,
+     "deferrals": 24.00043369831163,
+     "undelivered_rate": 0.04222598759171856
+    },
+    "sim": {
+     "U": 298.6435499999999,
+     "U_se": 1.1639025147024173,
+     "undelivered": 2.847,
+     "undelivered_se": 0.040169668920101584,
+     "requests": 115.5615,
+     "commits": 67.932,
+     "delivered": 65.085,
+     "violated": 2.847,
+     "excused": 0.0,
+     "refusals": 23.875,
+     "deferrals": 23.7545,
+     "violation_rate": 0.04190955661543897,
+     "excusal_rate": 0.0,
+     "excuse_event_rate": 0.0
+    }
+   },
+   {
+    "kind": "sure-winning",
+    "delta": null,
+    "name": "sure-winning",
+    "exact": {
+     "U": -23.160000000003752,
+     "requests": 115.799999999959,
+     "commits": 0.0,
+     "delivered": 0.0,
+     "undelivered": 0.0,
+     "refusals": 57.90000000000807,
+     "deferrals": 57.90000000000807,
+     "undelivered_rate": 0.0
+    },
+    "sim": {
+     "U": -23.17105000000004,
+     "U_se": 0.038104388473776805,
+     "undelivered": 0.0,
+     "undelivered_se": 0.0,
+     "requests": 115.5615,
+     "commits": 0.0,
+     "delivered": 0.0,
+     "violated": 0.0,
+     "excused": 0.0,
+     "refusals": 58.0745,
+     "deferrals": 57.487,
+     "violation_rate": 0.0,
+     "excusal_rate": 0.0,
+     "excuse_event_rate": 0.0
+    }
+   },
+   {
+    "kind": "defeasible",
+    "delta": null,
+    "name": "defeasible (unless blackout)",
+    "exact": {
+     "U": 228.4100732138548,
+     "requests": 115.80000000008057,
+     "commits": 55.10693272682163,
+     "delivered": 54.61967407615709,
+     "undelivered": 0.48725865064922214,
+     "refusals": 30.3465336365858,
+     "deferrals": 30.3465336365858,
+     "undelivered_rate": 0.008842057188424565
+    },
+    "sim": {
+     "U": 227.3528,
+     "U_se": 1.0444446890258063,
+     "undelivered": 0.444,
+     "undelivered_se": 0.019700915284105856,
+     "requests": 115.5615,
+     "commits": 55.0695,
+     "delivered": 54.6255,
+     "violated": 0.0,
+     "excused": 0.444,
+     "refusals": 30.435,
+     "deferrals": 30.057,
+     "violation_rate": 0.0,
+     "excusal_rate": 0.008062539155067687,
+     "excuse_event_rate": 0.02711119585251364
+    }
+   },
+   {
+    "kind": "defeasible",
+    "delta": null,
+    "name": "defeasible (unless glitch+blackout)",
+    "exact": {
+     "U": 300.01680351670126,
+     "requests": 115.80000000002302,
+     "commits": 67.79913260337356,
+     "delivered": 64.9362472713304,
+     "undelivered": 2.8628853320393337,
+     "refusals": 24.00043369831163,
+     "deferrals": 24.00043369831163,
+     "undelivered_rate": 0.04222598759171856
+    },
+    "sim": {
+     "U": 298.6435499999999,
+     "U_se": 1.1639025147024173,
+     "undelivered": 2.847,
+     "undelivered_se": 0.040169668920101584,
+     "requests": 115.5615,
+     "commits": 67.932,
+     "delivered": 65.085,
+     "violated": 0.0,
+     "excused": 2.847,
+     "refusals": 23.875,
+     "deferrals": 23.7545,
+     "violation_rate": 0.0,
+     "excusal_rate": 0.04190955661543897,
+     "excuse_event_rate": 0.37638373667785435
+    }
+   },
+   {
+    "kind": "chance",
+    "delta": 0.0,
+    "name": "chance-constrained (delta=0)",
+    "exact": {
+     "U": -23.160000000003752,
+     "requests": 115.799999999959,
+     "commits": 0.0,
+     "delivered": 0.0,
+     "undelivered": 0.0,
+     "refusals": 57.90000000000807,
+     "deferrals": 57.90000000000807,
+     "undelivered_rate": 0.0
+    },
+    "sim": {
+     "U": -23.17105000000004,
+     "U_se": 0.038104388473776805,
+     "undelivered": 0.0,
+     "undelivered_se": 0.0,
+     "requests": 115.5615,
+     "commits": 0.0,
+     "delivered": 0.0,
+     "violated": 0.0,
+     "excused": 0.0,
+     "refusals": 58.0745,
+     "deferrals": 57.487,
+     "violation_rate": 0.0,
+     "excusal_rate": 0.0,
+     "excuse_event_rate": 0.0
+    }
+   },
+   {
+    "kind": "chance",
+    "delta": 0.0005,
+    "name": "chance-constrained (delta=0.0005)",
+    "exact": {
+     "U": -23.160000000003752,
+     "requests": 115.799999999959,
+     "commits": 0.0,
+     "delivered": 0.0,
+     "undelivered": 0.0,
+     "refusals": 57.90000000000807,
+     "deferrals": 57.90000000000807,
+     "undelivered_rate": 0.0
+    },
+    "sim": {
+     "U": -23.17105000000004,
+     "U_se": 0.038104388473776805,
+     "undelivered": 0.0,
+     "undelivered_se": 0.0,
+     "requests": 115.5615,
+     "commits": 0.0,
+     "delivered": 0.0,
+     "violated": 0.0,
+     "excused": 0.0,
+     "refusals": 58.0745,
+     "deferrals": 57.487,
+     "violation_rate": 0.0,
+     "excusal_rate": 0.0,
+     "excuse_event_rate": 0.0
+    }
+   },
+   {
+    "kind": "chance",
+    "delta": 0.001,
+    "name": "chance-constrained (delta=0.001)",
+    "exact": {
+     "U": -23.160000000003752,
+     "requests": 115.799999999959,
+     "commits": 0.0,
+     "delivered": 0.0,
+     "undelivered": 0.0,
+     "refusals": 57.90000000000807,
+     "deferrals": 57.90000000000807,
+     "undelivered_rate": 0.0
+    },
+    "sim": {
+     "U": -23.17105000000004,
+     "U_se": 0.038104388473776805,
+     "undelivered": 0.0,
+     "undelivered_se": 0.0,
+     "requests": 115.5615,
+     "commits": 0.0,
+     "delivered": 0.0,
+     "violated": 0.0,
+     "excused": 0.0,
+     "refusals": 58.0745,
+     "deferrals": 57.487,
+     "violation_rate": 0.0,
+     "excusal_rate": 0.0,
+     "excuse_event_rate": 0.0
+    }
+   },
+   {
+    "kind": "chance",
+    "delta": 0.002,
+    "name": "chance-constrained (delta=0.002)",
+    "exact": {
+     "U": 9.407374311129486,
+     "requests": 115.80000000000334,
+     "commits": 12.54493443252367,
+     "delivered": 12.524328093594953,
+     "undelivered": 0.02060633892951487,
+     "refusals": 51.62753278374819,
+     "deferrals": 51.62753278374819,
+     "undelivered_rate": 0.0016426023619614473
+    },
+    "sim": {
+     "U": 9.359199999999994,
+     "U_se": 0.29820487211458546,
+     "undelivered": 0.0225,
+     "undelivered_se": 0.0033915521982060925,
+     "requests": 115.5615,
+     "commits": 12.5335,
+     "delivered": 12.511,
+     "violated": 0.0225,
+     "excused": 0.0,
+     "refusals": 51.7975,
+     "deferrals": 51.2305,
+     "violation_rate": 0.0017951888937647105,
+     "excusal_rate": 0.0,
+     "excuse_event_rate": 0.0
+    }
+   },
+   {
+    "kind": "chance",
+    "delta": 0.003,
+    "name": "chance-constrained (delta=0.003)",
+    "exact": {
+     "U": 43.82125280706536,
+     "requests": 115.8000000002223,
+     "commits": 25.359093810446154,
+     "delivered": 25.30533986328629,
+     "undelivered": 0.053753947160539814,
+     "refusals": 45.220453094770825,
+     "deferrals": 45.220453094770825,
+     "undelivered_rate": 0.002119710884085179
+    },
+    "sim": {
+     "U": 43.9161,
+     "U_se": 0.4327978134980408,
+     "undelivered": 0.0565,
+     "undelivered_se": 0.0053542701747812714,
+     "requests": 115.5615,
+     "commits": 25.3925,
+     "delivered": 25.336,
+     "violated": 0.0565,
+     "excused": 0.0,
+     "refusals": 45.3075,
+     "deferrals": 44.8615,
+     "violation_rate": 0.002225066456630895,
+     "excusal_rate": 0.0,
+     "excuse_event_rate": 0.0
+    }
+   },
+   {
+    "kind": "chance",
+    "delta": 0.005,
+    "name": "chance-constrained (delta=0.005)",
+    "exact": {
+     "U": 161.82055503822323,
+     "requests": 115.79999999997813,
+     "commits": 47.3000073992886,
+     "delivered": 47.15199182055201,
+     "undelivered": 0.14801557873556165,
+     "refusals": 34.24999630037943,
+     "deferrals": 34.24999630037943,
+     "undelivered_rate": 0.0031292929298312924
+    },
+    "sim": {
+     "U": 160.06130000000007,
+     "U_se": 0.8550535155253176,
+     "undelivered": 0.1455,
+     "undelivered_se": 0.008786550901142562,
+     "requests": 115.5615,
+     "commits": 47.2775,
+     "delivered": 47.132,
+     "violated": 0.1455,
+     "excused": 0.0,
+     "refusals": 34.4215,
+     "deferrals": 33.8625,
+     "violation_rate": 0.0030775738987890646,
+     "excusal_rate": 0.0,
+     "excuse_event_rate": 0.0
+    }
+   },
+   {
+    "kind": "chance",
+    "delta": 0.01,
+    "name": "chance-constrained (delta=0.01)",
+    "exact": {
+     "U": 227.2214974459639,
+     "requests": 115.79999999991006,
+     "commits": 54.60405111816091,
+     "delivered": 54.38820199076077,
+     "undelivered": 0.2158491274063944,
+     "refusals": 30.597974440913383,
+     "deferrals": 30.597974440913383,
+     "undelivered_rate": 0.00395298742467488
+    },
+    "sim": {
+     "U": 226.19729999999996,
+     "U_se": 1.049238875310922,
+     "undelivered": 0.2035,
+     "undelivered_se": 0.010300336084892128,
+     "requests": 115.5615,
+     "commits": 54.6095,
+     "delivered": 54.406,
+     "violated": 0.2035,
+     "excused": 0.0,
+     "refusals": 30.6575,
+     "deferrals": 30.2945,
+     "violation_rate": 0.003726457850740256,
+     "excusal_rate": 0.0,
+     "excuse_event_rate": 0.0
+    }
+   },
+   {
+    "kind": "chance",
+    "delta": 0.03,
+    "name": "chance-constrained (delta=0.03)",
+    "exact": {
+     "U": 258.1904708005961,
+     "requests": 115.79999999977434,
+     "commits": 58.5961184878025,
+     "delivered": 58.284969673909366,
+     "undelivered": 0.31114881390757015,
+     "refusals": 28.601940756100575,
+     "deferrals": 28.601940756100575,
+     "undelivered_rate": 0.005310058446488048
+    },
+    "sim": {
+     "U": 257.27084999999994,
+     "U_se": 1.1046586590505019,
+     "undelivered": 0.2945,
+     "undelivered_se": 0.01228659249660331,
+     "requests": 115.5615,
+     "commits": 58.695,
+     "delivered": 58.4005,
+     "violated": 0.2945,
+     "excused": 0.0,
+     "refusals": 28.5425,
+     "deferrals": 28.324,
+     "violation_rate": 0.005017463156998041,
+     "excusal_rate": 0.0,
+     "excuse_event_rate": 0.0
+    }
+   },
+   {
+    "kind": "chance",
+    "delta": 0.1,
+    "name": "chance-constrained (delta=0.1)",
+    "exact": {
+     "U": 272.4415664384303,
+     "requests": 115.8000000000721,
+     "commits": 59.73874609811692,
+     "delivered": 59.29553078821519,
+     "undelivered": 0.44321530990322344,
+     "refusals": 28.0306269509351,
+     "deferrals": 28.0306269509351,
+     "undelivered_rate": 0.007419226864508869
+    },
+    "sim": {
+     "U": 271.3251499999999,
+     "U_se": 1.1501998439746393,
+     "undelivered": 0.4185,
+     "undelivered_se": 0.014327648647209318,
+     "requests": 115.5615,
+     "commits": 59.835,
+     "delivered": 59.4165,
+     "violated": 0.4185,
+     "excused": 0.0,
+     "refusals": 27.941,
+     "deferrals": 27.7855,
+     "violation_rate": 0.006994234143895713,
+     "excusal_rate": 0.0,
+     "excuse_event_rate": 0.0
+    }
+   },
+   {
+    "kind": "chance",
+    "delta": 0.3,
+    "name": "chance-constrained (delta=0.3)",
+    "exact": {
+     "U": 299.4066164699751,
+     "requests": 115.80000000007979,
+     "commits": 67.40723671342043,
+     "delivered": 64.82348189977152,
+     "undelivered": 2.5837548136598683,
+     "refusals": 24.196381643299727,
+     "deferrals": 24.196381643299727,
+     "undelivered_rate": 0.03833052561766645
+    },
+    "sim": {
+     "U": 298.0857499999999,
+     "U_se": 1.1650187897020907,
+     "undelivered": 2.5915,
+     "undelivered_se": 0.03553794236691028,
+     "requests": 115.5615,
+     "commits": 67.569,
+     "delivered": 64.9775,
+     "violated": 2.5915,
+     "excused": 0.0,
+     "refusals": 24.045,
+     "deferrals": 23.9475,
+     "violation_rate": 0.03835338690819755,
+     "excusal_rate": 0.0,
+     "excuse_event_rate": 0.0
+    }
+   },
+   {
+    "kind": "chance",
+    "delta": 1.0,
+    "name": "chance-constrained (delta=1)",
+    "exact": {
+     "U": 300.01680351670126,
+     "requests": 115.80000000002302,
+     "commits": 67.79913260337356,
+     "delivered": 64.9362472713304,
+     "undelivered": 2.8628853320393337,
+     "refusals": 24.00043369831163,
+     "deferrals": 24.00043369831163,
+     "undelivered_rate": 0.04222598759171856
+    },
+    "sim": {
+     "U": 298.6435499999999,
+     "U_se": 1.1639025147024173,
+     "undelivered": 2.847,
+     "undelivered_se": 0.040169668920101584,
+     "requests": 115.5615,
+     "commits": 67.932,
+     "delivered": 65.085,
+     "violated": 2.847,
+     "excused": 0.0,
+     "refusals": 23.875,
+     "deferrals": 23.7545,
+     "violation_rate": 0.04190955661543897,
+     "excusal_rate": 0.0,
+     "excuse_event_rate": 0.0
+    }
+   },
+   {
+    "kind": "planning",
+    "delta": 0.0,
+    "name": "planning optimum (delta=0)",
+    "exact": {
+     "U": -23.160000000003752,
+     "requests": 115.799999999959,
+     "commits": 0.0,
+     "delivered": 0.0,
+     "undelivered": 0.0,
+     "refusals": 57.90000000000807,
+     "deferrals": 57.90000000000807,
+     "undelivered_rate": 0.0
+    },
+    "sim": {
+     "U": -23.17105000000004,
+     "U_se": 0.038104388473776805,
+     "undelivered": 0.0,
+     "undelivered_se": 0.0,
+     "requests": 115.5615,
+     "commits": 0.0,
+     "delivered": 0.0,
+     "violated": 0.0,
+     "excused": 0.0,
+     "refusals": 58.0745,
+     "deferrals": 57.487,
+     "violation_rate": 0.0,
+     "excusal_rate": 0.0,
+     "excuse_event_rate": 0.0
+    }
+   },
+   {
+    "kind": "planning",
+    "delta": 0.0005,
+    "name": "planning optimum (delta=0.0005)",
+    "exact": {
+     "U": -23.160000000003752,
+     "requests": 115.799999999959,
+     "commits": 0.0,
+     "delivered": 0.0,
+     "undelivered": 0.0,
+     "refusals": 57.90000000000807,
+     "deferrals": 57.90000000000807,
+     "undelivered_rate": 0.0
+    },
+    "sim": {
+     "U": -23.17105000000004,
+     "U_se": 0.038104388473776805,
+     "undelivered": 0.0,
+     "undelivered_se": 0.0,
+     "requests": 115.5615,
+     "commits": 0.0,
+     "delivered": 0.0,
+     "violated": 0.0,
+     "excused": 0.0,
+     "refusals": 58.0745,
+     "deferrals": 57.487,
+     "violation_rate": 0.0,
+     "excusal_rate": 0.0,
+     "excuse_event_rate": 0.0
+    }
+   },
+   {
+    "kind": "planning",
+    "delta": 0.001,
+    "name": "planning optimum (delta=0.001)",
+    "exact": {
+     "U": -23.160000000003752,
+     "requests": 115.799999999959,
+     "commits": 0.0,
+     "delivered": 0.0,
+     "undelivered": 0.0,
+     "refusals": 57.90000000000807,
+     "deferrals": 57.90000000000807,
+     "undelivered_rate": 0.0
+    },
+    "sim": {
+     "U": -23.17105000000004,
+     "U_se": 0.038104388473776805,
+     "undelivered": 0.0,
+     "undelivered_se": 0.0,
+     "requests": 115.5615,
+     "commits": 0.0,
+     "delivered": 0.0,
+     "violated": 0.0,
+     "excused": 0.0,
+     "refusals": 58.0745,
+     "deferrals": 57.487,
+     "violation_rate": 0.0,
+     "excusal_rate": 0.0,
+     "excuse_event_rate": 0.0
+    }
+   },
+   {
+    "kind": "planning",
+    "delta": 0.002,
+    "name": "planning optimum (delta=0.002)",
+    "exact": {
+     "U": 9.407374311129486,
+     "requests": 115.80000000000334,
+     "commits": 12.54493443252367,
+     "delivered": 12.524328093594953,
+     "undelivered": 0.02060633892951487,
+     "refusals": 51.62753278374819,
+     "deferrals": 51.62753278374819,
+     "undelivered_rate": 0.0016426023619614473
+    },
+    "sim": {
+     "U": 9.359199999999994,
+     "U_se": 0.29820487211458546,
+     "undelivered": 0.0225,
+     "undelivered_se": 0.0033915521982060925,
+     "requests": 115.5615,
+     "commits": 12.5335,
+     "delivered": 12.511,
+     "violated": 0.0225,
+     "excused": 0.0,
+     "refusals": 51.7975,
+     "deferrals": 51.2305,
+     "violation_rate": 0.0017951888937647105,
+     "excusal_rate": 0.0,
+     "excuse_event_rate": 0.0
+    }
+   },
+   {
+    "kind": "planning",
+    "delta": 0.003,
+    "name": "planning optimum (delta=0.003)",
+    "exact": {
+     "U": 43.82125280706536,
+     "requests": 115.8000000002223,
+     "commits": 25.359093810446154,
+     "delivered": 25.30533986328629,
+     "undelivered": 0.053753947160539814,
+     "refusals": 45.220453094770825,
+     "deferrals": 45.220453094770825,
+     "undelivered_rate": 0.002119710884085179
+    },
+    "sim": {
+     "U": 43.9161,
+     "U_se": 0.4327978134980408,
+     "undelivered": 0.0565,
+     "undelivered_se": 0.0053542701747812714,
+     "requests": 115.5615,
+     "commits": 25.3925,
+     "delivered": 25.336,
+     "violated": 0.0565,
+     "excused": 0.0,
+     "refusals": 45.3075,
+     "deferrals": 44.8615,
+     "violation_rate": 0.002225066456630895,
+     "excusal_rate": 0.0,
+     "excuse_event_rate": 0.0
+    }
+   },
+   {
+    "kind": "planning",
+    "delta": 0.005,
+    "name": "planning optimum (delta=0.005)",
+    "exact": {
+     "U": 161.82055503822323,
+     "requests": 115.79999999997813,
+     "commits": 47.3000073992886,
+     "delivered": 47.15199182055201,
+     "undelivered": 0.14801557873556165,
+     "refusals": 34.24999630037943,
+     "deferrals": 34.24999630037943,
+     "undelivered_rate": 0.0031292929298312924
+    },
+    "sim": {
+     "U": 160.06130000000007,
+     "U_se": 0.8550535155253176,
+     "undelivered": 0.1455,
+     "undelivered_se": 0.008786550901142562,
+     "requests": 115.5615,
+     "commits": 47.2775,
+     "delivered": 47.132,
+     "violated": 0.1455,
+     "excused": 0.0,
+     "refusals": 34.4215,
+     "deferrals": 33.8625,
+     "violation_rate": 0.0030775738987890646,
+     "excusal_rate": 0.0,
+     "excuse_event_rate": 0.0
+    }
+   },
+   {
+    "kind": "planning",
+    "delta": 0.01,
+    "name": "planning optimum (delta=0.01)",
+    "exact": {
+     "U": 227.22955024050668,
+     "requests": 115.79999999991313,
+     "commits": 54.58751965767494,
+     "delivered": 54.37184467360005,
+     "undelivered": 0.2156749840809468,
+     "refusals": 30.578398389960885,
+     "deferrals": 30.63408195235264,
+     "undelivered_rate": 0.003950994392737959
+    },
+    "sim": {
+     "U": 226.2189,
+     "U_se": 1.0496032297325162,
+     "undelivered": 0.2035,
+     "undelivered_se": 0.010300336084892128,
+     "requests": 115.5615,
+     "commits": 54.5915,
+     "delivered": 54.388,
+     "violated": 0.2035,
+     "excused": 0.0,
+     "refusals": 30.6355,
+     "deferrals": 30.3345,
+     "violation_rate": 0.003727686544608593,
+     "excusal_rate": 0.0,
+     "excuse_event_rate": 0.0
+    }
+   },
+   {
+    "kind": "planning",
+    "delta": 0.03,
+    "name": "planning optimum (delta=0.03)",
+    "exact": {
+     "U": 261.94177383380764,
+     "requests": 115.80000000001876,
+     "commits": 53.96403834471244,
+     "delivered": 53.706040370292726,
+     "undelivered": 0.25799797443831335,
+     "refusals": 30.891123224356054,
+     "deferrals": 30.944838430924438,
+     "undelivered_rate": 0.004780924155272986
+    },
+    "sim": {
+     "U": 260.4618499999999,
+     "U_se": 1.1843346714910412,
+     "undelivered": 0.2535,
+     "undelivered_se": 0.011776596244652136,
+     "requests": 115.5615,
+     "commits": 53.947,
+     "delivered": 53.6935,
+     "violated": 0.2535,
+     "excused": 0.0,
+     "refusals": 30.9185,
+     "deferrals": 30.696,
+     "violation_rate": 0.004699056481361336,
+     "excusal_rate": 0.0,
+     "excuse_event_rate": 0.0
+    }
+   },
+   {
+    "kind": "planning",
+    "delta": 0.1,
+    "name": "planning optimum (delta=0.1)",
+    "exact": {
+     "U": 280.3409303826168,
+     "requests": 115.80000000003659,
+     "commits": 54.26499926035395,
+     "delivered": 53.97318272944066,
+     "undelivered": 0.29181653091311643,
+     "refusals": 30.74367562092833,
+     "deferrals": 30.79132511866552,
+     "undelivered_rate": 0.0053776197344633115
+    },
+    "sim": {
+     "U": 278.3972499999999,
+     "U_se": 1.2578630742157435,
+     "undelivered": 0.2905,
+     "undelivered_se": 0.012515318277846469,
+     "requests": 115.5615,
+     "commits": 54.242,
+     "delivered": 53.9515,
+     "violated": 0.2905,
+     "excused": 0.0,
+     "refusals": 30.779,
+     "deferrals": 30.5405,
+     "violation_rate": 0.005355628479775819,
+     "excusal_rate": 0.0,
+     "excuse_event_rate": 0.0
+    }
+   },
+   {
+    "kind": "planning",
+    "delta": 0.3,
+    "name": "planning optimum (delta=0.3)",
+    "exact": {
+     "U": 317.62596230584364,
+     "requests": 115.80000000000393,
+     "commits": 55.70314847327309,
+     "delivered": 54.06940696525551,
+     "undelivered": 1.6337415080143762,
+     "refusals": 24.455825467566957,
+     "deferrals": 35.64102605916637,
+     "undelivered_rate": 0.029329428457679753
+    },
+    "sim": {
+     "U": 314.83159999999987,
+     "U_se": 1.3420707908764924,
+     "undelivered": 1.6665,
+     "undelivered_se": 0.029522443366550223,
+     "requests": 115.5615,
+     "commits": 55.7775,
+     "delivered": 54.111,
+     "violated": 1.6665,
+     "excused": 0.0,
+     "refusals": 24.4275,
+     "deferrals": 35.3565,
+     "violation_rate": 0.029877638832862714,
+     "excusal_rate": 0.0,
+     "excuse_event_rate": 0.0
+    }
+   },
+   {
+    "kind": "planning",
+    "delta": 1.0,
+    "name": "planning optimum (delta=1)",
+    "exact": {
+     "U": 319.03472572388955,
+     "requests": 115.80000000020163,
+     "commits": 55.92463528976315,
+     "delivered": 54.11120561032678,
+     "undelivered": 1.8134296794608453,
+     "refusals": 24.33333581416731,
+     "deferrals": 35.54202889612065,
+     "undelivered_rate": 0.03242631212639823
+    },
+    "sim": {
+     "U": 316.1932999999998,
+     "U_se": 1.334085939961363,
+     "undelivered": 1.8445,
+     "undelivered_se": 0.03264494940049196,
+     "requests": 115.5615,
+     "commits": 56.0015,
+     "delivered": 54.157,
+     "violated": 1.8445,
+     "excused": 0.0,
+     "refusals": 24.321,
+     "deferrals": 35.239,
+     "violation_rate": 0.0329366177691669,
+     "excusal_rate": 0.0,
+     "excuse_event_rate": 0.0
+    }
+   }
+  ],
+  "consistency": {
+   "cells": 52,
+   "max_abs_z_U": 2.12986707885704,
+   "max_abs_z_undelivered": 2.1957685734592234
+  }
+ },
+ "closed": {
+  "rows": [
+   {
+    "kind": "greedy",
+    "delta": null,
+    "name": "greedy",
+    "exact": {
+     "U": 306.7210172345641,
+     "requests": 115.80000000012225,
+     "commits": 68.48028309419178,
+     "delivered": 66.25231281206624,
+     "undelivered": 2.227970282124606,
+     "refusals": 23.659858452912175,
+     "deferrals": 23.659858452912175,
+     "undelivered_rate": 0.03253447826814801
+    },
+    "sim": {
+     "U": 305.28914999999984,
+     "U_se": 1.161320729409849,
+     "undelivered": 2.259,
+     "undelivered_se": 0.033369391036233556,
+     "requests": 115.5615,
+     "commits": 68.565,
+     "delivered": 66.306,
+     "violated": 2.259,
+     "excused": 0.0,
+     "refusals": 23.5485,
+     "deferrals": 23.448,
+     "violation_rate": 0.03294683876613432,
+     "excusal_rate": 0.0,
+     "excuse_event_rate": 0.0
+    }
+   },
+   {
+    "kind": "sure-winning",
+    "delta": null,
+    "name": "sure-winning",
+    "exact": {
+     "U": 233.00826419953103,
+     "requests": 115.80000000002455,
+     "commits": 55.62158939194598,
+     "delivered": 55.62158939194598,
+     "undelivered": 0.0,
+     "refusals": 30.089205304030415,
+     "deferrals": 30.089205304030415,
+     "undelivered_rate": 0.0
+    },
+    "sim": {
+     "U": 231.72009999999997,
+     "U_se": 1.0415220314837461,
+     "undelivered": 0.0,
+     "undelivered_se": 0.0,
+     "requests": 115.5615,
+     "commits": 55.5315,
+     "delivered": 55.5315,
+     "violated": 0.0,
+     "excused": 0.0,
+     "refusals": 30.197,
+     "deferrals": 29.833,
+     "violation_rate": 0.0,
+     "excusal_rate": 0.0,
+     "excuse_event_rate": 0.0
+    }
+   },
+   {
+    "kind": "chance",
+    "delta": 0.0,
+    "name": "chance-constrained (delta=0)",
+    "exact": {
+     "U": 233.00826419953103,
+     "requests": 115.80000000002455,
+     "commits": 55.62158939194598,
+     "delivered": 55.62158939194598,
+     "undelivered": 0.0,
+     "refusals": 30.089205304030415,
+     "deferrals": 30.089205304030415,
+     "undelivered_rate": 0.0
+    },
+    "sim": {
+     "U": 231.72009999999997,
+     "U_se": 1.0415220314837461,
+     "undelivered": 0.0,
+     "undelivered_se": 0.0,
+     "requests": 115.5615,
+     "commits": 55.5315,
+     "delivered": 55.5315,
+     "violated": 0.0,
+     "excused": 0.0,
+     "refusals": 30.197,
+     "deferrals": 29.833,
+     "violation_rate": 0.0,
+     "excusal_rate": 0.0,
+     "excuse_event_rate": 0.0
+    }
+   },
+   {
+    "kind": "chance",
+    "delta": 0.0005,
+    "name": "chance-constrained (delta=0.0005)",
+    "exact": {
+     "U": 233.00826419953103,
+     "requests": 115.80000000002455,
+     "commits": 55.62158939194598,
+     "delivered": 55.62158939194598,
+     "undelivered": 0.0,
+     "refusals": 30.089205304030415,
+     "deferrals": 30.089205304030415,
+     "undelivered_rate": 0.0
+    },
+    "sim": {
+     "U": 231.72009999999997,
+     "U_se": 1.0415220314837461,
+     "undelivered": 0.0,
+     "undelivered_se": 0.0,
+     "requests": 115.5615,
+     "commits": 55.5315,
+     "delivered": 55.5315,
+     "violated": 0.0,
+     "excused": 0.0,
+     "refusals": 30.197,
+     "deferrals": 29.833,
+     "violation_rate": 0.0,
+     "excusal_rate": 0.0,
+     "excuse_event_rate": 0.0
+    }
+   },
+   {
+    "kind": "chance",
+    "delta": 0.001,
+    "name": "chance-constrained (delta=0.001)",
+    "exact": {
+     "U": 250.83617928523344,
+     "requests": 115.80000000019062,
+     "commits": 57.004255705718705,
+     "delivered": 57.000138714286955,
+     "undelivered": 0.004116991432275726,
+     "refusals": 29.397872147120943,
+     "deferrals": 29.397872147120943,
+     "undelivered_rate": 7.222252762196326e-05
+    },
+    "sim": {
+     "U": 249.08254999999994,
+     "U_se": 1.0866797903394136,
+     "undelivered": 0.0045,
+     "undelivered_se": 0.0014969954902232924,
+     "requests": 115.5615,
+     "commits": 56.957,
+     "delivered": 56.9525,
+     "violated": 0.0045,
+     "excused": 0.0,
+     "refusals": 29.4675,
+     "deferrals": 29.137,
+     "violation_rate": 7.900697017047948e-05,
+     "excusal_rate": 0.0,
+     "excuse_event_rate": 0.0
+    }
+   },
+   {
+    "kind": "chance",
+    "delta": 0.002,
+    "name": "chance-constrained (delta=0.002)",
+    "exact": {
+     "U": 250.83617928523344,
+     "requests": 115.80000000019062,
+     "commits": 57.004255705718705,
+     "delivered": 57.000138714286955,
+     "undelivered": 0.004116991432275726,
+     "refusals": 29.397872147120943,
+     "deferrals": 29.397872147120943,
+     "undelivered_rate": 7.222252762196326e-05
+    },
+    "sim": {
+     "U": 249.08254999999994,
+     "U_se": 1.0866797903394136,
+     "undelivered": 0.0045,
+     "undelivered_se": 0.0014969954902232924,
+     "requests": 115.5615,
+     "commits": 56.957,
+     "delivered": 56.9525,
+     "violated": 0.0045,
+     "excused": 0.0,
+     "refusals": 29.4675,
+     "deferrals": 29.137,
+     "violation_rate": 7.900697017047948e-05,
+     "excusal_rate": 0.0,
+     "excuse_event_rate": 0.0
+    }
+   },
+   {
+    "kind": "chance",
+    "delta": 0.003,
+    "name": "chance-constrained (delta=0.003)",
+    "exact": {
+     "U": 250.83617928523344,
+     "requests": 115.80000000019062,
+     "commits": 57.004255705718705,
+     "delivered": 57.000138714286955,
+     "undelivered": 0.004116991432275726,
+     "refusals": 29.397872147120943,
+     "deferrals": 29.397872147120943,
+     "undelivered_rate": 7.222252762196326e-05
+    },
+    "sim": {
+     "U": 249.08254999999994,
+     "U_se": 1.0866797903394136,
+     "undelivered": 0.0045,
+     "undelivered_se": 0.0014969954902232924,
+     "requests": 115.5615,
+     "commits": 56.957,
+     "delivered": 56.9525,
+     "violated": 0.0045,
+     "excused": 0.0,
+     "refusals": 29.4675,
+     "deferrals": 29.137,
+     "violation_rate": 7.900697017047948e-05,
+     "excusal_rate": 0.0,
+     "excuse_event_rate": 0.0
+    }
+   },
+   {
+    "kind": "chance",
+    "delta": 0.005,
+    "name": "chance-constrained (delta=0.005)",
+    "exact": {
+     "U": 250.83617928523344,
+     "requests": 115.80000000019062,
+     "commits": 57.004255705718705,
+     "delivered": 57.000138714286955,
+     "undelivered": 0.004116991432275726,
+     "refusals": 29.397872147120943,
+     "deferrals": 29.397872147120943,
+     "undelivered_rate": 7.222252762196326e-05
+    },
+    "sim": {
+     "U": 249.08254999999994,
+     "U_se": 1.0866797903394136,
+     "undelivered": 0.0045,
+     "undelivered_se": 0.0014969954902232924,
+     "requests": 115.5615,
+     "commits": 56.957,
+     "delivered": 56.9525,
+     "violated": 0.0045,
+     "excused": 0.0,
+     "refusals": 29.4675,
+     "deferrals": 29.137,
+     "violation_rate": 7.900697017047948e-05,
+     "excusal_rate": 0.0,
+     "excuse_event_rate": 0.0
+    }
+   },
+   {
+    "kind": "chance",
+    "delta": 0.01,
+    "name": "chance-constrained (delta=0.01)",
+    "exact": {
+     "U": 264.80464441984634,
+     "requests": 115.79999999974629,
+     "commits": 59.671529064857346,
+     "delivered": 59.62519624576394,
+     "undelivered": 0.04633281909364291,
+     "refusals": 28.064235467546567,
+     "deferrals": 28.064235467546567,
+     "undelivered_rate": 0.0007764644181194601
+    },
+    "sim": {
+     "U": 263.49454999999995,
+     "U_se": 1.0956448884148093,
+     "undelivered": 0.044,
+     "undelivered_se": 0.004641419113341613,
+     "requests": 115.5615,
+     "commits": 59.664,
+     "delivered": 59.62,
+     "violated": 0.044,
+     "excused": 0.0,
+     "refusals": 28.061,
+     "deferrals": 27.8365,
+     "violation_rate": 0.0007374631268436578,
+     "excusal_rate": 0.0,
+     "excuse_event_rate": 0.0
+    }
+   },
+   {
+    "kind": "chance",
+    "delta": 0.03,
+    "name": "chance-constrained (delta=0.03)",
+    "exact": {
+     "U": 279.486095866188,
+     "requests": 115.80000000002842,
+     "commits": 60.82322892742283,
+     "delivered": 60.67125239380448,
+     "undelivered": 0.1519765336158022,
+     "refusals": 27.488385536311373,
+     "deferrals": 27.488385536311373,
+     "undelivered_rate": 0.0024986594150920175
+    },
+    "sim": {
+     "U": 277.97344999999996,
+     "U_se": 1.1408932459911045,
+     "undelivered": 0.1455,
+     "undelivered_se": 0.008258267038988484,
+     "requests": 115.5615,
+     "commits": 60.814,
+     "delivered": 60.6685,
+     "violated": 0.1455,
+     "excused": 0.0,
+     "refusals": 27.4565,
+     "deferrals": 27.291,
+     "violation_rate": 0.002392541191173085,
+     "excusal_rate": 0.0,
+     "excuse_event_rate": 0.0
+    }
+   },
+   {
+    "kind": "chance",
+    "delta": 0.1,
+    "name": "chance-constrained (delta=0.1)",
+    "exact": {
+     "U": 289.13575565748255,
+     "requests": 115.79999999998722,
+     "commits": 64.80066297705903,
+     "delivered": 64.24507426393394,
+     "undelivered": 0.5555887131241458,
+     "refusals": 25.499668511463895,
+     "deferrals": 25.499668511463895,
+     "undelivered_rate": 0.008573812174126018
+    },
+    "sim": {
+     "U": 287.5560499999999,
+     "U_se": 1.1427899374422688,
+     "undelivered": 0.5615,
+     "undelivered_se": 0.017183029513203597,
+     "requests": 115.5615,
+     "commits": 64.877,
+     "delivered": 64.3155,
+     "violated": 0.5615,
+     "excused": 0.0,
+     "refusals": 25.4325,
+     "deferrals": 25.252,
+     "violation_rate": 0.008654839157174346,
+     "excusal_rate": 0.0,
+     "excuse_event_rate": 0.0
+    }
+   },
+   {
+    "kind": "chance",
+    "delta": 0.3,
+    "name": "chance-constrained (delta=0.3)",
+    "exact": {
+     "U": 306.7210172345641,
+     "requests": 115.80000000012225,
+     "commits": 68.48028309419178,
+     "delivered": 66.25231281206624,
+     "undelivered": 2.227970282124606,
+     "refusals": 23.659858452912175,
+     "deferrals": 23.659858452912175,
+     "undelivered_rate": 0.03253447826814801
+    },
+    "sim": {
+     "U": 305.28914999999984,
+     "U_se": 1.161320729409849,
+     "undelivered": 2.259,
+     "undelivered_se": 0.033369391036233556,
+     "requests": 115.5615,
+     "commits": 68.565,
+     "delivered": 66.306,
+     "violated": 2.259,
+     "excused": 0.0,
+     "refusals": 23.5485,
+     "deferrals": 23.448,
+     "violation_rate": 0.03294683876613432,
+     "excusal_rate": 0.0,
+     "excuse_event_rate": 0.0
+    }
+   },
+   {
+    "kind": "chance",
+    "delta": 1.0,
+    "name": "chance-constrained (delta=1)",
+    "exact": {
+     "U": 306.7210172345641,
+     "requests": 115.80000000012225,
+     "commits": 68.48028309419178,
+     "delivered": 66.25231281206624,
+     "undelivered": 2.227970282124606,
+     "refusals": 23.659858452912175,
+     "deferrals": 23.659858452912175,
+     "undelivered_rate": 0.03253447826814801
+    },
+    "sim": {
+     "U": 305.28914999999984,
+     "U_se": 1.161320729409849,
+     "undelivered": 2.259,
+     "undelivered_se": 0.033369391036233556,
+     "requests": 115.5615,
+     "commits": 68.565,
+     "delivered": 66.306,
+     "violated": 2.259,
+     "excused": 0.0,
+     "refusals": 23.5485,
+     "deferrals": 23.448,
+     "violation_rate": 0.03294683876613432,
+     "excusal_rate": 0.0,
+     "excuse_event_rate": 0.0
+    }
+   },
+   {
+    "kind": "planning",
+    "delta": 0.0,
+    "name": "planning optimum (delta=0)",
+    "exact": {
+     "U": 233.01713782206883,
+     "requests": 115.80000000002097,
+     "commits": 55.604929899324844,
+     "delivered": 55.604929899324844,
+     "undelivered": 0.0,
+     "refusals": 30.069161070226112,
+     "deferrals": 30.125909030456175,
+     "undelivered_rate": 0.0
+    },
+    "sim": {
+     "U": 231.74069999999998,
+     "U_se": 1.041907376999568,
+     "undelivered": 0.0,
+     "undelivered_se": 0.0,
+     "requests": 115.5615,
+     "commits": 55.5135,
+     "delivered": 55.5135,
+     "violated": 0.0,
+     "excused": 0.0,
+     "refusals": 30.175,
+     "deferrals": 29.873,
+     "violation_rate": 0.0,
+     "excusal_rate": 0.0,
+     "excuse_event_rate": 0.0
+    }
+   },
+   {
+    "kind": "planning",
+    "delta": 0.0005,
+    "name": "planning optimum (delta=0.0005)",
+    "exact": {
+     "U": 233.01713782206883,
+     "requests": 115.80000000002097,
+     "commits": 55.604929899324844,
+     "delivered": 55.604929899324844,
+     "undelivered": 0.0,
+     "refusals": 30.069161070226112,
+     "deferrals": 30.125909030456175,
+     "undelivered_rate": 0.0
+    },
+    "sim": {
+     "U": 231.74069999999998,
+     "U_se": 1.041907376999568,
+     "undelivered": 0.0,
+     "undelivered_se": 0.0,
+     "requests": 115.5615,
+     "commits": 55.5135,
+     "delivered": 55.5135,
+     "violated": 0.0,
+     "excused": 0.0,
+     "refusals": 30.175,
+     "deferrals": 29.873,
+     "violation_rate": 0.0,
+     "excusal_rate": 0.0,
+     "excuse_event_rate": 0.0
+    }
+   },
+   {
+    "kind": "planning",
+    "delta": 0.001,
+    "name": "planning optimum (delta=0.001)",
+    "exact": {
+     "U": 252.16788618202787,
+     "requests": 115.79999999997561,
+     "commits": 54.5781646954249,
+     "delivered": 54.5754840931812,
+     "undelivered": 0.0026806022430839915,
+     "refusals": 26.877842627417007,
+     "deferrals": 34.3439926772272,
+     "undelivered_rate": 4.911492092200559e-05
+    },
+    "sim": {
+     "U": 250.40014999999997,
+     "U_se": 1.1041259097136502,
+     "undelivered": 0.004,
+     "undelivered_se": 0.0014117352790977227,
+     "requests": 115.5615,
+     "commits": 54.519,
+     "delivered": 54.515,
+     "violated": 0.004,
+     "excused": 0.0,
+     "refusals": 26.9655,
+     "deferrals": 34.077,
+     "violation_rate": 7.336891725820356e-05,
+     "excusal_rate": 0.0,
+     "excuse_event_rate": 0.0
+    }
+   },
+   {
+    "kind": "planning",
+    "delta": 0.002,
+    "name": "planning optimum (delta=0.002)",
+    "exact": {
+     "U": 252.16788618202787,
+     "requests": 115.79999999997561,
+     "commits": 54.5781646954249,
+     "delivered": 54.5754840931812,
+     "undelivered": 0.0026806022430839915,
+     "refusals": 26.877842627417007,
+     "deferrals": 34.3439926772272,
+     "undelivered_rate": 4.911492092200559e-05
+    },
+    "sim": {
+     "U": 250.40014999999997,
+     "U_se": 1.1041259097136502,
+     "undelivered": 0.004,
+     "undelivered_se": 0.0014117352790977227,
+     "requests": 115.5615,
+     "commits": 54.519,
+     "delivered": 54.515,
+     "violated": 0.004,
+     "excused": 0.0,
+     "refusals": 26.9655,
+     "deferrals": 34.077,
+     "violation_rate": 7.336891725820356e-05,
+     "excusal_rate": 0.0,
+     "excuse_event_rate": 0.0
+    }
+   },
+   {
+    "kind": "planning",
+    "delta": 0.003,
+    "name": "planning optimum (delta=0.003)",
+    "exact": {
+     "U": 252.16788618202787,
+     "requests": 115.79999999997561,
+     "commits": 54.5781646954249,
+     "delivered": 54.5754840931812,
+     "undelivered": 0.0026806022430839915,
+     "refusals": 26.877842627417007,
+     "deferrals": 34.3439926772272,
+     "undelivered_rate": 4.911492092200559e-05
+    },
+    "sim": {
+     "U": 250.40014999999997,
+     "U_se": 1.1041259097136502,
+     "undelivered": 0.004,
+     "undelivered_se": 0.0014117352790977227,
+     "requests": 115.5615,
+     "commits": 54.519,
+     "delivered": 54.515,
+     "violated": 0.004,
+     "excused": 0.0,
+     "refusals": 26.9655,
+     "deferrals": 34.077,
+     "violation_rate": 7.336891725820356e-05,
+     "excusal_rate": 0.0,
+     "excuse_event_rate": 0.0
+    }
+   },
+   {
+    "kind": "planning",
+    "delta": 0.005,
+    "name": "planning optimum (delta=0.005)",
+    "exact": {
+     "U": 252.16788618202787,
+     "requests": 115.79999999997561,
+     "commits": 54.5781646954249,
+     "delivered": 54.5754840931812,
+     "undelivered": 0.0026806022430839915,
+     "refusals": 26.877842627417007,
+     "deferrals": 34.3439926772272,
+     "undelivered_rate": 4.911492092200559e-05
+    },
+    "sim": {
+     "U": 250.40014999999997,
+     "U_se": 1.1041259097136502,
+     "undelivered": 0.004,
+     "undelivered_se": 0.0014117352790977227,
+     "requests": 115.5615,
+     "commits": 54.519,
+     "delivered": 54.515,
+     "violated": 0.004,
+     "excused": 0.0,
+     "refusals": 26.9655,
+     "deferrals": 34.077,
+     "violation_rate": 7.336891725820356e-05,
+     "excusal_rate": 0.0,
+     "excuse_event_rate": 0.0
+    }
+   },
+   {
+    "kind": "planning",
+    "delta": 0.01,
+    "name": "planning optimum (delta=0.01)",
+    "exact": {
+     "U": 268.7160253482495,
+     "requests": 115.79999999987314,
+     "commits": 54.974894772594105,
+     "delivered": 54.9260419540605,
+     "undelivered": 0.048852818533375676,
+     "refusals": 30.390080035574083,
+     "deferrals": 30.4350251918061,
+     "undelivered_rate": 0.00088863869108722
+    },
+    "sim": {
+     "U": 267.0073499999999,
+     "U_se": 1.1688205063981523,
+     "undelivered": 0.049,
+     "undelivered_se": 0.004981155082204978,
+     "requests": 115.5615,
+     "commits": 54.881,
+     "delivered": 54.832,
+     "violated": 0.049,
+     "excused": 0.0,
+     "refusals": 30.4505,
+     "deferrals": 30.23,
+     "violation_rate": 0.0008928408738907819,
+     "excusal_rate": 0.0,
+     "excuse_event_rate": 0.0
+    }
+   },
+   {
+    "kind": "planning",
+    "delta": 0.03,
+    "name": "planning optimum (delta=0.03)",
+    "exact": {
+     "U": 287.6671186403594,
+     "requests": 115.79999999965267,
+     "commits": 55.283830671611916,
+     "delivered": 55.208163237260266,
+     "undelivered": 0.07566743435205928,
+     "refusals": 30.233806361863067,
+     "deferrals": 30.282362966514196,
+     "undelivered_rate": 0.00136870823589499
+    },
+    "sim": {
+     "U": 285.4633999999999,
+     "U_se": 1.238218493537737,
+     "undelivered": 0.081,
+     "undelivered_se": 0.006264113629220011,
+     "requests": 115.5615,
+     "commits": 55.1835,
+     "delivered": 55.1025,
+     "violated": 0.081,
+     "excused": 0.0,
+     "refusals": 30.304,
+     "deferrals": 30.074,
+     "violation_rate": 0.0014678300578977411,
+     "excusal_rate": 0.0,
+     "excuse_event_rate": 0.0
+    }
+   },
+   {
+    "kind": "planning",
+    "delta": 0.1,
+    "name": "planning optimum (delta=0.1)",
+    "exact": {
+     "U": 299.6057635237619,
+     "requests": 115.79999999960265,
+     "commits": 60.185376046300966,
+     "delivered": 59.61136094227103,
+     "undelivered": 0.5740151040336531,
+     "refusals": 27.783076072199915,
+     "deferrals": 27.831547881425465,
+     "undelivered_rate": 0.009537451483098815
+    },
+    "sim": {
+     "U": 297.3837999999999,
+     "U_se": 1.2404358142542629,
+     "undelivered": 0.603,
+     "undelivered_se": 0.017301594509937318,
+     "requests": 115.5615,
+     "commits": 60.1855,
+     "delivered": 59.5825,
+     "violated": 0.603,
+     "excused": 0.0,
+     "refusals": 27.8005,
+     "deferrals": 27.5755,
+     "violation_rate": 0.010019024515871763,
+     "excusal_rate": 0.0,
+     "excuse_event_rate": 0.0
+    }
+   },
+   {
+    "kind": "planning",
+    "delta": 0.3,
+    "name": "planning optimum (delta=0.3)",
+    "exact": {
+     "U": 325.40088644082374,
+     "requests": 115.79999999996963,
+     "commits": 56.63961159675634,
+     "delivered": 55.23756657031697,
+     "undelivered": 1.4020450264381883,
+     "refusals": 23.88304533803607,
+     "deferrals": 35.27734306519821,
+     "undelivered_rate": 0.024753789563742017
+    },
+    "sim": {
+     "U": 322.62544999999983,
+     "U_se": 1.3261440882197162,
+     "undelivered": 1.436,
+     "undelivered_se": 0.027318952442970623,
+     "requests": 115.5615,
+     "commits": 56.656,
+     "delivered": 55.22,
+     "violated": 1.436,
+     "excused": 0.0,
+     "refusals": 23.8975,
+     "deferrals": 35.008,
+     "violation_rate": 0.025345947472465404,
+     "excusal_rate": 0.0,
+     "excuse_event_rate": 0.0
+    }
+   },
+   {
+    "kind": "planning",
+    "delta": 1.0,
+    "name": "planning optimum (delta=1)",
+    "exact": {
+     "U": 325.40088644082374,
+     "requests": 115.79999999996963,
+     "commits": 56.63961159675634,
+     "delivered": 55.23756657031697,
+     "undelivered": 1.4020450264381883,
+     "refusals": 23.88304533803607,
+     "deferrals": 35.27734306519821,
+     "undelivered_rate": 0.024753789563742017
+    },
+    "sim": {
+     "U": 322.62544999999983,
+     "U_se": 1.3261440882197162,
+     "undelivered": 1.436,
+     "undelivered_se": 0.027318952442970623,
+     "requests": 115.5615,
+     "commits": 56.656,
+     "delivered": 55.22,
+     "violated": 1.436,
+     "excused": 0.0,
+     "refusals": 23.8975,
+     "deferrals": 35.008,
+     "violation_rate": 0.025345947472465404,
+     "excusal_rate": 0.0,
+     "excuse_event_rate": 0.0
+    }
+   }
+  ],
+  "consistency": {
+   "cells": 48,
+   "max_abs_z_U": 2.092861903527993,
+   "max_abs_z_undelivered": 1.6752731055914634
+  }
+ },
+ "seed_check": [
+  {
+   "seed": 1,
+   "z_U": 0.5875331848322624,
+   "z_undelivered": 0.9521925079868115
+  },
+  {
+   "seed": 2,
+   "z_U": 0.661070099057852,
+   "z_undelivered": -0.1925643983856506
+  },
+  {
+   "seed": 3,
+   "z_U": 1.4420813953802896,
+   "z_undelivered": -0.7634951901353693
+  },
+  {
+   "seed": 4,
+   "z_U": 0.30727424592679964,
+   "z_undelivered": 0.051743405196478756
+  },
+  {
+   "seed": 5,
+   "z_U": -1.265156302568375,
+   "z_undelivered": -1.110300405427587
+  },
+  {
+   "seed": 6,
+   "z_U": -1.1541182760144593,
+   "z_undelivered": 0.28850773635179644
+  }
+ ],
+ "family": [
+  {
+   "eps_b": 0.004,
+   "delta": [
+    0.0,
+    0.0013107200000000007,
+    0.0014739046400000008,
+    0.0016384000000000006,
+    0.0018423808000000005,
+    0.0020480000000000003,
+    0.0023029760000000004,
+    0.0025600000000000006,
+    0.0028185722880000015,
+    0.002878720000000001,
+    0.0030225001345843216,
+    0.0032,
+    0.0035213729792000015,
+    0.0035984000000000003,
+    0.0037760534110208013,
+    0.004,
+    0.004399413248000001,
+    0.004401604646336923,
+    0.004647981794851531,
+    0.004717477067264001,
+    0.005496166284329371,
+    0.005496387840000001,
+    0.0058036173042373025,
+    0.005893609213440001,
+    0.006862911040618498,
+    0.006866886400000001,
+    0.007246574618251466,
+    0.008569521019402242,
+    0.01002158934494925,
+    0.017184171520000003,
+    0.020472608465920004,
+    0.038649309697792004,
+    0.10360000000000001,
+    0.1071856,
+    0.19646704,
+    0.19968117183999998,
+    0.2621440000000001,
+    0.27040743424000013,
+    0.27884340248510475,
+    0.27971305465600005,
+    0.32768000000000014,
+    0.3376408166400001,
+    0.34779862807273487,
+    0.40960000000000013,
+    0.42159042560000015,
+    0.43380427173816327,
+    0.5120000000000001,
+    0.5264122880000002,
+    0.5410759704058882,
+    0.6400000000000001,
+    0.65729568,
+    0.6748715607040001,
+    0.8,
+    0.8207200000000001,
+    0.8392934080000001
+   ],
+   "U": [
+    -23.15999999999925,
+    -21.682666919480084,
+    -6.824320896559542,
+    -5.3966647347806,
+    9.40737431113179,
+    10.7852789881827,
+    25.533760335036522,
+    26.861824980250596,
+    29.260126263649365,
+    43.82125280708824,
+    69.0412334935052,
+    70.2277061592302,
+    72.25662107013738,
+    86.18660572783479,
+    109.12812349412543,
+    110.18287097391197,
+    111.89322959038152,
+    114.24484032173831,
+    142.72876883141205,
+    161.82055503815297,
+    163.58569799286443,
+    164.89740518298518,
+    188.17410305457992,
+    204.4094838435299,
+    205.73829718923145,
+    206.7602315731697,
+    226.09961401662287,
+    227.22955024063515,
+    245.84457262144016,
+    260.7225280695295,
+    261.9417738341402,
+    280.34093038275256,
+    291.18112600077825,
+    292.013403807023,
+    302.8512479992392,
+    303.7742477279228,
+    303.94045656599997,
+    304.11335979251305,
+    304.34716860967944,
+    317.6259623057527,
+    317.73251352675703,
+    317.87303471283064,
+    318.0715319014719,
+    318.14506794452706,
+    318.26615467288167,
+    318.43616289059827,
+    318.4949275241805,
+    318.58992511075354,
+    318.71805408921534,
+    318.7661872623068,
+    318.8322106986093,
+    318.9145885832985,
+    318.96789948043556,
+    319.0021144089204,
+    319.0347257239682
+   ],
+   "first_positive_level": 0.0013107200000000007
+  },
+  {
+   "eps_b": 0.0004,
+   "delta": [
+    0.0,
+    0.00013107200000000006,
+    0.00014744944640000007,
+    0.00016384000000000006,
+    0.00018431180800000007,
+    0.00020480000000000004,
+    0.00023038976000000006,
+    0.00025600000000000004,
+    0.0002818100428800001,
+    0.00028798720000000003,
+    0.00030228131869487935,
+    0.00032,
+    0.00035224412241920014,
+    0.00035998400000000004,
+    0.0003778309142117583,
+    0.0004,
+    0.00044000931474028976,
+    0.0004402821140480001,
+    0.0004647665894452471,
+    0.00047226272506864655,
+    0.0005499531344707627,
+    0.0005503238438400002,
+    0.0005808944900034733,
+    0.0005902960092157442,
+    0.0006873682844869737,
+    0.0006878688064000001,
+    0.000726038431916096,
+    0.0008591189418465795,
+    0.001904751470995933,
+    0.010719841611520002,
+    0.011050805504507393,
+    0.029068772397753784,
+    0.10036,
+    0.10071985600000001,
+    0.19064787040000003,
+    0.19097161125184003,
+    0.2621440000000001,
+    0.2688686424064001,
+    0.27187445012665606,
+    0.2757582734095156,
+    0.32768000000000014,
+    0.3360489406464001,
+    0.34462227143222074,
+    0.40960000000000013,
+    0.4200150978560001,
+    0.4306833815617229,
+    0.5120000000000001,
+    0.5249612748800001,
+    0.5382361612708865,
+    0.6400000000000001,
+    0.6561295968,
+    0.6726476275863041,
+    0.8,
+    0.8200720000000001,
+    0.8381295740800001
+   ],
+   "U": [
+    -23.159999999999762,
+    -21.65023108684029,
+    -6.518431679494562,
+    -5.0590325464571375,
+    10.021926083468616,
+    11.430947824369222,
+    26.460938412534087,
+    27.819573722029897,
+    30.2736905778472,
+    45.11924050598737,
+    70.83508904092356,
+    72.04943559598422,
+    74.12658842722878,
+    88.33614265841868,
+    111.74112460382817,
+    112.8212843227958,
+    115.24421270692282,
+    116.98252092296354,
+    146.06022519536126,
+    165.5478579581944,
+    167.35745325403926,
+    168.70206913130394,
+    192.48412788027167,
+    209.06973912214517,
+    210.43343562473075,
+    211.48200803244566,
+    231.26673760864142,
+    232.4282305419032,
+    251.52442039574115,
+    266.76980347905896,
+    268.0266392252875,
+    286.9215155585395,
+    297.97851425108604,
+    298.83307890108233,
+    309.9232201761621,
+    310.8755365235053,
+    310.89244653999145,
+    310.9100617359766,
+    324.5846701524733,
+    324.6096679195606,
+    324.6204991741445,
+    324.6348253608525,
+    324.6551305389728,
+    324.6626037511462,
+    324.67496826823117,
+    324.69237264563543,
+    324.6983415217478,
+    324.7080333804321,
+    324.7211634256442,
+    324.7260536210861,
+    324.73279127285457,
+    324.74123599558686,
+    324.7466598885987,
+    324.7501515395298,
+    324.7534982274973
+   ],
+   "first_positive_level": 0.00013107200000000006
+  },
+  {
+   "eps_b": 4e-05,
+   "delta": [
+    0.0,
+    1.3107200000000007e-05,
+    1.4745534464000008e-05,
+    1.6384000000000008e-05,
+    1.843191808000001e-05,
+    2.0480000000000007e-05,
+    2.3039897600000008e-05,
+    2.5600000000000006e-05,
+    2.818053242880001e-05,
+    2.8799872000000005e-05,
+    3.022844518429492e-05,
+    3.2000000000000005e-05,
+    3.5225481216819216e-05,
+    3.599984e-05,
+    3.778534912221185e-05,
+    4e-05,
+    4.3999402127795144e-05,
+    4.403162112204801e-05,
+    4.647632527411559e-05,
+    4.72314272050688e-05,
+    5.4998667456390224e-05,
+    5.503923840384001e-05,
+    5.8094768977043015e-05,
+    5.903896000921599e-05,
+    6.874760281888763e-05,
+    6.879868800640001e-05,
+    7.26176642047179e-05,
+    8.593358914984931e-05,
+    0.0010905011142870009,
+    0.010071998416011519,
+    0.01010511605446451,
+    0.028106915723277757,
+    0.100036,
+    0.10007199856,
+    0.190064798704,
+    0.19009719611205186,
+    0.2621440000000001,
+    0.2687147048304641,
+    0.27108747650084664,
+    0.2754493673151887,
+    0.32768000000000014,
+    0.3358896946544641,
+    0.3443041520326898,
+    0.40960000000000013,
+    0.4198575103385601,
+    0.43037074370358164,
+    0.5120000000000001,
+    0.5248161279488002,
+    0.5379516217726757,
+    0.6400000000000001,
+    0.6560129599680001,
+    0.6724247674758425,
+    0.8,
+    0.8200072,
+    0.8380129597408001
+   ],
+   "U": [
+    -23.159999999999254,
+    -21.646924583054204,
+    -6.487252551396292,
+    -5.024617405837738,
+    10.084567173248324,
+    11.496761284634188,
+    26.55544566237016,
+    27.917197833775703,
+    30.37700543188868,
+    45.2515460898503,
+    71.01793405469657,
+    72.23512267759418,
+    74.3171942063943,
+    88.55524412036071,
+    112.00746561176035,
+    113.0902165710811,
+    115.51904484945506,
+    117.26157520220927,
+    146.39978620642117,
+    165.92776936946802,
+    167.7418978499862,
+    169.08987032577224,
+    192.9234356544896,
+    209.54475139617693,
+    210.91200637587716,
+    211.96329633465234,
+    231.79342994971256,
+    232.9581436554463,
+    252.10342612319295,
+    267.38637105905735,
+    268.64696483710276,
+    287.59242598785823,
+    298.6715196324699,
+    299.5283579841672,
+    310.6442219249284,
+    311.59955186116565,
+    311.601245786046,
+    311.6030105754238,
+    325.31911954845737,
+    325.32162468286316,
+    325.3227096035088,
+    325.3241450155712,
+    325.32618017699315,
+    325.32692871725277,
+    325.328167776726,
+    325.32991232937957,
+    325.3305101589324,
+    325.3314813026005,
+    325.33279754131115,
+    325.3332873443542,
+    325.33396248856104,
+    325.334809071232,
+    325.3353524064374,
+    325.3357022865035,
+    325.3360378278463
+   ],
+   "first_positive_level": 1.3107200000000007e-05
+  },
+  {
+   "eps_b": 0.0,
+   "delta": [
+    0.0,
+    0.0010000000000000002,
+    0.010000000000000002,
+    0.028000000000000004,
+    0.1,
+    0.19,
+    0.2621440000000001,
+    0.2686976000000001,
+    0.271,
+    0.2754150400000001,
+    0.32768000000000014,
+    0.3358720000000001,
+    0.3442688000000001,
+    0.40960000000000013,
+    0.41984000000000016,
+    0.43033600000000016,
+    0.5120000000000001,
+    0.5248000000000002,
+    0.5379200000000002,
+    0.6400000000000001,
+    0.6560000000000001,
+    0.6724000000000001,
+    0.8,
+    0.8200000000000001,
+    0.8380000000000001
+   ],
+   "U": [
+    233.01713782224414,
+    252.1678861818743,
+    268.71602534826206,
+    287.6671186401568,
+    299.605763523981,
+    311.68015666962873,
+    311.68015666962873,
+    311.68015666962873,
+    325.4008864401775,
+    325.4008864401775,
+    325.4008864401775,
+    325.4008864401775,
+    325.4008864401775,
+    325.4008864401775,
+    325.4008864401775,
+    325.4008864401775,
+    325.4008864401775,
+    325.4008864401775,
+    325.4008864401775,
+    325.4008864401775,
+    325.4008864401775,
+    325.4008864401775,
+    325.4008864401775,
+    325.4008864401775,
+    325.4008864401775
+   ],
+   "first_positive_level": 0.0010000000000000002
+  }
+ ],
+ "ex_ante": {
+  "vertices": [
+   [
+    0.0,
+    -23.160000000003752
+   ],
+   [
+    7.456598686255739e-05,
+    -22.688415062021686
+   ],
+   [
+    0.024750387604452254,
+    93.96056900023973
+   ],
+   [
+    0.051793814871731236,
+    177.92055216652545
+   ],
+   [
+    0.06649821954812217,
+    211.37775275735396
+   ],
+   [
+    0.06838131608085399,
+    213.38689622354875
+   ],
+   [
+    0.09729899496703237,
+    236.55689644082543
+   ],
+   [
+    0.15724423713863425,
+    267.15793547668255
+   ],
+   [
+    0.1802594981104156,
+    274.1949567347986
+   ],
+   [
+    0.1853311281925633,
+    275.26025014594364
+   ],
+   [
+    0.21025601186612325,
+    278.33035390950886
+   ],
+   [
+    0.3390081681963311,
+    287.7505949180565
+   ],
+   [
+    0.7896481073440805,
+    312.3026816344364
+   ],
+   [
+    0.814935048212241,
+    313.1185470785297
+   ],
+   [
+    0.8383750593372633,
+    313.5582858544116
+   ],
+   [
+    1.079206079875726,
+    316.3879600303361
+   ],
+   [
+    1.313872001632478,
+    318.57695954528367
+   ],
+   [
+    1.3240273835977865,
+    318.6200218428058
+   ],
+   [
+    1.3622533711252993,
+    318.73025179468345
+   ],
+   [
+    1.3755215979707167,
+    318.75991708594404
+   ],
+   [
+    1.389209366280665,
+    318.7752992497779
+   ],
+   [
+    1.7433919397484516,
+    319.00532220085773
+   ],
+   [
+    1.770408786971458,
+    319.0219619434898
+   ],
+   [
+    1.7954124348907832,
+    319.03133831146147
+   ],
+   [
+    1.813233885828609,
+    319.0347103012082
+   ],
+   [
+    1.8133320162196391,
+    319.03472475666325
+   ],
+   [
+    1.8134296794608453,
+    319.03472572388955
+   ]
+  ],
+  "lagrangian": [
+   {
+    "lam": 0.0,
+    "U": 319.03472572388955,
+    "violations": 1.8134296794608453
+   },
+   {
+    "lam": 0.1,
+    "U": 319.03472475666325,
+    "violations": 1.8133320162196391
+   },
+   {
+    "lam": 0.15848931924611134,
+    "U": 319.0347103012082,
+    "violations": 1.813233885828609
+   },
+   {
+    "lam": 0.251188643150958,
+    "U": 319.03133831146147,
+    "violations": 1.7954124348907832
+   },
+   {
+    "lam": 0.3981071705534973,
+    "U": 319.0219619434898,
+    "violations": 1.770408786971458
+   },
+   {
+    "lam": 0.6309573444801934,
+    "U": 319.00532220085773,
+    "violations": 1.7433919397484516
+   },
+   {
+    "lam": 1.0,
+    "U": 318.7752992497779,
+    "violations": 1.389209366280665
+   },
+   {
+    "lam": 1.584893192461114,
+    "U": 318.75991708594404,
+    "violations": 1.3755215979707167
+   },
+   {
+    "lam": 2.511886431509581,
+    "U": 318.73025179468345,
+    "violations": 1.3622533711252993
+   },
+   {
+    "lam": 3.981071705534973,
+    "U": 318.6200218428058,
+    "violations": 1.3240273835977865
+   },
+   {
+    "lam": 6.309573444801933,
+    "U": 318.57695954528367,
+    "violations": 1.313872001632478
+   },
+   {
+    "lam": 10.0,
+    "U": 316.3879600303361,
+    "violations": 1.079206079875726
+   },
+   {
+    "lam": 15.848931924611142,
+    "U": 313.5582858544116,
+    "violations": 0.8383750593372633
+   },
+   {
+    "lam": 25.11886431509582,
+    "U": 313.1185470785297,
+    "violations": 0.814935048212241
+   },
+   {
+    "lam": 39.810717055349734,
+    "U": 312.3026816344364,
+    "violations": 0.7896481073440805
+   },
+   {
+    "lam": 63.095734448019364,
+    "U": 287.7505949180565,
+    "violations": 0.3390081681963311
+   },
+   {
+    "lam": 100.0,
+    "U": 278.33035390950886,
+    "violations": 0.21025601186612325
+   },
+   {
+    "lam": 158.48931924611142,
+    "U": 275.26025014594364,
+    "violations": 0.1853311281925633
+   },
+   {
+    "lam": 251.18864315095823,
+    "U": 274.1949567347986,
+    "violations": 0.1802594981104156
+   },
+   {
+    "lam": 398.1071705534973,
+    "U": 267.15793547668255,
+    "violations": 0.15724423713863425
+   },
+   {
+    "lam": 630.9573444801937,
+    "U": 236.55689644082543,
+    "violations": 0.09729899496703237
+   },
+   {
+    "lam": 1000.0,
+    "U": 213.38689622354875,
+    "violations": 0.06838131608085399
+   },
+   {
+    "lam": 1584.893192461114,
+    "U": 211.37775275735396,
+    "violations": 0.06649821954812217
+   },
+   {
+    "lam": 2511.886431509582,
+    "U": 177.92055216652545,
+    "violations": 0.051793814871731236
+   },
+   {
+    "lam": 3981.0717055349774,
+    "U": 93.96056900023973,
+    "violations": 0.024750387604452254
+   },
+   {
+    "lam": 6309.573444801943,
+    "U": -22.688415062021686,
+    "violations": 7.456598686255739e-05
+   },
+   {
+    "lam": 10000.0,
+    "U": -23.160000000003752,
+    "violations": 0.0
+   }
+  ]
+ },
+ "unlimited": {
+  "rows": [
+   {
+    "kind": "greedy",
+    "name": "greedy",
+    "sim": {
+     "U": 362.99219999999985,
+     "U_se": 1.2600759382930578,
+     "undelivered": 8.566,
+     "undelivered_se": 0.07189510729685722,
+     "requests": 115.5615,
+     "commits": 89.8715,
+     "delivered": 81.3055,
+     "violated": 8.566,
+     "excused": 0.0,
+     "refusals": 12.9265,
+     "deferrals": 12.7635,
+     "violation_rate": 0.0953138647958474,
+     "excusal_rate": 0.0,
+     "excuse_event_rate": 0.0
+    }
+   },
+   {
+    "kind": "sure-winning",
+    "name": "sure-winning",
+    "sim": {
+     "U": -23.17105000000004,
+     "U_se": 0.038104388473776805,
+     "undelivered": 0.0,
+     "undelivered_se": 0.0,
+     "requests": 115.5615,
+     "commits": 0.0,
+     "delivered": 0.0,
+     "violated": 0.0,
+     "excused": 0.0,
+     "refusals": 58.0745,
+     "deferrals": 57.487,
+     "violation_rate": 0.0,
+     "excusal_rate": 0.0,
+     "excuse_event_rate": 0.0
+    }
+   },
+   {
+    "kind": "individual",
+    "name": "individual check (unless blackout)",
+    "sim": {
+     "U": 299.63359999999994,
+     "U_se": 1.2138071590782906,
+     "undelivered": 7.5165,
+     "undelivered_se": 0.08822559579213074,
+     "requests": 115.5615,
+     "commits": 79.0725,
+     "delivered": 71.556,
+     "violated": 6.0615,
+     "excused": 1.455,
+     "refusals": 18.3725,
+     "deferrals": 18.1165,
+     "violation_rate": 0.07665749786588258,
+     "excusal_rate": 0.018400834677036897,
+     "excuse_event_rate": 0.035537007176957854
+    }
+   },
+   {
+    "kind": "defeasible",
+    "name": "defeasible (unless blackout)",
+    "sim": {
+     "U": 251.10404999999994,
+     "U_se": 1.073074507547412,
+     "undelivered": 0.603,
+     "undelivered_se": 0.027305096303475492,
+     "requests": 115.5615,
+     "commits": 63.221,
+     "delivered": 62.618,
+     "violated": 0.0,
+     "excused": 0.603,
+     "refusals": 26.3845,
+     "deferrals": 25.956,
+     "violation_rate": 0.0,
+     "excusal_rate": 0.009537969978329985,
+     "excuse_event_rate": 0.02949178279369197
+    }
+   },
+   {
+    "kind": "defeasible",
+    "name": "defeasible (unless glitch+blackout)",
+    "sim": {
+     "U": 362.99219999999985,
+     "U_se": 1.2600759382930578,
+     "undelivered": 8.566,
+     "undelivered_se": 0.07189510729685722,
+     "requests": 115.5615,
+     "commits": 89.8715,
+     "delivered": 81.3055,
+     "violated": 0.0,
+     "excused": 8.566,
+     "refusals": 12.9265,
+     "deferrals": 12.7635,
+     "violation_rate": 0.0,
+     "excusal_rate": 0.0953138647958474,
+     "excuse_event_rate": 0.39733397128121817
+    }
+   },
+   {
+    "kind": "chance",
+    "name": "chance-constrained (delta=0.003)",
+    "sim": {
+     "U": 43.9161,
+     "U_se": 0.4327978134980408,
+     "undelivered": 0.0565,
+     "undelivered_se": 0.0053542701747812714,
+     "requests": 115.5615,
+     "commits": 25.3925,
+     "delivered": 25.336,
+     "violated": 0.0565,
+     "excused": 0.0,
+     "refusals": 45.3075,
+     "deferrals": 44.8615,
+     "violation_rate": 0.002225066456630895,
+     "excusal_rate": 0.0,
+     "excuse_event_rate": 0.0
+    }
+   },
+   {
+    "kind": "chance",
+    "name": "chance-constrained (delta=0.01)",
+    "sim": {
+     "U": 255.57684999999995,
+     "U_se": 1.111137398208518,
+     "undelivered": 0.265,
+     "undelivered_se": 0.012863523433241717,
+     "requests": 115.5615,
+     "commits": 63.066,
+     "delivered": 62.801,
+     "violated": 0.265,
+     "excused": 0.0,
+     "refusals": 26.473,
+     "deferrals": 26.0225,
+     "violation_rate": 0.004201947166460533,
+     "excusal_rate": 0.0,
+     "excuse_event_rate": 0.0
+    }
+   },
+   {
+    "kind": "chance",
+    "name": "chance-constrained (delta=0.03)",
+    "sim": {
+     "U": 305.4349999999999,
+     "U_se": 1.1969340157331168,
+     "undelivered": 0.48,
+     "undelivered_se": 0.017831404305038483,
+     "requests": 115.5615,
+     "commits": 70.8865,
+     "delivered": 70.4065,
+     "violated": 0.48,
+     "excused": 0.0,
+     "refusals": 22.4925,
+     "deferrals": 22.1825,
+     "violation_rate": 0.0067713880640178315,
+     "excusal_rate": 0.0,
+     "excuse_event_rate": 0.0
+    }
+   },
+   {
+    "kind": "chance",
+    "name": "chance-constrained (delta=0.1)",
+    "sim": {
+     "U": 332.3900499999998,
+     "U_se": 1.2554502740826068,
+     "undelivered": 1.2125,
+     "undelivered_se": 0.026655714932623448,
+     "requests": 115.5615,
+     "commits": 75.331,
+     "delivered": 74.1185,
+     "violated": 1.2125,
+     "excused": 0.0,
+     "refusals": 20.3095,
+     "deferrals": 19.921,
+     "violation_rate": 0.016095631280614885,
+     "excusal_rate": 0.0,
+     "excuse_event_rate": 0.0
+    }
+   },
+   {
+    "kind": "chance",
+    "name": "chance-constrained (delta=0.3)",
+    "sim": {
+     "U": 358.1234499999998,
+     "U_se": 1.2689442628893937,
+     "undelivered": 4.1745,
+     "undelivered_se": 0.0461203688104248,
+     "requests": 115.5615,
+     "commits": 85.138,
+     "delivered": 80.9635,
+     "violated": 4.1745,
+     "excused": 0.0,
+     "refusals": 15.266,
+     "deferrals": 15.1575,
+     "violation_rate": 0.04903215955272616,
+     "excusal_rate": 0.0,
+     "excuse_event_rate": 0.0
+    }
+   },
+   {
+    "kind": "planning",
+    "name": "defeasible (unless blackout), selective (backlog <= 3)",
+    "sim": {
+     "U": 252.44219999999996,
+     "U_se": 1.0790391569962425,
+     "undelivered": 0.5915,
+     "undelivered_se": 0.026966228207368305,
+     "requests": 115.5615,
+     "commits": 62.9055,
+     "delivered": 62.314,
+     "violated": 0.0,
+     "excused": 0.5915,
+     "refusals": 26.541,
+     "deferrals": 26.115,
+     "violation_rate": 0.0,
+     "excusal_rate": 0.009402993378957326,
+     "excuse_event_rate": 0.028948184181033454
+    }
+   },
+   {
+    "kind": "planning",
+    "name": "greedy, selective (backlog <= 3)",
+    "sim": {
+     "U": 408.04799999999983,
+     "U_se": 1.4322708116270877,
+     "undelivered": 4.4295,
+     "undelivered_se": 0.05543059760254518,
+     "requests": 115.5615,
+     "commits": 83.9725,
+     "delivered": 79.543,
+     "violated": 4.4295,
+     "excused": 0.0,
+     "refusals": 15.888,
+     "deferrals": 15.701,
+     "violation_rate": 0.052749412009884186,
+     "excusal_rate": 0.0,
+     "excuse_event_rate": 0.0
+    }
+   }
+  ],
+  "planning_gains": [
+   {
+    "base": "defeasible (unless blackout)",
+    "planner": "defeasible (unless blackout), selective (backlog <= 3)",
+    "gain": 1.3381499999999982,
+    "se": 0.18815521779036787
+   },
+   {
+    "base": "greedy",
+    "planner": "greedy, selective (backlog <= 3)",
+    "gain": 45.055799999999934,
+    "se": 0.7457959130700405
+   }
+  ]
+ }
+}
