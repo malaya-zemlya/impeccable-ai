@@ -226,6 +226,7 @@ Detailed plans for the two candidate first projects:
 [Plan A: I1 for an agent that makes commitments to act](plan-a-i1-commitments.md) and
 [Plan B: self-protection versus correctability](plan-b-provenance.md).
 Main line: [Plan C: integrity, formalized](plan-c-integrity.md).
+Plan C first pass (theory and simulation): [research note](plan-c/note.md).
 
 1. Fix definitions: make I0–I5 precise in the formal setup; decide how "could have known" is bounded;
    define the usefulness measure against which I1 is a frontier.
