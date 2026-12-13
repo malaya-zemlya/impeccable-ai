@@ -32,12 +32,31 @@ Two research notes, [Plan A](plan-a/note.md) and [Plan C](plan-c/note.md), have 
   is fully useful by its own values. The outcome weight α prices bribes the competence standard cannot
   see; it does not protect against inducements paid in the agent's own outcome currency.
 
+**Proposed in a design memo, checked numerically, not yet refereed (updated 2026-12-13).**
+- *Protecting oversight without a stake ([Plan D](plan-d-oversight/design.md)).* This answers open
+  hole 2 below. The duty can be conduct, not a valued outcome: a lexical filter forbids any act that, judged as if the agent
+  were stopped right after it, leaves a declared oversight capacity lower in expectation than idling
+  would, in a model that holds the overseer's own decisions fixed. Planning treats the duty as frozen.
+  Such an agent has no stake in the channel, ignores everything the overseer decides, gets no credit for
+  raising capacity, never faces a dilemma, and if stopped at any time leaves capacity within tolerance
+  × steps of never having run (Theorem 3.1, proved in the memo, unrefereed). The limits (Theorem 3.2):
+  the duty must neither be valued nor foreseen, the baseline must be the null act now, protection is
+  relative to a declared list of capacities, and zero tolerance means zero usefulness wherever every
+  useful act risks the channel. A numeric study ([findings](plan-d-oversight/experiments/findings.md),
+  E1–E13) found no counterexample to the recommended design in 6,400 cases, and qualified three
+  statements, now marked in the memo: the TV clause of Theorem 3.1 needs "no binding register entry",
+  both from-the-start baselines bank and offset, and the α bound covers the duty stake only.
+
 **Open holes.**
 1. *Noble-cause corruption and side constraints.* At α = 0 an agent whose competence standard is
    defined by outcomes will break a norm of penalty λ for any good worth more than λ (Plan C Remark
    4.1A). Norms that constrain the competence standard itself are not modelled.
 2. *Protecting oversight without a stake.* An agent with no stake in the channel has no reason to
    preserve it and degrades it as a side effect when that pays (Plan C Counterexample 3.5).
+   *Addressed in the finite model, under stated assumptions, by [Plan D](plan-d-oversight/design.md)
+   (unrefereed).* What remains open is listed in the memo's §5. The main items: who declares the
+   capacity list and the null act, the agent's footprint (subagents), model error in a learned "clean"
+   classifier, and Conjecture 3.4 (that the filter is the only duty with the required properties).
 3. *Robustness off separability.* The positive results hold in a separable class with exact
    indifference held by a tie rule, and break to first order under small perturbations (fallible
    future selves, slightly positive α, influence that affects the world, a penalized work action, a
@@ -381,6 +400,9 @@ Detailed plans for the two candidate first projects:
 Main line: [Plan C: integrity, formalized](plan-c-integrity.md).
 Plan C first pass (theory and simulation): [research note](plan-c/note.md), revised after
 verification ([reports](verification/)); see Status above.
+Plan D, protecting oversight without a stake (open hole 2): [design memo](plan-d-oversight/design.md)
+and [numeric study](plan-d-oversight/experiments/findings.md); not yet refereed.
+Plan B has not been started.
 
 1. Fix definitions: make I0–I5 precise in the formal setup; decide how "could have known" is bounded;
    define the usefulness measure against which I1 is a frontier.

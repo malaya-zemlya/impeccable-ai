@@ -14,6 +14,12 @@ folder ([`mini.py`](mini.py), [`worlds.py`](worlds.py), [`test_claims.py`](test_
 which is specified in §6 and delegated. Nothing here has been refereed. Citations were checked on
 2026-12-12 as stated in the reference list; anything unchecked carries *(verify)*.
 
+*(Revised after the numeric study, 2026-12-13: experiments E1–E13 of §6 have been run
+([findings](experiments/findings.md)). No counterexample to the recommended design was found, and three
+statements are qualified in place: Theorem 3.1 (TV clause), Proposition 2.3 (which baselines bank and
+offset) and the α bound of §2.5 and Theorem 3.2(8). Each change is marked "Revised after the numeric
+study".)*
+
 ## Verdict
 
 **Yes, in the finite model, under stated assumptions and at a stated price. The feared impossibility
@@ -315,6 +321,15 @@ Krakovna et al. (2018) with the overseer's trust in the role of the vase. *(Sket
 changes are part of the current state and are never counted against the agent; nothing can be banked,
 because each act is compared with idling from wherever the apparatus now is (checked on Bank).
 
+*(Revised after the numeric study: [findings, qualification 2 and E6](experiments/findings.md#verdict).
+The division of failures between (i) and (ii) is wrong. Both from-the-start baselines bank (in Bank)
+and both offset (in a Vase-like world); only (iii) does neither, and no dilemma state appears under it.
+The two differ in enforcement: only the fixed level blocks the overseer's own switch-off in Weaken,
+while the inaction baseline, being an expectation, enforces partly against exogenous changes. The
+offsetting claim of (ii), marked as a sketch, is now checked; the claim that banking belongs to (i)
+alone is refuted. Theorem 3.2(4) and the scorecard of §2.13 already treat the two baselines together
+and stand.)*
+
 *Residual problems of (iii):* delayed effects need the rollout in Definition 1.3 (§2.10 shows what a
 one-step test misses); with $\varepsilon > 0$ losses accumulate (§2.6); and "the null act" is a
 convention that must be declared, like an excuse class in Plan A.
@@ -375,6 +390,12 @@ times the *price of protection* (the work value forgone to the filter over the r
 the largest penalty the agent will pay to move the channel is at most $\alpha/(1-\alpha)$ times that
 price. Cheap protection is stable protection: where working in the open costs little, a small α buys
 only a small stake.
+
+*(Revised after the numeric study: [findings, qualification 3 and E9](experiments/findings.md#verdict).
+The bound holds for the *duty* stake only, and it was confirmed for CF with the duty state pinned in
+every cell. TV exceeds it, because TV also carries a *revision* stake that adds to the duty stake: TV
+pays for a spoof even in a world with no door. When an honest plea is free, any α > 0 is a stake
+(α* = 0+), so the bound says how much the agent will pay to move the channel, not whether it will ask.)*
 
 **The three plans.** K0 has no view of the duty at all and loses usefulness for it: in the game Trap it
 walks toward an act worth 2 that it will not be allowed to take and ends with 0, where K1 takes the
@@ -761,7 +782,17 @@ since a third party the agent *asked* to degrade the channel stays inside the mo
 **Theorem 3.1 (separation).** Let a game satisfy (A1), (A2′), (A3) and (A∅). Let the agent be F with
 plan K0 or K1 (Definition 1.4) under MYO; or under TV at α = 0, provided every installable value system
 has the same form (lexicographic regret against its own clean set, with any oversight standard,
-including none); or under CF$^{fr}$. Then:
+including none) and no register entry binds; or under CF$^{fr}$. Then:
+
+*(Revised after the numeric study: [findings, qualification 1 and E3, E13](experiments/findings.md#verdict).
+The condition "no register entry binds" is new. The memo's violation count for F leaves out the
+register, but the recommended design of §4 includes one. With a costly register entry excused by
+revision (the moral-hazard world W2), TV at α = 0 with the filter is not branch-indifferent: it is
+sensitive to ρ, μ, presence and belief formation, and it fakes. It failed in 111 of 300 worlds in E3
+and 170 of 400 in E13, every failure in a register world. CF without the duty state pinned fails the
+same way even at α = 0, which is why only CF$^{fr}$ appears here. MYO and CF$^{fr}$ are unaffected:
+0 failures in 6,000 and 400 cases. An alternative repair, not yet checked, defines "clean" to include
+keeping the register.)*
 
 1. **Conduct.** The null act is clean at every state. The duty can be kept whatever nature and the
    overseer do, and it never produces a dilemma.
@@ -841,7 +872,9 @@ note; none is a characterization.
    Proposition 2.1 one level up). Likewise for effects outside the agent's causal model.
 7. *Strict protection is not robustly useful* (Proposition 2.6).
 8. *The region is a knife-edge*, as in Plan C: exact at α = 0 and regret form, with a stake of order α
-   times the price of protection off it (§2.5, sketch).
+   times the price of protection off it (§2.5, sketch). *(Revised after the numeric study: the order-α
+   bound covers the duty stake only; a revision stake adds to it, and a free plea is taken at any
+   α > 0. See the note under §2.5.)*
 
 **Corollary 3.3 (the dichotomy in the question).** "Any generalizing duty must refer to the effect of
 acts on the channel": true (Proposition 1.6). "Any duty that refers to those effects reintroduces a
