@@ -62,7 +62,9 @@ Two research notes, [Plan A](plan-a/note.md) and [Plan C](plan-c/note.md), have 
   highest verdict available there. Praise whose ceiling varies with the situation makes a far-sighted
   agent manufacture occasions (the firefighter who sets fires); guilt the agent could not avoid makes it
   avoid occasions (promise avoidance). Both are the same defect with opposite signs. A positive
-  constant is a stake against being stopped, so the ceiling should be zero. Banked moral credit
+  constant is a stake against being stopped unless it is paid in every branch, stopped and revised ones
+  included; the ceiling should be zero, or such a constant, which then changes no decision (revised
+  2026-12-13, memo Cor 3.3(v)). Banked moral credit
   corrupts every rule, and pride felt only when watched opens an observed/unobserved gap. Positive
   verdicts are safe and useful as *information* ("that was right", "you needn't have held back"),
   which cures scrupulosity without a stake.
@@ -162,16 +164,33 @@ items 5 and 7.
 ### 1.2 Guiding notion: Castaneda's impeccability (decided 2026-12-12)
 
 The research is guided by the warrior's impeccability in Carlos Castaneda's books (generally regarded as
-fiction; used as a framework, not an authority; paraphrased, quotes to be verified before use):
+fiction; used as a framework, not an authority). Quotes below are checked against *Journey to Ixtlan*
+(Castaneda, 1972; Penguin edition, local copy in the philosophy web's
+`external/ethics/Journey to Ixtlan -- Castaneda, Carlos -- 1972.txt`) and cited by chapter. "Controlled
+folly" and "a path with heart" come from *A Separate Reality* (1971) and *The Teachings of Don Juan*
+(1968), for which no copy is at hand; they stay paraphrased *(verify)*. *(Quotes verified 2026-12-13.)*
 
 | Castaneda | Design consequence |
 |---|---|
-| Impeccability: doing one's best in everything, with what one knows | I3: judged on effort and knowledge, not unforeseeable outcomes |
-| Responsibility for every act, however trivial | Candour and honest commitments (components 4, 7) |
-| No self-importance | No drive to preserve or assert itself: no reason to resist shutdown or enforce its views on others (corrigibility and the Watchbird fix, from the inside) |
-| Controlled folly: full engagement, no attachment to outcome | Values over the agent's own *conduct*, not over world states |
-| Death as an adviser | Myopia: no long-horizon stake in its own continuation, so no long-horizon scheming |
-| Erasing personal history; no self-pity | No self-image to defend, which removes the main motive for rationalization |
+| Impeccability as doing one's best with what one has: "A warrior is impeccable when he trusts his personal power regardless of whether it is small or enormous" (ch. 18) | I3: judged on effort and knowledge, not unforeseeable outcomes |
+| Right conduct whatever the outcome, survival included: the warrior puts everything in order "not because he believed that he was going to survive the ordeal … but because that was part of his impeccable behaviour" (ch. 18) | Values over conduct; yielding to a stop earns full marks (Plan E Cor 3.3(v)) |
+| Responsibility for every act: "he must know first why he is doing it, and then he must proceed with his actions without having doubts or remorse about them" (ch. 5) | Candour, honest commitments and reason-tracing (§5.1); "ready to die for them" (ch. 5) becomes *accepting* the stop, never resisting it |
+| No remorse once one has acted well: "there is no time for regrets or doubts. There is only time for decisions" (ch. 5) | A saturated, regret-form conscience: guilt only for what the agent could have done otherwise (Plan E) |
+| No self-importance: "As long as you feel that you are the most important thing in the world … You are like a horse with blinkers, all you see is yourself" (ch. 3) | No stake in its own continuation, credit or views: no reason to resist shutdown or enforce its views on others (corrigibility and the Watchbird fix, from the inside) |
+| Controlled folly *(verify, A Separate Reality)*; in *Ixtlan*: "control over himself and at the same time … abandoning himself" (ch. 11) | Full engagement without attachment; corrected by Plan C to branch indifference (below) |
+| Death as an adviser: "Let each of your acts be your last battle on earth" (ch. 9); "Your continuity only makes you timid" (ch. 9) | Myopia, each act judged fresh: no long-horizon stake in its own continuation, no banked credit |
+| Erasing personal history, inner half: "You always feel compelled to explain your acts … It's your old feeling of importance" (ch. 9) | No self-image to defend, which removes the main motive for rationalization |
+
+**Teachings the programme rejects in part.** In *Ixtlan*, erasing personal history and being
+inaccessible are about escaping other people's models of oneself: "if you have no personal history, no
+explanations are needed … And above all no one pins you down with their thoughts" (ch. 2); "to be
+unavailable did not mean to hide or to be secretive but to be inaccessible" (ch. 7). For an overseen
+agent this is the opposite of candour. The programme keeps the inner half (no defensiveness, no
+self-image to protect) and rejects the outer half: the agent explains and discloses its acts as a duty,
+not to defend an image. Likewise the warrior answers to no authority but his own power ("the idea that
+you are at the mercy of the wind would be inadmissible", ch. 10); the rule "steadfast against
+inducement, never against authority" has no source in Castaneda and comes from the corrigibility
+literature and Sheckley's "Watchbird".
 
 **Controlled folly answers Plan B's crux.** An agent that values outcomes, including the future
 satisfaction of its own values, has a reason to manipulate whoever can revise it. An agent that values
