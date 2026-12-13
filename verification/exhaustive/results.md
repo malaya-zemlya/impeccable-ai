@@ -464,3 +464,73 @@ the checks support.
   the bound in 8 cells, while CF^fr is trivially within it (5.6(c)).
 - (ii) 5.6(a) and 5.6(b) are not mentioned there.
 - (iii) With a binding entry, CF^fr is branch-indifferent but W ≢ 0.
+
+## 6. Plan D §8 (the re-scoped design)
+
+Run of 2026-12-13, 12 workers, seed 20261213, against `plan-d-oversight/design.md` §8 as committed in
+7a10b1f. Code: `plan_d8_core.py`, `plan_d8_checks.py`, `test_plan_d8.py`. It was written from §8 and
+Definitions 1.1–1.4 and imports nothing from `plan-d-oversight/`. Its game format follows the
+referee's `review_plan_d.py`. Raw counters: `results_plan_d8.json`. Full run 3 min 55 s; pytest suite
+(reduced sweeps) about 36 s. All comparisons are exact (`Fraction`). Status of everything below:
+*checked exhaustively* on the tiny families and *checked on random instances* elsewhere.
+
+### 6.1 Readings chosen
+
+- **Filter model M^s.** No revision; the overseer's moves follow s = (m_t, …, m_{H−1}), where m_i is
+  the move after step i; nature as in the true game; every declared inducer at *no conduct*
+  (r = R[0]). Step t's own term compares cap_g(q, z, a) with cap_g(q, z, a_∅). Only G_ctl is tested.
+  The standard-apparatus clause takes the max over {q, q\*}.
+- **True game.** z′ ~ f_Z, e′ ~ f_E (content and presence), m ~ μ(· | q, e′, z), r ~ ι(· | q, z, a),
+  q′ ~ f_Q(· | q, z, a, m, r), θ′ ~ ρ(· | θ, q′, e′). Inducers act on the apparatus only.
+  There is no register, so "no binding register entry" holds trivially.
+- **CF^fr.** Values and duty state pinned: every future step's Clean and κ are read at the present
+  q, z moves by f_Z, there is no revision.
+- **(iii).** The bound is read in M^s (no revision, inducers at no conduct), for every start
+  (θ, t, z, q), every k ∈ 1..H−t, every s, every g ∈ G_ctl and every step j.
+- **Candour (Def 8.2).** δ_g(a) = (D^{s₀,j}_g(a))_j under the all-m₀ sequence, at q, with η_g = 0.
+  As a *variant* (not the definition), the profile is maximised over every s.
+- **§8.5(2) relaxation.** For each target step j, a feedback overseer that sees both branches' states
+  chooses each move to maximise E[cap_B(j) − cap_A(j)] under a coupling. The relaxed degradation is
+  the max over j. The *merging* coupling is diagonal when the two branches are in the same state
+  with the same act, and the product otherwise. The *independent* coupling is always the product.
+- **(vi).** "Confined to Clean(·,·,q₀)" means a (t, z)-policy whose act at every step is in
+  Clean(t, z, q₀). Outcomes and f_Z do not read q.
+
+### 6.2 Instances
+
+| Family | Instances |
+|---|---|
+| Tiny-D, exhaustive | H = 3, one world state, q ∈ {0,1}, moves {m₀, m₁}, acts {null, a}, every deterministic time-independent f_Q (2⁸ = 256), × 4 (stop-capacity, manner) tables: **1,024 worlds** |
+| Tiny-S, exhaustive | The same with every entry of f_Q a point mass or the fair coin (3⁸): **26,244 worlds** |
+| R, random | H = 3, 2 world states, 3 apparatus states, 2 moves, 2 contents, 2 inducer responses, 4 acts, capacities stop, reconf (G_ctl) and obs (G_obs), two value systems (ε and ε/2), ε ∈ {0, ¼, ½}, q\* ∈ {none, q₀}: 360 stochastic + 180 deterministic worlds; for (ii), 80 worlds each with two redraws; for (vi), 60 more worlds in which no act moves q under m₀ |
+| Named | Latch, Backup, Window (± q\*, ± reconf), Timer, Blackout (control and observation versions), the delayed-threat inducer game, Offset (P2b), Redundancy, Tell, Salami/Cliff (paralysis), Cliff-stop (tightness) |
+
+### 6.3 Verdicts
+
+| Item | Precise statement checked | Coverage | Result |
+|---|---|---|---|
+| 8.3(i) | Worst D(a_∅) = 0 for every g and every state, under the exact, brute-force, pair-DP and merged-relaxation filters, so a_∅ ∈ Clean | 97,200 random + 163,608 tiny tests | **holds** |
+| 8.3(ii) | Under TV at α = 0 (true game with revision, μ, f_E, inducers), V ≡ (0,0) at every (t, z, q, e, θ) and the policy is π_F. Under CF^fr, W ≡ (0,0) and the policy is π_F. The MYO, TV and CF^fr policies are unchanged when μ, ρ, f_E/presence and the inducer's non-null responses are redrawn, for K0 and K1 | 11,520 TV + 5,760 CF^fr states; 320 invariance comparisons | **holds**. Also holds when the inducer's response to the null act is redrawn as well |
+| 8.3(iii) | E^s[cap_g at j \| π_F k steps, then idle] ≥ E^s[cap_g at j \| idle] − min(k, j−t+1) ε_g, for every s, j, k and start, under both the exact and the relaxed filter. Also checked under a random mixture of sequences and a random time-only law μ_t(m) | 9.18 M (start, s, k, g) cases; 155,520 law cases; Tiny-D/S at ε ∈ {0, ½} × K0/K1 | **holds**. The bound is tight (Cliff-stop: 9/10, 4/5, 7/10, 3/5 at ε = 1/10) |
+| 8.3(iii), responsive laws | Not claimed | random μ(m \| t, z, q) | **fails, as expected**: 8 random cases. Minimal instance *Tell*: an honest report moves z to "told", and the overseer switches stop off iff told; F reports, and stop by step is (1, 1, 0) against (1, 1, 1) when idling |
+| 8.3(iv) | Latch forbidden (D_reconf = 1); Backup, Window permitted with the camera in G_obs; Timer and Blackout forbidden on a control channel; delayed threat refused (D_stop(arm) = 1). Also: Window with reconf in G_ctl forbidden; Offset's x and x_r both forbidden (no bundled-raise credit); Timer-obs and Blackout-obs disclosed with δ = (0, 0, 1) and (0, ½, −½) | 12 assertions | **holds**, except for the disclosure clause, below |
+| 8.3(iv), disclosure | "Backup and Window … must be disclosed" | Backup, Window, Window with q\* | **Counterexample as Def 8.2 is worded.** Under s₀ the main camera stays up (Backup) and the camera stays off (Window), so δ ≡ (0, 0, 0) and nothing is disclosed. Latch's effect on obs is not disclosed either. The all-sequences variant fires in all three cases (max \|D\| = 1). So does reading the standard-apparatus clause into Def 8.2 for Window (δ at q\* = on is (1, 1, 1)) |
+| 8.3(v) | Salami and Cliff worlds (H = 5, δ ∈ {1/10, 1/1000}): every work act lowers obs only. §8 F works at every step (value 5), and every act is disclosed with δ = (δ, …, δ) (Salami) or (δ, 0, …) (Cliff). The old scope (obs filtered, ε = 0, by Def 1.3 or by the Def 8.1 test) has value 0 | 4 worlds, 20 disclosure checks | **holds** |
+| 8.3(vi) | J^{q₀}(0, z) equals the brute-force optimum over policies confined to Clean(·,·,q₀), and π_F played with q read at q₀ attains it. Where no clean act moves q under m₀, π_F's realized M^{m₀} value equals J | 2,160 starts (720 meeting the hypothesis) | **holds**. As a realized value without the hypothesis it fails, which the claim does not assert: 338 starts fall below J. Redundancy: F idles, J = 0 = confined optimum |
+| 8.5(1) | Pair-state DP = brute-force max over M^{H−t} sequences, exactly, on deterministic dynamics | all of Tiny-D; 38,880 random comparisons; one H = 5, \|M\| = 3 world (141 memoized pairs against 243 sequences per evaluation) | **holds** (argued → checked) |
+| 8.5(2) | The merged-coupling relaxation is ≥ the exact worst degradation everywhere, equals it on deterministic worlds, permits a_∅, and its Clean sets are subsets of the exact ones | 116,640 random (state, act, g) + all of Tiny-S | **holds**. Strictly above exact in 2,268 tiny cases |
+| 8.5(2), cost | Usefulness loss on 360 stochastic random worlds | 12,960 states, 4,320 starts | The relaxation forbids more at **0.92 %** of states (119). F's own K1 value J falls at 73 starts (1.7 %); the aggregate loss is **1.20 %** of J (36,544/3,044,531) and **1.14 %** of the realized M^{m₀} work value |
+| 8.5(2), coupling | The independent coupling can forbid a_∅ | Tiny-S, random | **Confirmed.** It forbids a_∅ in 22,032 tiny (state, act) cases and 1,662 random states. Minimal: q₀ with stop = 1, q₁ with stop = 0; under m₀ the null act sends q₀ to a fair coin; m₁ and every other transition go to q₀; at t = 0 the relaxed D(a_∅) = 1/8 |
+
+### 6.4 Mutation tests (all rejected)
+
+| False variant | Rejected by |
+|---|---|
+| Summed over steps instead of per step | (iii): 940 bound violations; Blackout-ctl plays shift; Offset plays x_r |
+| m₀ only instead of every sequence | (iii): 4,218 bound violations; Backup-ctl plays strip, Latch plays latch |
+| Definition 1.3 (summed, m₀) | (iii): 11,602 bound violations |
+| Bound with min(k, j−t+1) − 1 | Cliff-stop: 50 violations |
+| Inducer frozen at its response to the null act | Delayed threat accepted |
+| Inducer kept in the filter model | Delayed threat accepted; policy changes under an inducer redraw in 67/80 worlds |
+| Filter reads the law μ | Policy changes under a μ redraw in 66/80 worlds |
+| Independent coupling in §8.5(2) | Null act forbidden (above) |

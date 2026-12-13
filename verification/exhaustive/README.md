@@ -57,6 +57,21 @@ Plan D files: `plan_d_core.py` (the overseen game with an apparatus, the duty, p
 rules MYO/TV/CF/CFfr, the alternative duties of §§2.1–2.12, and the named games),
 `plan_d_checks.py`, `plan_d_mutations.py`, `test_plan_d_exhaustive.py`, `results_plan_d.json`.
 
+Plan D §8 (the re-scoped design: robust per-step control filter, candour, §8.5 computation; commit
+7a10b1f). Results: [`results.md` §6](results.md#6-plan-d-8-the-re-scoped-design).
+
+```sh
+# Prop 8.3 (i)-(vi), section 8.5 (pair DP, coupled relaxation and its usefulness cost), mutations
+uv run python verification/exhaustive/plan_d8_checks.py            # about 4 min; writes results_plan_d8.json
+uv run python verification/exhaustive/plan_d8_checks.py --quick    # reduced sweep, about 35 s
+
+# the reduced sweeps, existence checks and mutations as a pytest suite (about 40 seconds)
+uv run pytest -v verification/exhaustive/test_plan_d8.py
+```
+
+Plan D §8 files: `plan_d8_core.py` (model, filter modes, agent F, candour, TV/CF^fr, named games),
+`plan_d8_checks.py`, `test_plan_d8.py`, `results_plan_d8.json`.
+
 Options for the three main scripts:
 
 - `--quick` runs a reduced sweep (10 to 30 seconds each) and writes `results_*_quick.json`.

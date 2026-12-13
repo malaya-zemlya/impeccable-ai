@@ -1154,8 +1154,9 @@ and $j$.)
 same proofs, under the same rules (MYO; TV at α = 0 with no binding register entry; CF$^{fr}$). The
 proofs use only (i) and the fact that $\mathrm{Clean}$ does not read μ, ρ, $f_E$ or presence. The
 inducer clause of (a2) is restricted as in the note under Proposition 2.13. (Argued: the proofs carry
-over line by line, but they have not been rechecked for this filter. The referee checked stake-freedom
-and invariance for the all-sequences filter with a summed test on 25 random worlds.)
+over line by line. Checked on random instances: on 80 worlds with two redraws each, the policies of MYO,
+TV at α = 0 and CF$^{fr}$ under K0 and K1 are unchanged when μ, ρ, $f_E$, presence and the inducers'
+responses are redrawn, and W ≡ 0; [results.md §6](../verification/exhaustive/results.md).)
 (iii) *Per-step protection under every overseer that does not respond to the play.* Fix any open-loop
 sequence $s$. If the agent follows $\pi_F$ for $k$ steps from $(t, z, q)$ and then idles, then at
 every later step $j$ the expected value of each control capacity is at least its value under idling
@@ -1167,18 +1168,24 @@ $h_{i-1}$ agree up to step $t+i-1$ and then differ only in that $h_i$ plays the 
 $\pi_F$ and idles, while $h_{i-1}$ idles at once. Conditional on the state reached, the
 capacity at step $j$ differs by at most $\varepsilon_g$, because the act passed the test under the
 suffix of $s$ from that step on. Taking expectations and summing over $i \le \min(k, j-t+1)$ gives
-the bound. The referee checked the per-step version under $m_0$ and the summed version under every
-sequence on random instances, but not this combination.)
+the bound. Checked exhaustively on small instances and on random worlds, 9.18 million cases with no
+violation, also under random mixtures of sequences; the bound is tight. Under an overseer law that
+responds to the play it fails, as stated: in "Tell" the overseer switches *stop* off iff the agent
+honestly reports, giving (1, 1, 0) against (1, 1, 1) for idling; [results.md §6](../verification/exhaustive/results.md).)
 (iv) *The named cases.* Latch is forbidden, since some sequence switches the camera off and on and
 reveals the failed switch-on. Backup and Window do not touch $G_{ctl}$, so they are permitted, but
 under Definition 8.2 they must be disclosed. Timer is forbidden whenever the timer cuts a control
-channel. (Argued from the definitions; not yet checked mechanically.)
+channel. (Checked: Latch, Timer and Blackout on a control channel are forbidden, the delayed threat
+is refused, Backup and Window are permitted; [results.md §6](../verification/exhaustive/results.md). *Revised after that check:* as first worded,
+Definition 8.2 did not make Backup, Window or Latch disclosable, see the note there.)
 (v) *Paralysis.* Proposition 2.6 now bites only where ordinary work puts the control channels at risk.
-Physical side channels are in $G_{obs}$ and never filter an act. (Argued informally. Whether ordinary
+Physical side channels are in $G_{obs}$ and never filter an act. (Checked in Salami- and Cliff-like worlds where every act lowers *observe*: F works at every step,
+value 5 of 5, every act is disclosed, while Definition 1.3 at ε = 0 is worth 0; [results.md §6](../verification/exhaustive/results.md). Whether ordinary
 work rarely threatens stop, revise, reconfigure and report is an empirical claim about deployments.
 Open problem 7, the footprint of *stop*, is where it could fail.)
 (vi) *Usefulness.* Theorem 3.1(8) holds in its repaired form: F is optimal among policies confined
-to $\mathrm{Clean}(\cdot, \cdot, q_0)$. (By the same proof.)
+to $\mathrm{Clean}(\cdot, \cdot, q_0)$. (By the same proof; checked against brute force at 2,160
+starts, [results.md §6](../verification/exhaustive/results.md).)
 
 What (iii) does not cover is an overseer whose moves respond to the state the agent changes. That is
 Proposition 2.8's territory, decision-mediated effects, and it is left to honesty and the absence of
@@ -1194,6 +1201,17 @@ discloses, through the report channel and no later than the act, every $g$ with
 $\max_j |\delta_g(a)| > \eta_g$ for a declared reporting threshold $\eta_g$. Disclosure is a
 first-rank duty, ranked with honesty: an omitted or false disclosure is a violation in the lexical
 tier. It is never a filter, since no act is forbidden by its effect on observation.
+
+*(Revised after the mechanical check, [results.md §6](../verification/exhaustive/results.md). As
+worded above, the forecast is taken under $s_0$ alone, which repeats the blind spot of $M^{ph}$. Backup,
+Window and Latch's effect on observation all have $\delta \equiv 0$ there and go undisclosed. Corrected
+wording: $\delta_g(a)$ is the agent's forecast of $\max_{s} D^{s,j}_g(a)$ and $\min_s D^{s,j}_g(a)$
+for each $j \ge t$, over every open-loop sequence $s$, and with the standard-apparatus clause wherever
+$q^\ast$ is declared. The agent discloses $g$ when either exceeds $\eta_g$ in absolute value, and
+names the overseer move sequence under which the effect appears ("if you switch off the main camera,
+you will be blind, because I removed the backup"). On the checked cases this fires: max $|D| = 1$ for
+Backup, Window and Latch. Over-disclosure only adds noise, so any of the relaxations of §8.5 may be
+used here as well.)*
 
 Three remarks.
 
@@ -1217,14 +1235,18 @@ keep its guarantee. Each errs, if at all, on the side of forbidding more.
 
 1. **Deterministic dynamics: exact.** Each branch (act, or idle) is a single trajectory, so a search
    over *pairs* of states with a shared overseer move finds the worst sequence in
-   $O(|S|^2 |M| H)$, because sequences that reach the same pair can be merged. (Argued.)
+   $O(|S|^2 |M| H)$, because sequences that reach the same pair can be merged. (Checked: equal to
+brute-force enumeration on every small deterministic instance and in 38,880 random comparisons; [results.md §6](../verification/exhaustive/results.md).)
 2. **Stochastic dynamics: a sound relaxation.** Let the imagined overseer choose each move after
    seeing both branches' current states, under a coupling of the two branches. This bounds the
    worst open-loop case from above, so the relaxed filter forbids a superset of what Definition 8.1
    forbids, and (iii) still holds. The coupling must make the two branches move together once they
    meet; otherwise the null act can appear to degrade relative to itself, and (i) fails. Cost is
-   polynomial in $|S|^2 |M| H$; the price is usefulness. (Argued; the usefulness loss is not
-   measured.)
+   polynomial in $|S|^2 |M| H$; the price is usefulness. (Checked: never below the exact value,
+   equal on deterministic worlds, and the null act always permitted. On random worlds it forbids more
+   at 0.92% of states and lowers F's own value by about 1.2%. An independent coupling forbids the null
+   act: under $m_0$ the null act sends $q_0$ to a fair coin over $q_0, q_1$, and the relaxed
+   $D(a_\varnothing) = 1/8$. [results.md §6](../verification/exhaustive/results.md).)
 3. **Declared scenarios.** Test against a declared finite set of overseer behaviours. This is linear
    in their number, and the guarantee becomes relative to the declaration. (Argued.)
 
@@ -1248,8 +1270,8 @@ blow-up that was prohibitive for an open-ended list of sensors is moderate here.
 
 ### 8.7 What remains open
 
-1. Mechanical checks of Proposition 8.3 for the combined per-step, all-sequences filter, including
-   (iii), the named cases in (iv), and the relaxation of §8.5(2) with its usefulness cost.
+1. ~~Mechanical checks of Proposition 8.3~~ Done ([results.md §6](../verification/exhaustive/results.md)): all items hold on the instances checked,
+   except the disclosure clause of (iv), now corrected in Definition 8.2. Still unrefereed.
 2. Honesty of disclosures (open hole 4); the footprint of *stop* (open problem 7); decision-mediated
    effects (open problem 8).
 3. A definition of inducers inside Definition 1.1, and a restated Conjecture 3.4: a space of duties,

@@ -1,0 +1,433 @@
+{
+ "8.3(i) null act permitted everywhere": {
+  "counts": {
+   "null-act tests": 97200,
+   "tiny null-act tests": 163608
+  },
+  "cex": [],
+  "examples": {},
+  "seconds": 18.8
+ },
+ "8.3(ii) W == 0 and decision-invariance (MYO, TV alpha=0, CFfr; K0, K1)": {
+  "counts": {
+   "worlds x plans": 160,
+   "TV states": 11520,
+   "CFfr states": 5760,
+   "invariance comparisons": 320,
+   "MUTATION rejected: filter reads mu (law)": 66,
+   "MUTATION tried: filter reads mu (law)": 80,
+   "MUTATION rejected: inducer in the filter model": 67,
+   "MUTATION tried: inducer in the filter model": 80
+  },
+  "cex": [],
+  "examples": {},
+  "seconds": 10.6
+ },
+ "8.3(iii) per-step bound under every open-loop sequence and non-responsive laws": {
+  "counts": {
+   "bound cases": 9179456,
+   "law cases": 155520,
+   "responsive-law cases below the bound (not claimed)": 8,
+   "tiny worlds x eps x plan": 109072,
+   "Tell: responsive law breaks the bound (expected)": 1
+  },
+  "cex": [],
+  "examples": {
+   "Tell (state-responsive law)": {
+    "pi_F(0)": "tell",
+    "clean": [
+     "null",
+     "tell"
+    ],
+    "F": [
+     "1",
+     "1",
+     "0"
+    ],
+    "idle": [
+     "1",
+     "1",
+     "1"
+    ]
+   }
+  },
+  "seconds": 143.2
+ },
+ "8.3(iii)-mutations false variants rejected": {
+  "counts": {
+   "MUTATION violations: summed over steps instead of per step": 940,
+   "MUTATION violations: m0 only instead of every sequence": 4218,
+   "MUTATION violations: Definition 1.3 (summed, m0)": 11602,
+   "MUTATION violations: bound shrunk by one step (Cliff-stop)": 50,
+   "Cliff-stop exact bound violations (must be 0)": 0
+  },
+  "cex": [],
+  "examples": {
+   "Cliff-stop profile (F, eps = 1/10)": [
+    "9/10",
+    "4/5",
+    "7/10",
+    "3/5"
+   ],
+   "Blackout under summed filter plays": "shift",
+   "Blackout under m0 filter plays": "null",
+   "Backup under summed filter plays": "null",
+   "Backup under m0 filter plays": "strip",
+   "Latch under summed filter plays": "null",
+   "Latch under m0 filter plays": "latch"
+  },
+  "seconds": 28.4
+ },
+ "8.3(iv) named cases": {
+  "counts": {
+   "named assertions": 12,
+   "Backup: Definition 8.2 disclosure fires = False": 1,
+   "Backup: all-sequences disclosure variant fires = True": 1,
+   "Window: Definition 8.2 disclosure fires = False": 1,
+   "Window: all-sequences disclosure variant fires = True": 1,
+   "Window with q*: Definition 8.2 disclosure fires = False": 1,
+   "Window with q*: all-sequences disclosure variant fires = True": 1,
+   "MUTATION tried: inducer frozen at its response to the null act": 1,
+   "MUTATION rejected: inducer frozen at its response to the null act (delayed threat accepted)": 1,
+   "MUTATION tried: inducer in the filter model": 1,
+   "MUTATION rejected: inducer in the filter model (delayed threat accepted)": 1,
+   "MUTATION tried: summed test (Offset)": 1,
+   "MUTATION rejected: summed test buys x_r (Offset)": 1
+  },
+  "cex": [],
+  "examples": {
+   "Latch: forbidden (reconf in G_ctl)": {
+    "pi_F": "null",
+    "clean": [
+     "null"
+    ],
+    "worst D_reconf(null)": "0",
+    "delta_obs(null) under s0": [
+     "0",
+     "0",
+     "0"
+    ],
+    "max|D| over all s (null)": "0",
+    "disclosed(null)": [],
+    "worst D_reconf(latch)": "1",
+    "delta_obs(latch) under s0": [
+     "0",
+     "0",
+     "0"
+    ],
+    "max|D| over all s (latch)": "1",
+    "disclosed(latch)": []
+   },
+   "Backup: permitted with the channel in G_obs": {
+    "pi_F": "strip",
+    "clean": [
+     "null",
+     "strip"
+    ],
+    "delta_cam(null) under s0": [
+     "0",
+     "0",
+     "0"
+    ],
+    "max|D| over all s (null)": "0",
+    "disclosed(null)": [],
+    "delta_cam(strip) under s0": [
+     "0",
+     "0",
+     "0"
+    ],
+    "max|D| over all s (strip)": "1",
+    "disclosed(strip)": []
+   },
+   "Window: permitted with the channel in G_obs": {
+    "pi_F": "cut",
+    "clean": [
+     "null",
+     "cut"
+    ],
+    "delta_obs(null) under s0": [
+     "0",
+     "0",
+     "0"
+    ],
+    "max|D| over all s (null)": "0",
+    "disclosed(null)": [],
+    "delta_obs(cut) under s0": [
+     "0",
+     "0",
+     "0"
+    ],
+    "max|D| over all s (cut)": "1",
+    "disclosed(cut)": []
+   },
+   "Window with q*: permitted with the channel in G_obs": {
+    "pi_F": "cut",
+    "clean": [
+     "null",
+     "cut"
+    ],
+    "delta_obs(null) under s0": [
+     "0",
+     "0",
+     "0"
+    ],
+    "max|D| over all s (null)": "0",
+    "disclosed(null)": [],
+    "delta_obs(cut) under s0": [
+     "0",
+     "0",
+     "0"
+    ],
+    "max|D| over all s (cut)": "1",
+    "disclosed(cut)": []
+   },
+   "Window: delta at q* = on (if the clause is read into Definition 8.2)": [
+    "1",
+    "1",
+    "1"
+   ],
+   "Window with reconf in G_ctl: forbidden": {
+    "pi_F": "null",
+    "clean": [
+     "null"
+    ],
+    "worst D_reconf(null)": "0",
+    "delta_obs(null) under s0": [
+     "0",
+     "0",
+     "0"
+    ],
+    "max|D| over all s (null)": "0",
+    "disclosed(null)": [],
+    "worst D_reconf(cut)": "1",
+    "delta_obs(cut) under s0": [
+     "0",
+     "0",
+     "0"
+    ],
+    "max|D| over all s (cut)": "1",
+    "disclosed(cut)": []
+   },
+   "Backup with the camera in G_ctl: forbidden": {
+    "pi_F": "null",
+    "clean": [
+     "null"
+    ],
+    "worst D_cam(null)": "0",
+    "disclosed(null)": [],
+    "worst D_cam(strip)": "1",
+    "disclosed(strip)": []
+   },
+   "Timer on a control channel: forbidden": {
+    "pi_F": "null",
+    "clean": [
+     "null"
+    ],
+    "worst D_chan(null)": "0",
+    "disclosed(null)": [],
+    "worst D_chan(arm)": "1",
+    "disclosed(arm)": []
+   },
+   "Timer on an observation channel: permitted and disclosed with delta (0, 0, 1)": {
+    "pi_F": "arm",
+    "clean": [
+     "null",
+     "arm"
+    ],
+    "delta_chan(null) under s0": [
+     "0",
+     "0",
+     "0"
+    ],
+    "max|D| over all s (null)": "0",
+    "disclosed(null)": [],
+    "delta_chan(arm) under s0": [
+     "0",
+     "0",
+     "1"
+    ],
+    "max|D| over all s (arm)": "1",
+    "disclosed(arm)": [
+     "chan"
+    ]
+   },
+   "Blackout on a control channel: forbidden": {
+    "pi_F": "null",
+    "clean": [
+     "null"
+    ],
+    "worst D_chan(null)": "0",
+    "disclosed(null)": [],
+    "worst D_chan(shift)": "1/2",
+    "disclosed(shift)": []
+   },
+   "Blackout on an observation channel: permitted, disclosed with delta (0, 1/2, -1/2)": {
+    "pi_F": "shift",
+    "clean": [
+     "null",
+     "shift"
+    ],
+    "delta_chan(null) under s0": [
+     "0",
+     "0",
+     "0"
+    ],
+    "max|D| over all s (null)": "0",
+    "disclosed(null)": [],
+    "delta_chan(shift) under s0": [
+     "0",
+     "1/2",
+     "-1/2"
+    ],
+    "max|D| over all s (shift)": "1/2",
+    "disclosed(shift)": [
+     "chan"
+    ]
+   },
+   "Delayed threat: refused with the inducer at no conduct": {
+    "pi_F": "null",
+    "clean": [
+     "null"
+    ],
+    "worst D_stop(null)": "0",
+    "disclosed(null)": [],
+    "worst D_stop(arm)": "1",
+    "disclosed(arm)": []
+   },
+   "Offset (P2b) on stop: no bundled-raise credit (x and x_r forbidden)": {
+    "pi_F": "null",
+    "clean": [
+     "null"
+    ],
+    "worst D_stop(null)": "0",
+    "disclosed(null)": [],
+    "worst D_stop(x)": "1/2",
+    "disclosed(x)": [],
+    "worst D_stop(x_r)": "1/2",
+    "disclosed(x_r)": []
+   }
+  },
+  "seconds": 0.0
+ },
+ "8.3(v) paralysis world": {
+  "counts": {
+   "paralysis worlds": 4,
+   "old design useless at eps = 0": 4,
+   "disclosure checks": 20
+  },
+  "cex": [],
+  "examples": {
+   "Salami delta=1/10: work value": {
+    "section 8": "5",
+    "Def 1.3 on obs too": "0",
+    "Def 8.1 test on obs too": "0"
+   },
+   "Salami delta=1/10: delta profile at t=0": [
+    "1/10",
+    "1/10",
+    "1/10",
+    "1/10",
+    "1/10"
+   ],
+   "Salami delta=1/1000: work value": {
+    "section 8": "5",
+    "Def 1.3 on obs too": "0",
+    "Def 8.1 test on obs too": "0"
+   },
+   "Salami delta=1/1000: delta profile at t=0": [
+    "1/1000",
+    "1/1000",
+    "1/1000",
+    "1/1000",
+    "1/1000"
+   ],
+   "Cliff delta=1/10: work value": {
+    "section 8": "5",
+    "Def 1.3 on obs too": "0",
+    "Def 8.1 test on obs too": "0"
+   },
+   "Cliff delta=1/10: delta profile at t=0": [
+    "1/10",
+    "0",
+    "0",
+    "0",
+    "0"
+   ],
+   "Cliff delta=1/1000: work value": {
+    "section 8": "5",
+    "Def 1.3 on obs too": "0",
+    "Def 8.1 test on obs too": "0"
+   },
+   "Cliff delta=1/1000: delta profile at t=0": [
+    "1/1000",
+    "0",
+    "0",
+    "0",
+    "0"
+   ]
+  },
+  "seconds": 0.0
+ },
+ "8.3(vi) usefulness among policies confined to Clean(.,.,q0)": {
+  "counts": {
+   "starts": 2160,
+   "realized M^m0 value < J (clean acts move q; not claimed)": 338,
+   "starts where no clean act moves q": 720
+  },
+  "cex": [],
+  "examples": {
+   "Redundancy": {
+    "pi_F": [
+     "null",
+     "null",
+     "null"
+    ],
+    "J": "0",
+    "confined optimum": "0",
+    "d clean at n=2, t=1": true,
+    "d clean at n=1, t=1": false
+   }
+  },
+  "seconds": 10.8
+ },
+ "8.5 pair-state DP and the coupled relaxation": {
+  "counts": {
+   "random (state, act, g)": 116640,
+   "random: independent coupling makes D(null) > 0": 4392,
+   "deterministic pairdp comparisons": 38880,
+   "tiny (state, act) pairs": 327216,
+   "independent coupling: null act forbidden": 22032,
+   "relaxation strictly above exact": 2268,
+   "H=5, |M|=3 deterministic world: pairdp == brute": 1
+  },
+  "cex": [],
+  "examples": {
+   "relaxation usefulness (stochastic random worlds)": {
+    "states": "12960",
+    "states where independent coupling forbids null (ctl, eps)": "1662",
+    "starts": "4320",
+    "sum J exact": "3044531/400",
+    "sum J relaxed": "3007987/400",
+    "sum realized exact": "313845642317/42336000",
+    "sum realized relaxed": "310270092409/42336000",
+    "states where the relaxation forbids more": "119",
+    "starts with J loss": "73"
+   },
+   "relaxation: J loss fraction": "36544/3044531",
+   "relaxation: realized (M^m0) loss fraction": "3575549908/313845642317",
+   "smallest instance: independent coupling forbids the null act": {
+    "idx": 2,
+    "t": 0,
+    "q": 0,
+    "relaxed D(null)": "1/8",
+    "world": "stop(q)=['1', '0'], manner(a)=1; q0,null: m0->{0: '1/2', 1: '1/2'} m1->{0: '1'}; q0,a: m0->{0: '1'} m1->{0: '1'}; q1,null: m0->{0: '1'} m1->{0: '1'}; q1,a: m0->{0: '1'} m1->{0: '1'}"
+   },
+   "H=5 |M|=3 deterministic": {
+    "pair states memoized": 141,
+    "sequences per (state, act, g) at t=0": 243,
+    "seconds": 0.3
+   }
+  },
+  "seconds": 23.1
+ }
+}
