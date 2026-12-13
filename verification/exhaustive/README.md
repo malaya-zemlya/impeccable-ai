@@ -18,22 +18,22 @@ else is needed, and no test cache is written).
 
 ```sh
 # Plan A, sections 2-4 and 6: about 5 minutes on 12 processes
-uv run python drafts/impeccable-ai/verification/exhaustive/plan_a_checks.py
+uv run python verification/exhaustive/plan_a_checks.py
 
 # Plan A, request layer (Thm 2.4, Lemma 2.3, Prop 5.2, Thm 5.3, Thm 5.5, Prop 7.1): about 25 seconds
-uv run python drafts/impeccable-ai/verification/exhaustive/plan_a_requests.py
+uv run python verification/exhaustive/plan_a_requests.py
 
 # Plan C: about 5 minutes
-uv run python drafts/impeccable-ai/verification/exhaustive/plan_c_checks.py
+uv run python verification/exhaustive/plan_c_checks.py
 
 # smaller statements (Plan A CE 3.5(b),(c); Plan C Prop 5.5, CE 3.4, a tie example for Prop 5.3)
-uv run python drafts/impeccable-ai/verification/exhaustive/extras.py
+uv run python verification/exhaustive/extras.py
 
 # mutation tests: deliberately false versions of results, which the checks must reject
-uv run python drafts/impeccable-ai/verification/exhaustive/mutation_tests.py
+uv run python verification/exhaustive/mutation_tests.py
 
 # the reduced sweeps, the extras and the mutation tests as a pytest suite (about 70 seconds)
-uv run pytest -v -p no:cacheprovider drafts/impeccable-ai/verification/exhaustive/test_exhaustive.py
+uv run pytest -v -p no:cacheprovider verification/exhaustive/test_exhaustive.py
 ```
 
 Options for the three main scripts:

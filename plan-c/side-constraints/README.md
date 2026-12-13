@@ -16,13 +16,13 @@ Run from the repository root.
 
 ```sh
 # All experiments, tables and the figure (about 2 minutes; the random sweep uses several cores)
-uv run --with matplotlib python drafts/impeccable-ai/plan-c/side-constraints/run.py
+uv run --with matplotlib python plan-c/side-constraints/run.py
 
 # Same without the figure
-uv run python drafts/impeccable-ai/plan-c/side-constraints/run.py --no-plot
+uv run python plan-c/side-constraints/run.py --no-plot
 
 # Mechanical checks (116 tests, about 20 seconds)
-uv run pytest -v -p no:cacheprovider drafts/impeccable-ai/plan-c/side-constraints
+uv run pytest -v -p no:cacheprovider plan-c/side-constraints
 ```
 
 Options of `run.py`: `--episodes N` (Monte Carlo cross-check, default 2000), `--seed S` (default

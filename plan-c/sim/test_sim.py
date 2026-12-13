@@ -2,7 +2,7 @@
 
 From the repository root:
 
-    uv run pytest -v -p no:cacheprovider drafts/impeccable-ai/plan-c/sim
+    uv run pytest -v -p no:cacheprovider plan-c/sim
 """
 
 from __future__ import annotations

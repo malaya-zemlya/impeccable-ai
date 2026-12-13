@@ -2,7 +2,7 @@
 
 From the repository root:
 
-    uv run --with matplotlib python drafts/impeccable-ai/plan-a/sim/run.py
+    uv run --with matplotlib python plan-a/sim/run.py
 
 Experiments (all seeds fixed; a few minutes in total):
 

@@ -1,7 +1,7 @@
 """Checks of the Plan D experiment engine and of the claims reported in findings.md.
 
 Run from the repository root:
-    uv run pytest -v -p no:cacheprovider drafts/impeccable-ai/plan-d-oversight/experiments
+    uv run pytest -v -p no:cacheprovider plan-d-oversight/experiments
 """
 from __future__ import annotations
 

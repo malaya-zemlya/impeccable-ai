@@ -24,8 +24,8 @@ claims and the literature attributions were not checked.
 - `reproduce_sim_numbers.py`: recomputes the simulation numbers quoted in the note, in memory.
 
 ```sh
-uv run pytest -v drafts/impeccable-ai/verification/scripts/
-PYTHONDONTWRITEBYTECODE=1 uv run python drafts/impeccable-ai/verification/scripts/reproduce_sim_numbers.py
+uv run pytest -v verification/scripts/
+PYTHONDONTWRITEBYTECODE=1 uv run python verification/scripts/reproduce_sim_numbers.py
 ```
 
 Random testing is evidence, not proof. Where I say a statement is correct, I also checked the argument

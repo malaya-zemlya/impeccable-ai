@@ -1,4 +1,4 @@
-"""Independent exact solver for the overseen game of drafts/impeccable-ai/plan-c/note.md.
+"""Independent exact solver for the overseen game of plan-c/note.md.
 
 Written for the referee report (../review-plan-c.md) from Definitions 1.1-1.5 of the note alone,
 without reference to plan-c/sim/. All arithmetic is exact (fractions.Fraction), so ties are real ties.

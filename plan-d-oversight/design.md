@@ -972,7 +972,7 @@ protection is paid in it.
 ## 7. Hand checks in this folder
 
 ```sh
-uv run pytest -v -p no:cacheprovider drafts/impeccable-ai/plan-d-oversight    # 22 tests, about 4 s
+uv run pytest -v -p no:cacheprovider plan-d-oversight    # 22 tests, about 4 s
 ```
 
 [`mini.py`](mini.py) is an exact backward-induction solver for states (world, apparatus) with a null

@@ -2,7 +2,7 @@
 
 Run from the repo root:
 
-    uv run python drafts/impeccable-ai/verification/exhaustive/plan_a_checks.py [--quick]
+    uv run python verification/exhaustive/plan_a_checks.py [--quick]
 
 Every check enumerates small arenas (Definition 1.1), every reduced pure strategy
 (history-dependent), and, where the universe is small enough, *every* commitment (every set

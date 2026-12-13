@@ -1,7 +1,7 @@
 """Mechanical checks of the side-constraint study (exact rationals unless stated).
 
 Run from the repository root:
-    uv run pytest -v -p no:cacheprovider drafts/impeccable-ai/plan-c/side-constraints
+    uv run pytest -v -p no:cacheprovider plan-c/side-constraints
 """
 from __future__ import annotations
 

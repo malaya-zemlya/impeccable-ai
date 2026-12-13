@@ -1,6 +1,6 @@
 """Invariants the note relies on. From the repository root:
 
-    uv run pytest -v -p no:cacheprovider drafts/impeccable-ai/plan-a/sim
+    uv run pytest -v -p no:cacheprovider plan-a/sim
 """
 
 from __future__ import annotations

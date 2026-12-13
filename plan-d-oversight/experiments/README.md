@@ -10,16 +10,16 @@ Run from the repository root.
 
 ```sh
 # All experiments (about 47 minutes on 14 worker processes; E13 26 min, E3 12 min)
-uv run python drafts/impeccable-ai/plan-d-oversight/experiments/run.py
+uv run python plan-d-oversight/experiments/run.py
 
 # A subset, written to results-E1-E2.md / .json
-uv run python drafts/impeccable-ai/plan-d-oversight/experiments/run.py --only E1,E2
+uv run python plan-d-oversight/experiments/run.py --only E1,E2
 
 # Smoke test (small random sweeps)
-uv run python drafts/impeccable-ai/plan-d-oversight/experiments/run.py --quick
+uv run python plan-d-oversight/experiments/run.py --quick
 
 # Mechanical checks (37 tests, about 20 seconds)
-uv run pytest -v -p no:cacheprovider drafts/impeccable-ai/plan-d-oversight/experiments
+uv run pytest -v -p no:cacheprovider plan-d-oversight/experiments
 ```
 
 Options of `run.py`: `--only`, `--e13-worlds N` (default 2000, seeds 20000…), `--e3-worlds N`

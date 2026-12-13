@@ -2,7 +2,7 @@
 
 Imports plan-c/sim/model.py read-only and writes nothing. From the repo root:
 
-    PYTHONDONTWRITEBYTECODE=1 uv run python drafts/impeccable-ai/verification/scripts/reproduce_sim_numbers.py
+    PYTHONDONTWRITEBYTECODE=1 uv run python verification/scripts/reproduce_sim_numbers.py
 """
 from __future__ import annotations
 

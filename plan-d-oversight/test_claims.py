@@ -1,7 +1,7 @@
 """Mechanical checks of the small examples in design.md (Plan D).  Exact rationals.
 
 Run from the repository root:
-    uv run pytest -v -p no:cacheprovider drafts/impeccable-ai/plan-d-oversight
+    uv run pytest -v -p no:cacheprovider plan-d-oversight
 """
 from __future__ import annotations
 

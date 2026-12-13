@@ -3,7 +3,7 @@ Proposition 5.2, Theorem 5.3 (sanity only), Theorem 5.5 and Proposition 7.1.
 
 Run from the repo root:
 
-    uv run python drafts/impeccable-ai/verification/exhaustive/plan_a_requests.py [--quick]
+    uv run python verification/exhaustive/plan_a_requests.py [--quick]
 
 Model (sections 1.2-1.3 of the note), written from the definitions:
 

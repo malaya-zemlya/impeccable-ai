@@ -1,7 +1,7 @@
-"""Mechanical checks behind drafts/impeccable-ai/verification/review-plan-c.md.
+"""Mechanical checks behind verification/review-plan-c.md.
 
 Run from the repo root:
-    uv run pytest -v drafts/impeccable-ai/verification/scripts/
+    uv run pytest -v verification/scripts/
 
 Each test is named after the result of plan-c/note.md it bears on. Tests named *_holds confirm a
 statement on random or hand-built instances; tests named *_counterexample or *_gap exhibit an

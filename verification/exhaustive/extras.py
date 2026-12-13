@@ -1,6 +1,6 @@
 """Smaller checks of statements that are not on the priority list.
 
-    uv run python drafts/impeccable-ai/verification/exhaustive/extras.py
+    uv run python verification/exhaustive/extras.py
 
 Plan A: Counterexample 3.5(b) (a stall budget tracked in the state) and (c).
 Plan C: Proposition 5.5 (threats in the currency of conduct) and Counterexample 3.4

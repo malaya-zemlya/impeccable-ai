@@ -1,0 +1,6 @@
+[project]
+name = "impeccable-ai"
+version = "0.1.0"
+description = "Research programme: is a maximally impeccable AI agent possible?"
+requires-python = ">=3.11"
+dependencies = ["numpy", "pytest", "matplotlib"]

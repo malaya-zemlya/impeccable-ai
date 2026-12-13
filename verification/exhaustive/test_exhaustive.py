@@ -1,6 +1,6 @@
 """pytest entry point for the reduced ("quick") sweeps.
 
-    uv run pytest -v -p no:cacheprovider drafts/impeccable-ai/verification/exhaustive/test_exhaustive.py
+    uv run pytest -v -p no:cacheprovider verification/exhaustive/test_exhaustive.py
 
 Each test runs one check with the reduced instance sets and asserts that the precise statement
 it tests has no violation.  The full sweeps are run with the scripts (see README.md).

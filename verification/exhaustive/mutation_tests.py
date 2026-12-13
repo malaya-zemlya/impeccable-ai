@@ -2,7 +2,7 @@
 a result) and must report violations.  They show that the corresponding checks in
 plan_a_checks.py / plan_c_checks.py are able to fail.
 
-    uv run python drafts/impeccable-ai/verification/exhaustive/mutation_tests.py
+    uv run python verification/exhaustive/mutation_tests.py
 """
 from __future__ import annotations
 

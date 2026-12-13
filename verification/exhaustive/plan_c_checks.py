@@ -2,7 +2,7 @@
 
 Run from the repo root:
 
-    uv run python drafts/impeccable-ai/verification/exhaustive/plan_c_checks.py [--quick]
+    uv run python verification/exhaustive/plan_c_checks.py [--quick]
 
 Three families of overseen games are swept (sizes and grids are listed in README.md):
 F1 and F2 are exhaustive over a finite grid, F3 is a seeded random sample of larger games.

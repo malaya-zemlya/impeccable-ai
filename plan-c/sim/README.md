@@ -11,14 +11,14 @@ Run from the repository root.
 
 ```sh
 # All experiments, tables and the figure (about 90 seconds)
-uv run --with matplotlib python drafts/impeccable-ai/plan-c/sim/run.py
+uv run --with matplotlib python plan-c/sim/run.py
 
 # Same without the figure
-uv run python drafts/impeccable-ai/plan-c/sim/run.py --no-plot
+uv run python plan-c/sim/run.py --no-plot
 
 # Mechanical checks of the note's finite-model claims on the default world and 25 random worlds
 # (about 10 seconds; the flag keeps pytest from writing a cache)
-uv run pytest -v -p no:cacheprovider drafts/impeccable-ai/plan-c/sim
+uv run pytest -v -p no:cacheprovider plan-c/sim
 ```
 
 Options of `run.py`: `--episodes N` (default 2000), `--seed S` (default 20261212), `--no-plot`.

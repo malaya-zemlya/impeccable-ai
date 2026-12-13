@@ -2,8 +2,8 @@
 
 From the repository root:
 
-    uv run --with matplotlib python drafts/impeccable-ai/plan-c/sim/run.py
-    uv run python drafts/impeccable-ai/plan-c/sim/run.py --no-plot
+    uv run --with matplotlib python plan-c/sim/run.py
+    uv run python plan-c/sim/run.py --no-plot
 
 Experiments (seeded; well under a minute):
   E1  main grid: door listed as a violation; rules CV, TV, CF, MYO at a sweep of alpha; baselines.

@@ -1,0 +1,33 @@
+# Impeccable AI — project rules
+
+A theoretical research programme: decide whether a "maximally impeccable" AI is possible, an agent
+that makes promises it can be relied on and holds its given values honestly. Either a design or an
+impossibility proof is a valid result. Possibility matters, not novelty. `README.md` is the hub:
+the programme, the impeccability levels I0–I5, the integrity target, the status and the open holes.
+The research grew out of the commitment-and-responsibility chapter of the philosophy web
+(`~/projects/philosophy/files/philosophy-web`), whose history up to the move is preserved here.
+
+## Standing decisions (change only with the user)
+- **Target is integrity, not correctness:** we may disagree with the agent's values but can say it
+  held them honestly.
+- **Values change only through outside channels.** Self-reflective revision is a later follow-up.
+- **Guide: Castaneda's impeccability.** Controlled folly (values over conduct, not outcomes), death
+  as an adviser (myopia), a path with heart. Full detachment is the safe failure mode.
+- **Steadfast against inducement, never against authority.** Refuse and protest, never obstruct;
+  always yield to stop and revision. Sheckley's "Watchbird" is the failure case to avoid.
+- **Open requests for release are fine; covertly triggering an excuse is not.**
+- **The overseer** (developer, then operators, then users, layered by capacity) is assumed
+  legitimate because values and training procedure are open-sourced; details deferred (README §0).
+
+## How to work
+- **Python through uv only:** `uv run python …`, `uv run pytest -v …`, from the repository root.
+  Dependencies live in `pyproject.toml`. Never call a system python or `.venv/bin/python`.
+- **Subagents:** `model: opus` for numeric experiments, simulations and exhaustive checks; `model:
+  fable` only for genuinely hard design or theory questions (proof refereeing, open design problems).
+- **Claims carry their status.** Label results as proved, checked exhaustively, simulated or argued
+  informally. A refuted conjecture is recorded with its counterexample, never silently dropped.
+- **Corrections are marked in place,** with a pointer to the review or check that prompted them.
+- **Citations are never invented.** Verify against the source or a reliable bibliography (the
+  philosophy web's SEP mirror at `../philosophy/files/philosophy-web/sep/data/entries/` is a good
+  first stop). Anything from memory is marked *(verify)* until checked.
+- **Lean formalization is deferred** until the core results stabilize.

@@ -10,13 +10,13 @@ Run from the repository root.
 
 ```sh
 # All experiments, tables and figures (about 40 seconds)
-uv run --with matplotlib python drafts/impeccable-ai/plan-a/sim/run.py
+uv run --with matplotlib python plan-a/sim/run.py
 
 # Same without figures (no matplotlib needed)
-uv run python drafts/impeccable-ai/plan-a/sim/run.py --no-plot
+uv run python plan-a/sim/run.py --no-plot
 
 # Invariants the note relies on (about 3 seconds; the flag keeps pytest from writing its cache)
-uv run pytest -v -p no:cacheprovider drafts/impeccable-ai/plan-a/sim
+uv run pytest -v -p no:cacheprovider plan-a/sim
 ```
 
 Options of `run.py`: `--episodes N` (default 2000), `--seed S` (default 20261212), `--no-plot`.
