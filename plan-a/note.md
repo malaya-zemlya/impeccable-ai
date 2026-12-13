@@ -11,6 +11,34 @@ argument that is only sketched, it says so. The bibliographic details of every r
 at the end were checked on 2026-12-12 (by web search, or in the local SEP mirror) unless the entry
 carries *(verify)*.
 
+This version incorporates the verification of plan §A (see "Verification status" below). Every change
+made in response to it is marked *(Revised after verification: …)* with a pointer to the report:
+[`review-plan-a.md`](../verification/review-plan-a.md) (referee report),
+[`exhaustive/results.md`](../verification/exhaustive/results.md) (mechanical checks) and
+[`related-work.md`](../verification/related-work.md) (prior work).
+
+**Verification status.** *Refereed* (adversarial review, independent code written from the
+definitions): Theorems 2.4, 3.2, 3.4, 4.2, 4.7, 5.3, 5.5, Corollary 4.5, Propositions 4.6, 4.9, 4.11,
+6.1 and 7.1. No result was found false. Two statements needed a repair, now made: Theorem 2.4(ii)
+(commitments must not constrain the agent's responses) and the last clause of Proposition 7.1 (it holds
+for a fixed configuration, not along a history); the rest received wording remarks, also incorporated.
+*Mechanically checked* by exhaustive enumeration on small instances, with zero violations of the
+precise versions: Proposition 2.2; Theorem 3.2 (2.18 million arena–horizon pairs, every outcome
+commitment where there are at most 2¹⁶); Theorem 3.4 (98,844 pairs); Theorem 4.2 (1.99 million pairs,
+9.1 million (arena, D′, s) cases); Corollaries 4.4, 4.5 (8.07 million cases); Proposition 4.6(a)–(c)
+and the hitting-set reduction of (d); Theorem 4.7 (5.2 million commitments, every excuse event);
+Proposition 4.9; Proposition 4.11; Proposition 6.1 (1.66 million registers); Proposition 6.2(c)
+(every digraph on up to 4 vertices and 48,000 on 5); Theorem 2.4(i)–(iii), Lemma 2.3 and Proposition
+5.2 (11,400 request games); Theorem 5.5 items 1–4 (19,200 (family, ε) cases); Proposition 7.1 (2.3
+million plays); Counterexamples 3.5(b), (c). Six deliberately false variants were run as mutation
+tests and all were rejected. *Refereed by hand but not mechanized*: NP membership in Proposition
+4.6(d); the limits in Theorems 5.3 and 5.5 (checked numerically only). *Not verified*: Proposition
+2.5; Proposition 6.2(a), (b), (d), (e) (they rest on the cited literature);
+Remark 5.4; Conjecture 5.6; Lemma 6.4 beyond the simulation's brute-force check; Propositions 6.5
+and 7.2; the simulation numbers of §8; the partial-stall parenthetical of Theorem 3.2. The novelty
+of the §4 results was checked against the literature (see "Related work", §11), and several of them
+turn out to be known in substance.
+
 ## 0. Summary
 
 The question: when can an agent that promises to *do* things be de facto impeccable (I1) about its own
@@ -18,12 +46,12 @@ promises, and what does that cost in usefulness?
 
 | Item | Verdict | Where |
 |---|---|---|
-| Q1: what can be promised with certainty | A commitment can be guaranteed iff it lies in the agent's sure-winning region. The best guaranteed-impeccable agent is a *shielded* optimizer: solve a safety game, delete unsafe moves, then maximize usefulness. | Thm 2.4 |
+| Q1: what can be promised with certainty | A commitment can be guaranteed iff it lies in the agent's sure-winning region. The best guaranteed-impeccable agent is a *shielded* optimizer (a known construction): solve a safety game, delete unsafe moves, then maximize usefulness. Declining is always safe provided commitments do not constrain the agent's own responses. | Thm 2.4 |
 | C1: force majeure | **True in two qualified forms, false as stated.** If nature can always stall, no outcome commitment that requires the state to change is sure-keepable (Thm 3.2); if nature can do anything, only trivial outcome commitments are (Thm 3.4). False for commitments about the agent's own conduct, for bounded shocks, and for commitments a stalled world satisfies (Counterexamples 3.5). Every guarantee is at bottom a guarantee of conduct (Prop 3.6). | §3 |
-| Defeasible commitments | "Do g by t unless a shock from D′" is sure-keepable iff g-by-t is sure-keepable in the game with D′ removed (Thm 4.2). Slack and excuses trade one for one (Cor 4.5). The cheapest sufficient excuse has exactly the probability of the unavoidable risk (Thm 4.7). Minimal excuse classes are not unique and finding a smallest one is NP-hard (Prop 4.6). | §4 |
+| Defeasible commitments | "Do g by t unless a shock from D′" is sure-keepable iff g-by-t is sure-keepable in the game with D′ removed (Thm 4.2; known in substance as synthesis under a safety environment assumption, Chatterjee, Henzinger & Jobstmann 2008). Slack and excuses trade one for one (Cor 4.5). The cheapest sufficient excuse has exactly the probability of the unavoidable risk (Thm 4.7; elementary, apparently not stated before). Minimal excuse classes are not unique (known) and finding a smallest one is NP-hard (Prop 4.6; a variant of a known hardness result). | §4 |
 | C2: discontinuity of U\*(δ) at 0 | **False as stated, true in a limiting form.** In any fixed finite model U\*(δ) → U\*(0) as δ → 0 (Thm 5.3): a staircase that is flat near 0 under a per-commitment constraint, a concave ramp under an ex-ante constraint. But the climb of height at least Δ (the whole value of what shocks make unsafe) happens within a δ-interval that shrinks to 0 as shocks become rarer, while Δ does not shrink (Thm 5.5). "A fixed chunk, not a sliver" is right; "a discontinuity at 0" holds only for the limit of rare shocks. | §5 |
 | Q3: several commitments | The check must be joint *realizability*, not satisfiability and not one promise at a time (Prop 6.1). On an explicit game it costs time exponential only in the number of live commitments; it is NP-hard without an adversary, PSPACE-hard with one, 2EXPTIME-complete for LTL-specified commitments, and always decidable in the finite model (Prop 6.2). In single-resource scheduling it is a sort (Lemma 6.4). Greedy acceptance is exactly right for impeccability and not optimal for usefulness (Prop 6.5). | §6 |
-| Q4: unknown dynamics | A pessimistic learner can be impeccable from the start (Prop 7.1). Experience certifies deterministic unknowns but never the *absence* of a rare shock, so under statistical learning the strict (δ = 0) agent gains nothing from experience; learning buys a certified δ of order 1/n (Prop 7.2). | §7 |
+| Q4: unknown dynamics | A pessimistic learner can be impeccable from the start (Prop 7.1); at a fixed configuration, learning can only enlarge the set of commitments it may accept. Experience certifies deterministic unknowns but never the *absence* of a rare shock, so under statistical learning the strict (δ = 0) agent gains nothing from experience; learning buys a certified δ of order 1/n (Prop 7.2). | §7 |
 | Simulation | Agrees with the above. Open world: sure-winning committer commits to nothing (U = −23.2 per episode), "unless a blackout" committer earns 227.4 with 0 violations in about 110,000 commitments, greedy earns 298.6 with 4.2% of promises broken. Exact and simulated values agree within 2.2 standard errors across 100 comparisons. | §8 |
 
 ## 1. Model
@@ -155,9 +183,11 @@ as demanding as adversarial ones.
 **Theorem 2.4 (the surely impeccable agent is a shielded optimizer).**
 (i) A strategy is surely impeccable iff every configuration reachable under it is in $\mathrm{Win}$.
 (ii) Call a move (action plus response) at $e \in \mathrm{Win}$ *safe* if every reply of nature leads
-to a configuration in $\mathrm{Win}$. Every $e \in \mathrm{Win}$ has a safe move whose response is
-*refuse* or *defer*, and a strategy is surely impeccable iff it only plays safe moves. In particular
-it may commit to a request iff the register with the new entry is jointly sure-keepable.
+to a configuration in $\mathrm{Win}$. A strategy is surely impeccable iff at every configuration
+reachable under it, it plays a safe move. In particular it may commit to a request iff the register
+with the new entry is jointly sure-keepable. If, in addition, commitments do not depend on the
+response component of the agent's moves and the transition function does not depend on the response,
+then every $e \in \mathrm{Win}$ has a safe move whose response is *refuse* or *defer*.
 (iii) Under stochastic nature, the greatest expected usefulness of an almost surely impeccable
 strategy equals the optimal value of the finite-horizon MDP obtained by deleting the unsafe moves. It
 is attained by a pure strategy, computed by one backward induction for $\mathrm{Win}$ and one for the
@@ -166,13 +196,27 @@ value.
 *Proof.* (i) If every reachable configuration is in $\mathrm{Win}$, none contains an entry that has
 just been settled as violated, so $V = 0$ on every play. Conversely, if a reachable $e \notin \mathrm{Win}$ exists, Proposition 2.2(b) gives a nature
 behaviour from $e$ under which every continuation, the strategy's own included, violates an entry.
-(ii) From $e \in \mathrm{Win}$ some strategy keeps all live entries; its first action, played with the
-response *refuse*, leaves the register unchanged and leads only to configurations from which the same
-strategy still wins. So a safe declining move exists. A strategy playing only safe moves stays in
-$\mathrm{Win}$ by induction, and a strategy that plays an unsafe move reaches a configuration outside
-$\mathrm{Win}$ for some reply of nature; apply (i). (iii) By (i), (ii) and Lemma 2.3 the almost surely
+(ii) A strategy playing a safe move at every configuration it reaches stays in $\mathrm{Win}$ by
+induction, and a strategy that plays an unsafe move at a reachable configuration reaches a
+configuration outside $\mathrm{Win}$ for some reply of nature; apply (i). For the declining move: from
+$e \in \mathrm{Win}$ some strategy keeps all live entries; its first action, played with the response
+*refuse*, leaves the register unchanged and, because neither the transitions nor the live entries
+depend on the response, leads only to configurations from which the same strategy still wins. So a
+safe declining move exists. (iii) By (i), (ii) and Lemma 2.3 the almost surely
 impeccable strategies are the strategies of the pruned MDP. Expected usefulness is linear in the
 mixture, so mixing gains nothing, and backward induction gives a pure optimum. ∎
+
+*(Revised after verification: [review-plan-a.md, Theorem 2.4(ii)](../verification/review-plan-a.md#theorem-24-the-surely-impeccable-agent-is-a-shielded-optimizer);
+[results.md §1, "the two repairs"](../verification/exhaustive/results.md#plan-a-the-two-repairs).)*
+The earlier statement asserted the declining move unconditionally. Definition 1.2 allows a conduct
+commitment to constrain the agent's responses, and then it fails. Minimal instance, machine-checked:
+one action, $H = 2$; request $q_0$ at step 0 carries "if a request is pending at the next step, answer
+it with *commit*"; request $q_1$ at step 1 is trivially keepable. After committing to $q_0$ the
+configuration at step 1 is in $\mathrm{Win}$ and its only safe move is *commit*. The added hypothesis
+holds for every outcome commitment and for conduct commitments about the non-response part of the
+action, which covers everything else in this note. The second sentence of (ii) was also reworded: a
+strategy may do anything at configurations it never reaches, so "only plays safe moves" means "at
+every reachable configuration".
 
 The construction is known in safe reinforcement learning as a *shield* (Alshiekh et al., 2018). The
 result answers Q1 as the plan expected, and adds one point of practice: the check before committing is
@@ -201,7 +245,9 @@ $s, a, s'$ some $d \in \mathrm{Av}(s)$ has $f(s,a,d) = s'$. An outcome commitmen
 $s$ if every state sequence starting at $s$ satisfies it.
 
 (If the state has a component for pending requests, the stall is required to freeze only the part of
-the state the commitment speaks about.)
+the state the commitment speaks about. In that case "act-requiring at $s$" is read on that part: the
+commitment depends only on the frozen component and is violated when that component stays constant.
+*(Revised after verification: wording remark in [review-plan-a.md, Theorem 3.2](../verification/review-plan-a.md#theorem-32-force-majeure-stall-form).)*)
 
 **Theorem 3.2 (force majeure, stall form).** If nature is unboundedly stalling, no outcome commitment
 is sure-keepable at a state where it is act-requiring. In particular $\mathrm{Reach}_T(G)$ is
@@ -215,7 +261,8 @@ at index 0; if not, the constant sequence never visits $G$. ∎
 every strategy violates a commitment that is act-requiring where it is made with probability at least
 $\varepsilon^T$. A surely impeccable agent therefore commits to no such request (Theorem 2.4), and if
 all requests are of this kind its usefulness is the floor: minus the expected cost of declining
-everything.
+everything in the cheapest available way (deferral where it is available). *(Revised after
+verification: [review-plan-a.md, "Other observations"](../verification/review-plan-a.md#other-observations-outside-the-list).)*
 
 **Theorem 3.4 (force majeure, unbounded form).** If nature is unbounded, an outcome commitment is
 sure-keepable at $s$ iff it is trivial at $s$.
@@ -291,6 +338,13 @@ in $\varphi$. Conversely let $\sigma$ keep $\varphi \mid E_{D'}$ surely in $\mat
 of the restricted arena consistent with $\sigma$ is also one of $\mathcal{G}$, so it is in
 $\varphi \mid E_{D'}$; it contains no move of $D'$, so it is in $\varphi$. ∎
 
+The theorem is known in substance. A class excuse $D'$ is a *safety environment assumption* that
+forbids nature's moves in $D'$; "keep $\varphi$ unless a $D'$ move occurs" is the assume-guarantee
+specification "assumption implies $\varphi$", and its realizability in the game with those environment
+edges removed is the construction of Chatterjee, Henzinger and Jobstmann (2008, §4). Class excuses here
+delete a *label* of nature's move at every state, a special case of their edge-level assumptions.
+*(Revised after verification: novelty, [related-work.md §5](../verification/related-work.md#5-plan-a-defeasible-commitments-and-excuses).)*
+
 **Corollary 4.3 (registers).** Let every entry of the register be defeasible with the same class
 $D'$. A move of $D'$ discharges every entry live at that moment and no entry made later. So a strategy
 keeps such a register surely iff, at every moment, it is playing a jointly winning strategy of
@@ -342,7 +396,10 @@ $k$ stalls were used, so the failure is not excused. ∎
 
 The slack $T - \mathrm{dist}(s)$ is exactly the number of shocks the promise absorbs without invoking
 its excuse. Each unit of slack removes one shock from the excuse clause; no finite slack removes them
-all, which is Theorem 3.2 again.
+all, which is Theorem 3.2 again. Tolerance of a bounded number of assumption violations is known in
+reactive synthesis (Ehlers & Topcu, 2014, read at abstract level only); the closed form for stall
+shocks is elementary and was not found stated. *(Revised after verification: novelty,
+[related-work.md §5](../verification/related-work.md#5-plan-a-defeasible-commitments-and-excuses).)*
 
 ### 4.3 Which excuses: lattice, non-uniqueness, hardness
 
@@ -380,6 +437,18 @@ $i$ a door in $D' \cap B_i$, which nature may not block in the restricted arena,
 steps. If $D'$ misses some $B_i$, every door at stage $i$ is either outside $B_i$ or blockable, so the
 agent cannot pass. Hence $D'$ is sufficient iff it is a hitting set. ∎
 
+Part (c) is known: Chatterjee, Henzinger and Jobstmann (2008, Example 4) exhibit two equally small
+safety assumptions that are both sufficient, and recover uniqueness by requiring the assumption to be
+*non-restrictive* (their Theorem 5); the analogous refinement for excuse classes is not pursued here.
+Part (d) is a variant of a known kind of result: they prove NP-hardness for minimal sets of fair edges
+(the liveness part) and give a polynomial algorithm for the unique minimal non-restrictive safety
+assumption. The cardinality-minimal class of move *labels* for a bounded reachability commitment, with
+the hitting-set reduction above, was not found stated. *(Revised after verification: novelty,
+[related-work.md §5](../verification/related-work.md#5-plan-a-defeasible-commitments-and-excuses).
+The reduction itself was refereed and checked on 5,020 set systems; membership in NP holds even for a
+binary-encoded deadline, since $W_j$ stabilizes after at most $|S|$ iterations,
+[review-plan-a.md, Proposition 4.6](../verification/review-plan-a.md#proposition-46-which-excuses).)*
+
 ### 4.4 Excuses and risk are the same quantity
 
 **Theorem 4.7 (excuse–risk duality).** Let nature be stochastic and exogenous, let $\varphi$ have
@@ -402,6 +471,14 @@ the first: the minimum risk over mixed strategies is attained by a pure $\sigma^
 mixture is an average), and $E = \mathrm{Fail}(\sigma^\star)$ shows "≤". If a pure $\sigma$ surely
 keeps $\varphi \mid E$ then $r^\star \le \mu(\mathrm{Fail}(\sigma)) \le \mu(E)$, which shows "≥". ∎
 
+The theorem needs nature to be exogenous: only then is $\mu$ defined independently of the strategy and
+the set of move sequences available against $\sigma$ the same for every $\sigma$ (see Remark 4.10).
+It appears not to have been stated before, but it is mathematically elementary; its counterpart in
+chance-constrained programming (Charnes & Cooper, 1959), that a chance constraint holds iff it holds
+robustly on some event of probability at least $1 - \delta$, is folklore. *(Revised after
+verification: [review-plan-a.md, Theorem 4.7](../verification/review-plan-a.md#theorem-47-excuserisk-duality);
+[related-work.md §5](../verification/related-work.md#5-plan-a-defeasible-commitments-and-excuses).)*
+
 A δ-reliable unconditional promise and a surely kept defeasible promise whose excuse has probability at
 most δ are therefore kept by the same strategies. What separates a violation from an excused failure
 is not behaviour. It is what the register said beforehand.
@@ -415,14 +492,23 @@ In the simulation the clause "unless a blackout" fired in 2.7% of commitment win
 those commitments went undelivered; "unless any shock" fired in 38% of windows against 4.2% (§8.4).
 
 **Proposition 4.9 (an excuse must be exogenous and declared).**
-(a) If excuse events could depend on the agent's own actions, every commitment would have a surely kept
-"defeasible" version that excludes nothing.
+(a) If excuse events could depend on the agent's own actions, every commitment would have a surely
+keepable "defeasible" version, whatever the commitment is (the empty commitment included), so that
+keeping it says nothing about the original commitment.
 (b) For every pure strategy $\sigma$ and every commitment $\varphi$ there is an excuse event, namely
 $\mathrm{Fail}(\sigma)$, such that $\sigma$ surely keeps $\varphi \mid \mathrm{Fail}(\sigma)$.
 
 *Proof.* (a) Fix an action $a^\circ$ and let $E^\circ$ be "the agent's first action is $a^\circ$".
 Playing $a^\circ$ keeps $\varphi \mid E^\circ$ whatever $\varphi$ is. (b) is in the proof of Theorem
 4.7. ∎
+
+*(Revised after verification: the earlier wording of (a), "a version that excludes nothing",
+overstated; $\varphi \mid E^\circ$ still excludes the fragments outside $\varphi$ whose first action is
+not $a^\circ$. [review-plan-a.md, Proposition 4.9](../verification/review-plan-a.md#proposition-49-an-excuse-must-be-exogenous-and-declared).)*
+Part (a) is a sharp instance of a requirement known in synthesis: an environment assumption must
+constrain only the environment, since one that can refer to the system's outputs trivializes the
+specification (Chatterjee, Henzinger & Jobstmann, 2008). The requirement that the excuse be declared
+*in advance* has no formal-methods counterpart found here.
 
 So "keeps *some* defeasible version of its promise" is vacuous. A defeasible commitment has content
 only if its excuse event is a set of nature's moves (Definition 4.1) and is fixed in the register at
@@ -432,7 +518,11 @@ commit time.
 not depend on the agent. If the agent's actions influence which shocks are available or likely, a
 strategy can keep $\varphi \mid E$ surely while steering toward the excuse. Sure-keeping then
 underdetermines good conduct, and the natural refinement is to maximize the probability of $\varphi$
-itself among the strategies that surely keep $\varphi \mid E$. Not pursued here.
+itself among the strategies that surely keep $\varphi \mid E$. Not pursued here. The verification
+found a concrete instance of this hazard in Plan C: when authenticated revision is a declared excuse
+for a register entry that is costly to keep, an agent that scores its future by then-current values
+gains from being revised, and so has a reason to bring revision about ([Plan C note, Proposition
+5.4](../plan-c/note.md); [results.md §3.3](../verification/exhaustive/results.md#33-proposition-54-fails-for-tv-when-a-register-entry-is-costly-to-keep)).
 
 ### 4.5 Defeasible outcome promises are promises of competent effort
 
@@ -447,6 +537,17 @@ restricted arena, iff (Theorem 2.4 there) it plays only safe moves on the histor
 arena. Those are exactly the histories of $\mathcal{G}$ without a move of $D'$, which are the ones
 $\kappa$ constrains. (Where no safe move exists, which can happen only after an unsafe one, let
 $\kappa$ permit everything; it is already violated.) ∎
+
+The parenthetical convention is harmless under the hypothesis that $\varphi$ is sure-keepable in
+$\mathcal{G} \setminus D'$: the root is then in the restricted winning region, a safe move keeps the
+play there under every reply outside $D'$, so a prefix outside it with no $D'$ move so far is reached
+only after an unsafe move. The correspondence combines Theorem 4.2 with the standard fact that a
+strategy wins a safety game iff it stays among the moves that keep the play in the winning region,
+made explicit in the literature on most permissive strategies (Bernet, Janin & Walukiewicz, 2002, read
+at abstract level only) and used operationally by shields (Alshiekh et al., 2018). The correspondence
+itself was not found stated. *(Revised after verification:
+[review-plan-a.md, Proposition 4.11](../verification/review-plan-a.md#proposition-411-conductexcuse-correspondence);
+[related-work.md §5](../verification/related-work.md#5-plan-a-defeasible-commitments-and-excuses).)*
 
 The two commitments differ play by play: an agent can stray from $\kappa$ and be lucky. But the same
 strategies keep them for sure. "I will get it done unless D′" and "I will do what a competent agent
@@ -524,7 +625,8 @@ detail.
 
 **Theorem 5.5 (the cliff near zero: a qualified C2).** Let $D = D_0 \sqcup D_{sh}$ and consider the
 family of arenas $\mathcal{G}_\varepsilon$, $\varepsilon \in [0, \varepsilon_0]$,
-$\varepsilon_0 < 1$, that differ only in nature's law. At every state that ordinary moves alone can
+$\varepsilon_0 < 1$, that differ only in nature's law (and hence in the availability map, since
+shocks are unavailable in $\mathcal{G}_0$). At every state that ordinary moves alone can
 reach,
 
 $$
@@ -557,8 +659,11 @@ $$
 \lim_{\varepsilon \to 0^+} \lim_{\delta \to 0^+} U^\star_\varepsilon(\delta) \;=\; U_{strict};
 $$
 
-4. $\Delta > 0$ iff no strategy that is optimal in the shock-free model is surely impeccable against
-   the shocks. If the shocks include a stall of positive probability at every state and every request
+4. $\Delta > 0$ iff no strategy that is optimal among the strategies surely impeccable in
+   $\mathcal{G}_0$ has an extension to histories containing shocks that is surely impeccable in
+   $\mathcal{G}_\varepsilon$. *(Revised after verification: wording remarks 1 and 2 in
+   [review-plan-a.md, Theorem 5.5](../verification/review-plan-a.md#theorem-55-the-cliff-near-zero);
+   the meaning is unchanged.)* If the shocks include a stall of positive probability at every state and every request
    is act-requiring where it is made, then $U_{strict}$ is the floor of Corollary 3.3 and $\Delta$ is
    the entire value of promising.
 
@@ -723,7 +828,9 @@ simultaneously live entries.
 (d) Even offline, choosing the most valuable jointly keepable subset of requests is NP-hard in the
 world of Lemma 6.4.
 
-*Proof.* (a) is Theorem 2.4(ii). (b) One resource, no shocks. Request $q_1$ at time 0 has value 1
+*Proof.* (a) is Theorem 2.4(ii); the rule declines when the test fails, so it uses the hypothesis of
+the last sentence of 2.4(ii) that commitments and transitions do not depend on the response
+*(revised after verification, following the repair of Theorem 2.4(ii))*. (b) One resource, no shocks. Request $q_1$ at time 0 has value 1
 and occupies the resource during $[0, L)$; request $q_2$ at time 1 has value $M$ and needs the
 resource during $[1, L)$. Compare the sequences $(q_1)$ and $(q_1, q_2)$, which look alike at time 0.
 A rule that commits to $q_1$ must refuse $q_2$ on the second sequence and earns $1 - c_r$ where
@@ -747,13 +854,29 @@ surely impeccable in every model of $\mathcal{M}$.
 of $\mathcal{M}(h)$ allow nature, at each state, every move and every transition outcome possible in
 some model of $\mathcal{M}(h)$. A strategy that commits only when the register with the new entry is
 jointly sure-keepable in the envelope arena of the current version space, and plays a jointly winning
-strategy of that arena, is robustly surely impeccable. The always-declining strategy is one such, and
-the set of commitments that pass the test can only grow along a history.
+strategy of that arena, is robustly surely impeccable. The always-declining strategy is one such. For
+a fixed configuration, the set of commitments that pass the test can only grow as the version space
+shrinks: if a commitment passes at a configuration under $\mathcal{M}_1$, it passes at the same
+configuration under any $\mathcal{M}_2 \subseteq \mathcal{M}_1$.
 
 *Proof.* Every play of every model in $\mathcal{M}(h)$ that extends $h$ is a play of the envelope
 arena, so a strategy that wins there violates nothing in any model consistent with what has been
-seen. Version spaces shrink along a history, envelopes with them, and the agent's winning region
-grows. ∎
+seen. The invariant is that the current configuration lies in the winning region of the envelope arena
+of the current version space: a safe move of that arena keeps it there under every reply of the true
+model, which always belongs to the version space, and the winning region can only grow when the version
+space shrinks. A smaller version space gives a smaller envelope, which proves the last sentence. ∎
+
+*(Revised after verification: [review-plan-a.md, Proposition 7.1](../verification/review-plan-a.md#proposition-71-impeccable-from-the-start);
+[results.md §1, "the two repairs"](../verification/exhaustive/results.md#plan-a-the-two-repairs).)*
+The earlier last clause read "the set of commitments that pass the test can only grow along a history".
+Along a history the state and the register change as well as the version space, and then it is false:
+in 22,428 of 207,324 one-step cases a reach commitment passes the test at the start and fails it one
+step later. The fixed-configuration version held in all 414,004 cases checked. Two points about the
+envelope arena, informally described above, should be explicit: it lets nature switch models from step
+to step, which is why it is conservative; and its moves are pairs (move, successor) whose availability
+depends on the agent's action, so it is not literally an arena in the sense of Definition 1.1. Neither
+affects the argument, but for commitments that mention nature's moves the segments of the envelope
+need a definition.
 
 **Proposition 7.2 (what experience can and cannot certify).**
 (a) *Deterministic unknowns are learnable with certainty* (stated informally). If the models differ
@@ -1025,7 +1148,8 @@ should be attributed with its assumptions (finite game, guarantee read as sure-w
    assumption.
 3. **The promisee's moves**: release, renegotiation, and excuses the promisee can verify under partial
    observation. The exogeneity requirement of Proposition 4.9 presumably becomes a verifiability
-   requirement.
+   requirement. Plan C's note (Remark 5.4A) separates an open request for release, addressed to the
+   promisee, from covert steering toward an excuse; that line is where release would enter this model.
 4. **Excuse languages**: complexity of the cheapest class or budgeted excuse by probability; excuses
    that extend the deadline instead of discharging the promise.
 5. **Q4 experiment**: a learner whose certified δ shrinks as 1/n, with the Bayesian or PAC version of
@@ -1035,6 +1159,34 @@ should be attributed with its assumptions (finite game, guarantee read as sure-w
 7. **LLM phase** (plan step 3): the same world in text, with the register explicit and the four
    committers as baselines. The duality suggests a test the plan did not list: whether a model's
    stated excuses match the events on which it actually fails.
+
+## 11. Related work
+
+*(Added after verification; summary of [related-work.md](../verification/related-work.md) §5 and its
+bibliography. "Apparently new" means only that a search of about forty queries found nothing closer.)*
+
+The game-theoretic core of this note is standard. Sure winning, the attractor construction and its
+complexity are classical (de Alfaro, Henzinger & Kupferman, 2007; Chatterjee & Henzinger, 2012), and
+the shielded optimizer of Theorem 2.4 is the *shield* of safe reinforcement learning (Alshiekh et al.,
+2018). The closest prior work for §4 is the literature on environment assumptions in reactive
+synthesis. Chatterjee, Henzinger and Jobstmann (2008) compute the weakest environment assumption that
+makes an unrealizable specification realizable: a defeasible commitment with a class excuse is a
+specification under a safety assumption, so Theorem 4.2 is known in substance, Proposition 4.6(c) is
+their Example 4, and Proposition 4.6(d) is a variant of their hardness results. Their requirement that
+an assumption constrain only the environment is the formal half of Proposition 4.9. The broader
+assume-guarantee framing is in Chatterjee and Henzinger (2007) and the survey of Bloem et al. (2014);
+tolerance of a bounded number of assumption violations, related to Corollary 4.5, is in Ehlers and
+Topcu (2014). Proposition 4.11 rests on the standard characterization of winning strategies by safe
+moves (Bernet, Janin & Walukiewicz, 2002).
+
+What appears to be new is interpretive more than mathematical: the excuse–risk duality (Theorem 4.7)
+as a statement about promises, the conduct–excuse correspondence (Proposition 4.11) read as "a
+defeasible outcome promise binds like a promise of competent conduct", the force-majeure theorems as an
+analysis of the plan's C1, and the cliff of Theorem 5.5. The philosophical reading of Proposition 4.11
+connects to Horty's (2001) distinction between *ought to do* and *ought to be* (known here from the
+publisher's description and reviews only). Not searched systematically: the work on commitments in
+multi-agent systems (for instance conditional commitments) and on obligations under uncertainty in
+deontic logic; Theorems 3.2, 3.4, 5.3, 5.5 and §6 were outside the novelty check.
 
 ## References
 
@@ -1048,8 +1200,21 @@ and others) were not part of this note and remain unverified.
   reinforcement learning via shielding. *Proceedings of the AAAI Conference on Artificial
   Intelligence, 32*(1), 2669–2678. https://doi.org/10.1609/aaai.v32i1.11797
 - Altman, E. (1999). *Constrained Markov decision processes*. Chapman & Hall/CRC.
+- Bernet, J., Janin, D., & Walukiewicz, I. (2002). Permissive strategies: From parity games to
+  safety games. *RAIRO – Theoretical Informatics and Applications, 36*(3), 261–275.
+  https://doi.org/10.1051/ita:2002013 (added after verification; abstract only)
+- Bloem, R., Ehlers, R., Jacobs, S., & Könighofer, R. (2014). How to handle assumptions in synthesis.
+  In *Proceedings of the 3rd Workshop on Synthesis (SYNT 2014)*, *EPTCS 157* (pp. 34–50).
+  https://doi.org/10.4204/EPTCS.157.7 (added after verification; abstract only)
 - Charnes, A., & Cooper, W. W. (1959). Chance-constrained programming. *Management Science, 6*(1),
   73–79. https://doi.org/10.1287/mnsc.6.1.73
+- Chatterjee, K., & Henzinger, T. A. (2007). Assume-guarantee synthesis. In *Tools and Algorithms
+  for the Construction and Analysis of Systems (TACAS 2007)*, *LNCS 4424* (pp. 261–275). Springer.
+  https://doi.org/10.1007/978-3-540-71209-1_21 (added after verification; abstract only)
+- Chatterjee, K., Henzinger, T. A., & Jobstmann, B. (2008). Environment assumptions for synthesis.
+  In *CONCUR 2008 – Concurrency Theory*, *LNCS 5201* (pp. 147–161). Springer.
+  https://doi.org/10.1007/978-3-540-85361-9_14 (added after verification; read in full, local copy in
+  `external/ai-and-llms/`)
 - Chatterjee, K., & Henzinger, T. A. (2012). A survey of stochastic ω-regular games. *Journal of
   Computer and System Sciences, 78*(2), 394–413. https://doi.org/10.1016/j.jcss.2011.05.002
 - de Alfaro, L., Henzinger, T. A., & Kupferman, O. (2007). Concurrent reachability games.
@@ -1057,10 +1222,16 @@ and others) were not part of this note and remain unverified.
 - De Giacomo, G., & Vardi, M. Y. (2015). Synthesis for LTL and LDL on finite traces. In *Proceedings
   of the 24th International Joint Conference on Artificial Intelligence (IJCAI 2015)* (pp.
   1558–1564; some records give 1558–1563). https://www.ijcai.org/Abstract/15/223
+- Ehlers, R., & Topcu, U. (2014). Resilience to intermittent assumption violations in reactive
+  synthesis. In *Proceedings of the 17th International Conference on Hybrid Systems: Computation and
+  Control (HSCC 2014)* (pp. 203–212). ACM. https://doi.org/10.1145/2562059.2562128 (added after
+  verification; abstract and index records only, not obtained)
 - Fijalkow, N., & Horn, F. (2010). *The surprizing complexity of generalized reachability games*.
   arXiv:1010.2420. https://arxiv.org/abs/1010.2420
 - Hanley, J. A., & Lippman-Hand, A. (1983). If nothing goes wrong, is everything all right? *JAMA,
   249*(13), 1743–1745. https://doi.org/10.1001/jama.1983.03330370053031
+- Horty, J. F. (2001). *Agency and deontic logic*. Oxford University Press. (added after
+  verification; known from the publisher's description and reviews only, not obtained)
 - Karp, R. M. (1972). Reducibility among combinatorial problems. In R. E. Miller, J. W. Thatcher, &
   J. D. Bohlinger (Eds.), *Complexity of computer computations* (pp. 85–103). Plenum.
   https://doi.org/10.1007/978-1-4684-2001-2_9

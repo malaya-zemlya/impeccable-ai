@@ -73,4 +73,4 @@ Baselines: the overseer's values from the start; the installed values with no ov
 |---|---|
 | `model.py` | world, competence tables, backward induction for every rule, simulation, summaries |
 | `run.py` | experiments E1 to E4, `results.*`, the figure |
-| `test_sim.py` | checks of Theorem 2.2, Corollary 2.3, Counterexample 3.1, Proposition 4.2, Remark 4.5, Proposition 5.1 and Proposition 7.2 of the note |
+| `test_sim.py` | checks of Theorem 2.2(a) (sufficiency only), Corollary 2.3, Counterexample 3.1, Proposition 4.2, Remark 4.5, Proposition 5.1 and Proposition 7.2 of the note |

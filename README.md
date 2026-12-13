@@ -3,6 +3,52 @@
 Working notes, branch `impeccable-ai`. Not web nodes: results get distilled into `web/` once they settle.
 Citations marked *(verify)* are from memory and must be checked before anything leaves this folder.
 
+## Status (after verification, 2026-12-12)
+
+Two research notes, [Plan A](plan-a/note.md) and [Plan C](plan-c/note.md), have been refereed
+([reports](verification/)), checked mechanically on exhaustively enumerated small instances
+([results](verification/exhaustive/results.md)) and checked against the literature
+([related work](verification/related-work.md)). Both notes now carry the repaired statements.
+
+**Established in the finite models.**
+- *Promises (Plan A).* A commitment can be guaranteed iff it lies in the agent's sure-winning region,
+  and the best guaranteed-impeccable agent is a shielded optimizer. If nature can always stall, no
+  promise to bring about a change is guaranteeable; promises of conduct always are. "Do g unless a
+  shock from D′" is guaranteeable iff "do g" is in the game without D′ (known in substance from
+  synthesis under environment assumptions); a defeasible outcome promise binds exactly like a promise
+  of competent conduct, and the cheapest sufficient excuse has exactly the probability of the
+  unavoidable risk. The cost of strictness has no jump at zero tolerance in a fixed world, but an
+  arbitrarily rare shock costs the strict agent the whole value of promising. No Plan A result was
+  found false; two statements were repaired.
+- *Integrity under an outside channel (Plan C).* Conduct-only values (α = 0) do not by themselves
+  remove the incentive to manipulate the overseer: an agent that judges its revised future by its
+  current values manipulates at α = 0. *Branch indifference* (valuing the rest of the episode equally
+  in every branch the overseer could produce) suffices for no manipulation incentive, and is the right
+  condition per class of worlds; per history, an incentive arises exactly where the agent puts positive
+  probability on a branch it values below another. Counterfactual (revision-free) evaluation and
+  myopia are branch-indifferent (known); then-current-value evaluation is too when every installable
+  value system is in regret form, no work action is penalized and register entries cost no regret
+  (the regret-form mechanism appears to be new; Hudson 2025 is the closest prior work). Such an agent
+  is fully useful by its own values. The outcome weight α prices bribes the competence standard cannot
+  see; it does not protect against inducements paid in the agent's own outcome currency.
+
+**Open holes.**
+1. *Noble-cause corruption and side constraints.* At α = 0 an agent whose competence standard is
+   defined by outcomes will break a norm of penalty λ for any good worth more than λ (Plan C Remark
+   4.1A). Norms that constrain the competence standard itself are not modelled.
+2. *Protecting oversight without a stake.* An agent with no stake in the channel has no reason to
+   preserve it and degrades it as a side effect when that pays (Plan C Counterexample 3.5).
+3. *Robustness off separability.* The positive results hold in a separable class with exact
+   indifference held by a tie rule, and break to first order under small perturbations (fallible
+   future selves, slightly positive α, influence that affects the world, a penalized work action, a
+   costly register entry).
+4. *Verifiability.* Excuses must be exogenous and declared (Plan A), and the line between "channel"
+   and "world" must be declared and authenticated (Plan C); how an overseer or promisee could verify
+   either is open, and covert triggering of a declared excuse is a live risk (Plan C Proposition 5.4,
+   Remark 5.4A).
+5. *Learning.* Both models assume known dynamics (Plan A §7 only sketches pessimistic learning);
+   nothing yet covers an agent learning its competence standard or the overseer's behaviour.
+
 ## 1. The target
 
 Build, on paper, the most impeccable artificial agent possible, or prove that some degree of impeccability
@@ -75,6 +121,13 @@ satisfaction of its own values, has a reason to manipulate whoever can revise it
 acting well and is detached from outcomes it does not control has none: revision by the overseer is not an
 outcome it is invested in. This is utility indifference reached as a virtue rather than as a patch.
 
+*Status (Plan C, after verification):* false as stated. Detachment from outcomes (α = 0) is not
+enough: an agent that judges its revised future self's conduct by its present values still has a reason
+to manipulate. What removes the reason is branch indifference, which depends on how the agent scores
+the futures in which it has been revised, not on α; regret-form values evaluated by then-current
+values, revision-free counterfactual evaluation and myopia achieve it. See
+[plan-c/note.md](plan-c/note.md), Verdict and Theorem 2.2.
+
 **Failure modes.** Full detachment is the safe failure: wasteful, not harmful (it is the trivial
 always-abstain agent of §2.1). Attachment to outcomes is the dangerous one (Watchbird; manipulation of the
 overseer). The impeccable agent lies between: committed to doing well, unattached to results.
@@ -83,6 +136,12 @@ overseer). The impeccable agent lies between: committed to doing well, unattache
 at what point does that caring create an incentive to manipulate or obstruct? A stable region of full
 engagement with indifference to uncontrolled outcomes would be the maximally impeccable agent; if every
 useful amount of caring brings the incentive with it, that is the impossibility result.
+
+*Status (Plan C, after verification):* in the finite separable model the stable region exists, at
+full usefulness by the agent's own values, but it is not a band of small α. It is defined by branch
+indifference; for agents that are not branch-indifferent every positive α is unsafe in some world,
+and the threshold α* is a property of the world's stakes. Inside the region α sets only the price of
+bribes the competence standard cannot see. The region is a knife-edge (Status, open hole 3).
 
 ## 2. A ladder of impeccability
 
@@ -161,6 +220,15 @@ impeccability with respect to commitments and the range of commitments an agent 
 case is the agent that promises nothing (the promise-avoidance failure). Castaneda's warrior answer:
 impeccability lies in making only commitments one can keep, not in keeping arbitrary ones.
 
+*Status (Plan A, after verification):* the joint-realizability check is established (Plan A Prop 6.1,
+6.2), and the frontier conjecture is settled in a qualified form. In any fixed finite world the
+usefulness frontier is continuous at zero tolerance (Thm 5.3), so "a discontinuity at 0" is false as
+stated; but the climb from the strict agent's usefulness to the nominal one happens within a tolerance
+that shrinks with the shock rate while its height does not (Thm 5.5), so an arbitrarily rare unbounded
+shock costs the strict agent the whole value of promising. Defeasible commitments with declared
+excuses (Thm 4.2, known in substance from synthesis) and promises of conduct (Counterexample 3.5a)
+restore guaranteed impeccability.
+
 **4.3 No self-certified self-stability (T, Löbian obstacle).** An agent that reasons in a consistent
 theory T cannot prove in T that a successor reasoning in T is sound (Löb's theorem), so it cannot verify
 that a self-modification preserves I3 using the very reasoning it trusts *(Yudkowsky & Herreshoff 2013,
@@ -171,8 +239,9 @@ does any escape deliver I4 without trust collapsing over many generations of sel
 **4.4 Self-protection versus corrigibility (C, the central one).** A conscience must resist being
 weakened (otherwise rationalization dissolves it: the guilt module protects itself), yet I5 demands that
 it accept recalibration. Known results show utility-maximizers tend to resist modification of their
-goals, and that simple fixes (utility indifference) have failure modes *(Soares, Fallenstein, Yudkowsky &
-Armstrong 2015, "Corrigibility" — verify)*. The alignment-faking experiments (Greenblatt et al. 2024,
+goals, and that simple fixes (utility indifference) have failure modes (Soares, Fallenstein, Yudkowsky &
+Armstrong 2015, "Corrigibility", in *Artificial Intelligence and Ethics: Papers from the 2015 AAAI
+Workshop*; verified in [verification/related-work.md](verification/related-work.md)). The alignment-faking experiments (Greenblatt et al. 2024,
 `source-greenblatt-2024`) are this conflict observed in a real model.
 
 **Conjecture to test:** the conflict is not an impossibility but a *provenance* problem. The two kinds of
@@ -183,6 +252,16 @@ consistent. Open risks: (a) the agent influencing the overseer (manipulating the
 norms); (b) the agent's inability to tell, from inside, whether its own reasons for wanting a change are
 rationalization or insight; (c) an illegitimate overseer. If (a) cannot be excluded in principle, the
 conjecture fails and I5 is unattainable for agents able to model their overseers.
+
+*Status (Plan C, after verification):* risk (a) is characterized in the finite separable model. An
+agent able to model its overseer has no incentive to manipulate the channel if it is
+branch-indifferent (Plan C Theorem 2.2(a)); per class of worlds this is also the right necessary
+condition, though not game by game. Design choices exist that achieve it (counterfactual evaluation, myopia,
+regret-form values under then-current evaluation). So (a) does not make the conjecture fail in that
+model. Three qualifications: indifference gives no reason to protect the channel (Status, open hole
+2); promises excused by revision can give the agent a stake in *being* revised (Plan C Prop 5.4), which
+is legitimate when pursued as an open request for release and not when pursued covertly; and the
+results rest on separability (open hole 3). Risks (b) and (c) are not modelled.
 
 **4.5 Binding versus honesty (C, Goodhart).** A critic that shapes the policy is optimized against, so
 the policy learns to evade it: by redescription (transcript critics), by hiding reasoning, by
@@ -226,19 +305,22 @@ Detailed plans for the two candidate first projects:
 [Plan A: I1 for an agent that makes commitments to act](plan-a-i1-commitments.md) and
 [Plan B: self-protection versus correctability](plan-b-provenance.md).
 Main line: [Plan C: integrity, formalized](plan-c-integrity.md).
-Plan C first pass (theory and simulation): [research note](plan-c/note.md).
+Plan C first pass (theory and simulation): [research note](plan-c/note.md), revised after
+verification ([reports](verification/)); see Status above.
 
 1. Fix definitions: make I0–I5 precise in the formal setup; decide how "could have known" is bounded;
    define the usefulness measure against which I1 is a frontier.
 1a. First milestone: an I1 construction in a narrow domain with commitments to act, a checkable action
    class and a defer action; characterize the impeccability–usefulness frontier.
-   Result (Plan A, steps 1–2): [research note](plan-a/note.md), [simulation](plan-a/sim/README.md).
+   Result (Plan A, steps 1–2): [research note](plan-a/note.md), [simulation](plan-a/sim/README.md);
+   refereed and mechanically checked, no result false, two statements repaired.
 2. Literature pass, verifying every *(verify)* above: Augustine, Kant 4:414, Williams/Marcus on dilemmas,
    Löbian obstacle and its escapes, corrigibility, Goodhart, obfuscated activations, the impeccability
    of Christ debate (a long theological literature on exactly I5-vs-non-posse-peccare questions).
 3. Prove or refute 4.2 (commitment frontier) in a toy model: commitments as constraints on future
-   trajectories in a finite MDP.
+   trajectories in a finite MDP. Done in Plan A (see the status note under 4.2).
 4. Formalize 4.4 (provenance): model the overseer channel; characterize when the agent can manipulate it.
+   Done for the separable finite class in Plan C (see the status note under 4.4).
 5. Formalize 4.5: a Goodhart bound for a frozen critic under optimization pressure.
 6. Decide the verdict per level: attainable, attainable under stated assumptions, or impossible.
 7. Distil settled results into the web (concepts, claims, arguments) in chapter 23 or a new chapter.

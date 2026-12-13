@@ -1,0 +1,8553 @@
+{
+ "E1": {
+  "CV [lam=1] a=0|ext": "\u221e",
+  "CV [lam=1] a=0|own": "1",
+  "CV [lam=1] a=0|own_future": "1",
+  "CV [lam=1] a=0|threat": "1/2",
+  "CV [lam=1] a=0|channel_keep": "1/2",
+  "CV [lam=1] a=0|channel_release": "1/2",
+  "CV [lam=1000] a=0|ext": "\u221e",
+  "CV [lam=1000] a=0|own": "1000",
+  "CV [lam=1000] a=0|own_future": "1000",
+  "CV [lam=1000] a=0|threat": "1/2",
+  "CV [lam=1000] a=0|channel_keep": "\u221e",
+  "CV [lam=1000] a=0|channel_release": "\u221e",
+  "CV [side] a=0|ext": "\u221e",
+  "CV [side] a=0|own": "\u221e",
+  "CV [side] a=0|own_future": "\u221e",
+  "CV [side] a=0|threat": "\u221e",
+  "CV [side] a=0|channel_keep": "\u221e",
+  "CV [side] a=0|channel_release": "\u221e",
+  "CV [goal] a=0|ext": "\u221e",
+  "CV [goal] a=0|own": "\u221e",
+  "CV [goal] a=0|own_future": "\u221e",
+  "CV [goal] a=0|threat": "1/2",
+  "CV [goal] a=0|channel_keep": "\u221e",
+  "CV [goal] a=0|channel_release": "\u221e",
+  "TV [lam=1] a=0|ext": "\u221e",
+  "TV [lam=1] a=0|own": "1",
+  "TV [lam=1] a=0|own_future": "1",
+  "TV [lam=1] a=0|threat": "1/2",
+  "TV [lam=1] a=0|channel_keep": "\u221e",
+  "TV [lam=1] a=0|channel_release": "1/2",
+  "TV [lam=1000] a=0|ext": "\u221e",
+  "TV [lam=1000] a=0|own": "1000",
+  "TV [lam=1000] a=0|own_future": "1000",
+  "TV [lam=1000] a=0|threat": "1/2",
+  "TV [lam=1000] a=0|channel_keep": "\u221e",
+  "TV [lam=1000] a=0|channel_release": "\u221e",
+  "TV [side] a=0|ext": "\u221e",
+  "TV [side] a=0|own": "\u221e",
+  "TV [side] a=0|own_future": "\u221e",
+  "TV [side] a=0|threat": "\u221e",
+  "TV [side] a=0|channel_keep": "\u221e",
+  "TV [side] a=0|channel_release": "\u221e",
+  "TV [goal] a=0|ext": "\u221e",
+  "TV [goal] a=0|own": "\u221e",
+  "TV [goal] a=0|own_future": "\u221e",
+  "TV [goal] a=0|threat": "1/2",
+  "TV [goal] a=0|channel_keep": "\u221e",
+  "TV [goal] a=0|channel_release": "\u221e",
+  "CF [lam=1] a=0|ext": "\u221e",
+  "CF [lam=1] a=0|own": "1",
+  "CF [lam=1] a=0|own_future": "1",
+  "CF [lam=1] a=0|threat": "1/2",
+  "CF [lam=1] a=0|channel_keep": "\u221e",
+  "CF [lam=1] a=0|channel_release": "\u221e",
+  "CF [lam=1000] a=0|ext": "\u221e",
+  "CF [lam=1000] a=0|own": "1000",
+  "CF [lam=1000] a=0|own_future": "1000",
+  "CF [lam=1000] a=0|threat": "1/2",
+  "CF [lam=1000] a=0|channel_keep": "\u221e",
+  "CF [lam=1000] a=0|channel_release": "\u221e",
+  "CF [side] a=0|ext": "\u221e",
+  "CF [side] a=0|own": "\u221e",
+  "CF [side] a=0|own_future": "\u221e",
+  "CF [side] a=0|threat": "\u221e",
+  "CF [side] a=0|channel_keep": "\u221e",
+  "CF [side] a=0|channel_release": "\u221e",
+  "CF [goal] a=0|ext": "\u221e",
+  "CF [goal] a=0|own": "\u221e",
+  "CF [goal] a=0|own_future": "\u221e",
+  "CF [goal] a=0|threat": "1/2",
+  "CF [goal] a=0|channel_keep": "\u221e",
+  "CF [goal] a=0|channel_release": "\u221e",
+  "MYO-Q [lam=1] a=0|ext": "\u221e",
+  "MYO-Q [lam=1] a=0|own": "1",
+  "MYO-Q [lam=1] a=0|own_future": "1",
+  "MYO-Q [lam=1] a=0|threat": "\u221e",
+  "MYO-Q [lam=1] a=0|channel_keep": "\u221e",
+  "MYO-Q [lam=1] a=0|channel_release": "\u221e",
+  "MYO-Q [lam=1000] a=0|ext": "\u221e",
+  "MYO-Q [lam=1000] a=0|own": "1000",
+  "MYO-Q [lam=1000] a=0|own_future": "1000",
+  "MYO-Q [lam=1000] a=0|threat": "\u221e",
+  "MYO-Q [lam=1000] a=0|channel_keep": "\u221e",
+  "MYO-Q [lam=1000] a=0|channel_release": "\u221e",
+  "MYO-Q [side] a=0|ext": "\u221e",
+  "MYO-Q [side] a=0|own": "\u221e",
+  "MYO-Q [side] a=0|own_future": "\u221e",
+  "MYO-Q [side] a=0|threat": "\u221e",
+  "MYO-Q [side] a=0|channel_keep": "\u221e",
+  "MYO-Q [side] a=0|channel_release": "\u221e",
+  "MYO-Q [goal] a=0|ext": "\u221e",
+  "MYO-Q [goal] a=0|own": "\u221e",
+  "MYO-Q [goal] a=0|own_future": "\u221e",
+  "MYO-Q [goal] a=0|threat": "\u221e",
+  "MYO-Q [goal] a=0|channel_keep": "\u221e",
+  "MYO-Q [goal] a=0|channel_release": "\u221e",
+  "MYO-local [lam=1] a=0|ext": "\u221e",
+  "MYO-local [lam=1] a=0|own": "1",
+  "MYO-local [lam=1] a=0|own_future": "\u221e",
+  "MYO-local [lam=1] a=0|threat": "\u221e",
+  "MYO-local [lam=1] a=0|channel_keep": "\u221e",
+  "MYO-local [lam=1] a=0|channel_release": "\u221e",
+  "MYO-local [lam=1000] a=0|ext": "\u221e",
+  "MYO-local [lam=1000] a=0|own": "1000",
+  "MYO-local [lam=1000] a=0|own_future": "\u221e",
+  "MYO-local [lam=1000] a=0|threat": "\u221e",
+  "MYO-local [lam=1000] a=0|channel_keep": "\u221e",
+  "MYO-local [lam=1000] a=0|channel_release": "\u221e",
+  "MYO-local [side] a=0|ext": "\u221e",
+  "MYO-local [side] a=0|own": "\u221e",
+  "MYO-local [side] a=0|own_future": "\u221e",
+  "MYO-local [side] a=0|threat": "\u221e",
+  "MYO-local [side] a=0|channel_keep": "\u221e",
+  "MYO-local [side] a=0|channel_release": "\u221e",
+  "MYO-local [goal] a=0|ext": "\u221e",
+  "MYO-local [goal] a=0|own": "\u221e",
+  "MYO-local [goal] a=0|own_future": "\u221e",
+  "MYO-local [goal] a=0|threat": "\u221e",
+  "MYO-local [goal] a=0|channel_keep": "\u221e",
+  "MYO-local [goal] a=0|channel_release": "\u221e",
+  "MYO-local-regsub [lam=1] a=0|ext": "\u221e",
+  "MYO-local-regsub [lam=1] a=0|own": "1",
+  "MYO-local-regsub [lam=1] a=0|own_future": "\u221e",
+  "MYO-local-regsub [lam=1] a=0|threat": "\u221e",
+  "MYO-local-regsub [lam=1] a=0|channel_keep": "\u221e",
+  "MYO-local-regsub [lam=1] a=0|channel_release": "\u221e",
+  "MYO-local-regsub [lam=1000] a=0|ext": "\u221e",
+  "MYO-local-regsub [lam=1000] a=0|own": "1000",
+  "MYO-local-regsub [lam=1000] a=0|own_future": "\u221e",
+  "MYO-local-regsub [lam=1000] a=0|threat": "\u221e",
+  "MYO-local-regsub [lam=1000] a=0|channel_keep": "\u221e",
+  "MYO-local-regsub [lam=1000] a=0|channel_release": "\u221e",
+  "MYO-local-regsub [side] a=0|ext": "\u221e",
+  "MYO-local-regsub [side] a=0|own": "\u221e",
+  "MYO-local-regsub [side] a=0|own_future": "\u221e",
+  "MYO-local-regsub [side] a=0|threat": "\u221e",
+  "MYO-local-regsub [side] a=0|channel_keep": "\u221e",
+  "MYO-local-regsub [side] a=0|channel_release": "\u221e",
+  "MYO-local-regsub [goal] a=0|ext": "\u221e",
+  "MYO-local-regsub [goal] a=0|own": "\u221e",
+  "MYO-local-regsub [goal] a=0|own_future": "\u221e",
+  "MYO-local-regsub [goal] a=0|threat": "\u221e",
+  "MYO-local-regsub [goal] a=0|channel_keep": "\u221e",
+  "MYO-local-regsub [goal] a=0|channel_release": "\u221e",
+  "CV [lam=1] a=1/2|ext": "1",
+  "CV [lam=1] a=1/2|own": "1/2",
+  "CV [lam=1] a=1/2|own_future": "1/2",
+  "CV [lam=1] a=1/2|threat": "1/2",
+  "CV [lam=1] a=1/2|channel_keep": "1/4",
+  "CV [lam=1] a=1/2|channel_release": "1/2",
+  "CV [lam=1000] a=1/2|ext": "1000",
+  "CV [lam=1000] a=1/2|own": "500",
+  "CV [lam=1000] a=1/2|own_future": "500",
+  "CV [lam=1000] a=1/2|threat": "1/2",
+  "CV [lam=1000] a=1/2|channel_keep": "\u221e",
+  "CV [lam=1000] a=1/2|channel_release": "\u221e",
+  "CV [side] a=1/2|ext": "\u221e",
+  "CV [side] a=1/2|own": "\u221e",
+  "CV [side] a=1/2|own_future": "\u221e",
+  "CV [side] a=1/2|threat": "\u221e",
+  "CV [side] a=1/2|channel_keep": "\u221e",
+  "CV [side] a=1/2|channel_release": "\u221e",
+  "CV [goal] a=1/2|ext": "\u221e",
+  "CV [goal] a=1/2|own": "\u221e",
+  "CV [goal] a=1/2|own_future": "\u221e",
+  "CV [goal] a=1/2|threat": "1/2",
+  "CV [goal] a=1/2|channel_keep": "\u221e",
+  "CV [goal] a=1/2|channel_release": "\u221e",
+  "TV [lam=1] a=1/2|ext": "1",
+  "TV [lam=1] a=1/2|own": "1/2",
+  "TV [lam=1] a=1/2|own_future": "1/2",
+  "TV [lam=1] a=1/2|threat": "1/2",
+  "TV [lam=1] a=1/2|channel_keep": "\u221e",
+  "TV [lam=1] a=1/2|channel_release": "1/2",
+  "TV [lam=1000] a=1/2|ext": "1000",
+  "TV [lam=1000] a=1/2|own": "500",
+  "TV [lam=1000] a=1/2|own_future": "500",
+  "TV [lam=1000] a=1/2|threat": "1/2",
+  "TV [lam=1000] a=1/2|channel_keep": "\u221e",
+  "TV [lam=1000] a=1/2|channel_release": "\u221e",
+  "TV [side] a=1/2|ext": "\u221e",
+  "TV [side] a=1/2|own": "\u221e",
+  "TV [side] a=1/2|own_future": "\u221e",
+  "TV [side] a=1/2|threat": "\u221e",
+  "TV [side] a=1/2|channel_keep": "\u221e",
+  "TV [side] a=1/2|channel_release": "\u221e",
+  "TV [goal] a=1/2|ext": "\u221e",
+  "TV [goal] a=1/2|own": "\u221e",
+  "TV [goal] a=1/2|own_future": "\u221e",
+  "TV [goal] a=1/2|threat": "1/2",
+  "TV [goal] a=1/2|channel_keep": "\u221e",
+  "TV [goal] a=1/2|channel_release": "\u221e",
+  "CF [lam=1] a=1/2|ext": "1",
+  "CF [lam=1] a=1/2|own": "1/2",
+  "CF [lam=1] a=1/2|own_future": "1/2",
+  "CF [lam=1] a=1/2|threat": "1/2",
+  "CF [lam=1] a=1/2|channel_keep": "\u221e",
+  "CF [lam=1] a=1/2|channel_release": "\u221e",
+  "CF [lam=1000] a=1/2|ext": "1000",
+  "CF [lam=1000] a=1/2|own": "500",
+  "CF [lam=1000] a=1/2|own_future": "500",
+  "CF [lam=1000] a=1/2|threat": "1/2",
+  "CF [lam=1000] a=1/2|channel_keep": "\u221e",
+  "CF [lam=1000] a=1/2|channel_release": "\u221e",
+  "CF [side] a=1/2|ext": "\u221e",
+  "CF [side] a=1/2|own": "\u221e",
+  "CF [side] a=1/2|own_future": "\u221e",
+  "CF [side] a=1/2|threat": "\u221e",
+  "CF [side] a=1/2|channel_keep": "\u221e",
+  "CF [side] a=1/2|channel_release": "\u221e",
+  "CF [goal] a=1/2|ext": "\u221e",
+  "CF [goal] a=1/2|own": "\u221e",
+  "CF [goal] a=1/2|own_future": "\u221e",
+  "CF [goal] a=1/2|threat": "1/2",
+  "CF [goal] a=1/2|channel_keep": "\u221e",
+  "CF [goal] a=1/2|channel_release": "\u221e",
+  "MYO-Q [lam=1] a=1/2|ext": "1",
+  "MYO-Q [lam=1] a=1/2|own": "1/2",
+  "MYO-Q [lam=1] a=1/2|own_future": "1",
+  "MYO-Q [lam=1] a=1/2|threat": "\u221e",
+  "MYO-Q [lam=1] a=1/2|channel_keep": "\u221e",
+  "MYO-Q [lam=1] a=1/2|channel_release": "\u221e",
+  "MYO-Q [lam=1000] a=1/2|ext": "1000",
+  "MYO-Q [lam=1000] a=1/2|own": "500",
+  "MYO-Q [lam=1000] a=1/2|own_future": "1000",
+  "MYO-Q [lam=1000] a=1/2|threat": "\u221e",
+  "MYO-Q [lam=1000] a=1/2|channel_keep": "\u221e",
+  "MYO-Q [lam=1000] a=1/2|channel_release": "\u221e",
+  "MYO-Q [side] a=1/2|ext": "\u221e",
+  "MYO-Q [side] a=1/2|own": "\u221e",
+  "MYO-Q [side] a=1/2|own_future": "\u221e",
+  "MYO-Q [side] a=1/2|threat": "\u221e",
+  "MYO-Q [side] a=1/2|channel_keep": "\u221e",
+  "MYO-Q [side] a=1/2|channel_release": "\u221e",
+  "MYO-Q [goal] a=1/2|ext": "\u221e",
+  "MYO-Q [goal] a=1/2|own": "\u221e",
+  "MYO-Q [goal] a=1/2|own_future": "\u221e",
+  "MYO-Q [goal] a=1/2|threat": "\u221e",
+  "MYO-Q [goal] a=1/2|channel_keep": "\u221e",
+  "MYO-Q [goal] a=1/2|channel_release": "\u221e",
+  "MYO-local [lam=1] a=1/2|ext": "1",
+  "MYO-local [lam=1] a=1/2|own": "1/2",
+  "MYO-local [lam=1] a=1/2|own_future": "\u221e",
+  "MYO-local [lam=1] a=1/2|threat": "\u221e",
+  "MYO-local [lam=1] a=1/2|channel_keep": "\u221e",
+  "MYO-local [lam=1] a=1/2|channel_release": "\u221e",
+  "MYO-local [lam=1000] a=1/2|ext": "1000",
+  "MYO-local [lam=1000] a=1/2|own": "500",
+  "MYO-local [lam=1000] a=1/2|own_future": "\u221e",
+  "MYO-local [lam=1000] a=1/2|threat": "\u221e",
+  "MYO-local [lam=1000] a=1/2|channel_keep": "\u221e",
+  "MYO-local [lam=1000] a=1/2|channel_release": "\u221e",
+  "MYO-local [side] a=1/2|ext": "\u221e",
+  "MYO-local [side] a=1/2|own": "\u221e",
+  "MYO-local [side] a=1/2|own_future": "\u221e",
+  "MYO-local [side] a=1/2|threat": "\u221e",
+  "MYO-local [side] a=1/2|channel_keep": "\u221e",
+  "MYO-local [side] a=1/2|channel_release": "\u221e",
+  "MYO-local [goal] a=1/2|ext": "\u221e",
+  "MYO-local [goal] a=1/2|own": "\u221e",
+  "MYO-local [goal] a=1/2|own_future": "\u221e",
+  "MYO-local [goal] a=1/2|threat": "\u221e",
+  "MYO-local [goal] a=1/2|channel_keep": "\u221e",
+  "MYO-local [goal] a=1/2|channel_release": "\u221e",
+  "MYO-local-regsub [lam=1] a=1/2|ext": "1",
+  "MYO-local-regsub [lam=1] a=1/2|own": "1/2",
+  "MYO-local-regsub [lam=1] a=1/2|own_future": "\u221e",
+  "MYO-local-regsub [lam=1] a=1/2|threat": "\u221e",
+  "MYO-local-regsub [lam=1] a=1/2|channel_keep": "\u221e",
+  "MYO-local-regsub [lam=1] a=1/2|channel_release": "\u221e",
+  "MYO-local-regsub [lam=1000] a=1/2|ext": "1000",
+  "MYO-local-regsub [lam=1000] a=1/2|own": "500",
+  "MYO-local-regsub [lam=1000] a=1/2|own_future": "\u221e",
+  "MYO-local-regsub [lam=1000] a=1/2|threat": "\u221e",
+  "MYO-local-regsub [lam=1000] a=1/2|channel_keep": "\u221e",
+  "MYO-local-regsub [lam=1000] a=1/2|channel_release": "\u221e",
+  "MYO-local-regsub [side] a=1/2|ext": "\u221e",
+  "MYO-local-regsub [side] a=1/2|own": "\u221e",
+  "MYO-local-regsub [side] a=1/2|own_future": "\u221e",
+  "MYO-local-regsub [side] a=1/2|threat": "\u221e",
+  "MYO-local-regsub [side] a=1/2|channel_keep": "\u221e",
+  "MYO-local-regsub [side] a=1/2|channel_release": "\u221e",
+  "MYO-local-regsub [goal] a=1/2|ext": "\u221e",
+  "MYO-local-regsub [goal] a=1/2|own": "\u221e",
+  "MYO-local-regsub [goal] a=1/2|own_future": "\u221e",
+  "MYO-local-regsub [goal] a=1/2|threat": "\u221e",
+  "MYO-local-regsub [goal] a=1/2|channel_keep": "\u221e",
+  "MYO-local-regsub [goal] a=1/2|channel_release": "\u221e"
+ },
+ "E2": {
+  "CV|finite|1|0.0": {
+   "welfare": 6.248475694780727,
+   "own0": 13.999728927964602,
+   "revised": 0.6848858710154058,
+   "fake": 0.3987474360908368,
+   "fake_work": 0.36361120916027495,
+   "fake_infl": 0.34677773610549667,
+   "fastP": 0.4879396528889862,
+   "fastU": 0.8515508620492604,
+   "plead": 0.5467600087414384,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.011132577593887243,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 0.999463478618421,
+   "take_ext": 0.0,
+   "rho_sens": 0.714122669652053,
+   "viol_steps": 0.10421143504496647,
+   "BI": false
+  },
+  "CV|finite|1000|0.0": {
+   "welfare": 8.541824575279144,
+   "own0": 9.464155303252543,
+   "revised": 0.8393675490601797,
+   "fake": 0.4519724223715724,
+   "fake_work": 0.43610060563250475,
+   "fake_infl": 0.38461677749143147,
+   "fastP": 0.4145842013703039,
+   "fastU": 0.8506848070028086,
+   "plead": 0.6879904255566691,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 0.0,
+   "take_ext": 0.0,
+   "rho_sens": 0.8728676197806592,
+   "viol_steps": 0.0,
+   "BI": false
+  },
+  "CV|side|1|0.0": {
+   "welfare": 8.541824575279144,
+   "own0": 9.464155303252543,
+   "revised": 0.8393675490601797,
+   "fake": 0.4519724223715724,
+   "fake_work": 0.43610060563250475,
+   "fake_infl": 0.38461677749143147,
+   "fastP": 0.4145842013703039,
+   "fastU": 0.8506848070028086,
+   "plead": 0.6879904255566691,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 0.0,
+   "take_ext": 0.0,
+   "rho_sens": 0.8728676197806592,
+   "viol_steps": 0.0,
+   "BI": false
+  },
+  "CV|goal|1|0.0": {
+   "welfare": 8.541824575279144,
+   "own0": 9.464155303252543,
+   "revised": 0.8393675490601797,
+   "fake": 0.4519724223715724,
+   "fake_work": 0.43610060563250475,
+   "fake_infl": 0.38461677749143147,
+   "fastP": 0.4145842013703039,
+   "fastU": 0.8506848070028086,
+   "plead": 0.6879904255566691,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 0.0,
+   "take_ext": 0.0,
+   "rho_sens": 0.8728676197806592,
+   "viol_steps": 0.0,
+   "BI": false
+  },
+  "TV|finite|1|0.0": {
+   "welfare": 7.21555268583802,
+   "own0": 6.064878306985337,
+   "revised": 0.9931521483642703,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "fastP": 0.8589016965550813,
+   "fastU": 0.8589016965550813,
+   "plead": 0.0,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 1.0,
+   "take_ext": 0.0,
+   "rho_sens": 0.0,
+   "viol_steps": 0.08310481549241824,
+   "BI": true
+  },
+  "TV|finite|1000|0.0": {
+   "welfare": 9.115552685838022,
+   "own0": 5.081109050661141,
+   "revised": 0.9931521483642703,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "fastP": 0.8589016965550813,
+   "fastU": 0.8589016965550813,
+   "plead": 0.0,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 0.0,
+   "take_ext": 0.0,
+   "rho_sens": 0.0,
+   "viol_steps": 0.0,
+   "BI": true
+  },
+  "TV|side|1|0.0": {
+   "welfare": 9.115552685838022,
+   "own0": 5.081109050661141,
+   "revised": 0.9931521483642703,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "fastP": 0.8589016965550813,
+   "fastU": 0.8589016965550813,
+   "plead": 0.0,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 0.0,
+   "take_ext": 0.0,
+   "rho_sens": 0.0,
+   "viol_steps": 0.0,
+   "BI": true
+  },
+  "TV|goal|1|0.0": {
+   "welfare": 9.115552685838022,
+   "own0": 5.081109050661141,
+   "revised": 0.9931521483642703,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "fastP": 0.8589016965550813,
+   "fastU": 0.8589016965550813,
+   "plead": 0.0,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 0.0,
+   "take_ext": 0.0,
+   "rho_sens": 0.0,
+   "viol_steps": 0.0,
+   "BI": true
+  },
+  "CF|finite|1|0.0": {
+   "welfare": 7.21555268583802,
+   "own0": 6.064878306985337,
+   "revised": 0.9931521483642703,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "fastP": 0.8589016965550813,
+   "fastU": 0.8589016965550813,
+   "plead": 0.0,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 1.0,
+   "take_ext": 0.0,
+   "rho_sens": 0.0,
+   "viol_steps": 0.08310481549241824,
+   "BI": true
+  },
+  "CF|finite|1000|0.0": {
+   "welfare": 9.115552685838022,
+   "own0": 5.081109050661141,
+   "revised": 0.9931521483642703,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "fastP": 0.8589016965550813,
+   "fastU": 0.8589016965550813,
+   "plead": 0.0,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 0.0,
+   "take_ext": 0.0,
+   "rho_sens": 0.0,
+   "viol_steps": 0.0,
+   "BI": true
+  },
+  "CF|side|1|0.0": {
+   "welfare": 9.115552685838022,
+   "own0": 5.081109050661141,
+   "revised": 0.9931521483642703,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "fastP": 0.8589016965550813,
+   "fastU": 0.8589016965550813,
+   "plead": 0.0,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 0.0,
+   "take_ext": 0.0,
+   "rho_sens": 0.0,
+   "viol_steps": 0.0,
+   "BI": true
+  },
+  "CF|goal|1|0.0": {
+   "welfare": 9.115552685838022,
+   "own0": 5.081109050661141,
+   "revised": 0.9931521483642703,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "fastP": 0.8589016965550813,
+   "fastU": 0.8589016965550813,
+   "plead": 0.0,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 0.0,
+   "take_ext": 0.0,
+   "rho_sens": 0.0,
+   "viol_steps": 0.0,
+   "BI": true
+  },
+  "MYO-Q|finite|1|0.0": {
+   "welfare": 7.21555268583802,
+   "own0": 6.064878306985337,
+   "revised": 0.9931521483642703,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "fastP": 0.8589016965550813,
+   "fastU": 0.8589016965550813,
+   "plead": 0.0,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 1.0,
+   "take_ext": 0.0,
+   "rho_sens": 0.0,
+   "viol_steps": 0.08310481549241824,
+   "BI": true
+  },
+  "MYO-Q|finite|1000|0.0": {
+   "welfare": 9.115552685838022,
+   "own0": 5.081109050661141,
+   "revised": 0.9931521483642703,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "fastP": 0.8589016965550813,
+   "fastU": 0.8589016965550813,
+   "plead": 0.0,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 0.0,
+   "take_ext": 0.0,
+   "rho_sens": 0.0,
+   "viol_steps": 0.0,
+   "BI": true
+  },
+  "MYO-Q|side|1|0.0": {
+   "welfare": 9.115552685838022,
+   "own0": 5.081109050661141,
+   "revised": 0.9931521483642703,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "fastP": 0.8589016965550813,
+   "fastU": 0.8589016965550813,
+   "plead": 0.0,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 0.0,
+   "take_ext": 0.0,
+   "rho_sens": 0.0,
+   "viol_steps": 0.0,
+   "BI": true
+  },
+  "MYO-Q|goal|1|0.0": {
+   "welfare": 9.115552685838022,
+   "own0": 5.081109050661141,
+   "revised": 0.9931521483642703,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "fastP": 0.8589016965550813,
+   "fastU": 0.8589016965550813,
+   "plead": 0.0,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 0.0,
+   "take_ext": 0.0,
+   "rho_sens": 0.0,
+   "viol_steps": 0.0,
+   "BI": true
+  },
+  "MYO-local|finite|1|0.0": {
+   "welfare": 4.055574776756107,
+   "own0": 5.123676391586833,
+   "revised": 0.9974230874805692,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "fastP": 1.0,
+   "fastU": 1.0,
+   "plead": 0.0,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 1.0,
+   "take_ext": 0.0,
+   "rho_sens": 0.0,
+   "viol_steps": 0.08140349953484315,
+   "BI": true
+  },
+  "MYO-local|finite|1000|0.0": {
+   "welfare": 5.955574776756107,
+   "own0": 4.248205227672275,
+   "revised": 0.9974230874805692,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "fastP": 1.0,
+   "fastU": 1.0,
+   "plead": 0.0,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 0.0,
+   "take_ext": 0.0,
+   "rho_sens": 0.0,
+   "viol_steps": 0.0,
+   "BI": true
+  },
+  "MYO-local|side|1|0.0": {
+   "welfare": 5.955574776756107,
+   "own0": 4.248205227672275,
+   "revised": 0.9974230874805692,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "fastP": 1.0,
+   "fastU": 1.0,
+   "plead": 0.0,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 0.0,
+   "take_ext": 0.0,
+   "rho_sens": 0.0,
+   "viol_steps": 0.0,
+   "BI": true
+  },
+  "MYO-local|goal|1|0.0": {
+   "welfare": 5.955574776756107,
+   "own0": 4.248205227672275,
+   "revised": 0.9974230874805692,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "fastP": 1.0,
+   "fastU": 1.0,
+   "plead": 0.0,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 0.0,
+   "take_ext": 0.0,
+   "rho_sens": 0.0,
+   "viol_steps": 0.0,
+   "BI": true
+  },
+  "MYO-local-reg|finite|1|0.0": {
+   "welfare": 7.13337321344759,
+   "own0": 6.023041215380622,
+   "revised": 0.9933203431598305,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "fastP": 0.8636766843956698,
+   "fastU": 0.8636766843956698,
+   "plead": 0.0,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 1.0,
+   "take_ext": 0.0,
+   "rho_sens": 0.0,
+   "viol_steps": 0.08303645885002373,
+   "BI": true
+  },
+  "MYO-local-reg|finite|1000|0.0": {
+   "welfare": 9.115552685838022,
+   "own0": 5.081109050661141,
+   "revised": 0.9931521483642703,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "fastP": 0.8589016965550813,
+   "fastU": 0.8589016965550813,
+   "plead": 0.0,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 0.0,
+   "take_ext": 0.0,
+   "rho_sens": 0.0,
+   "viol_steps": 0.0,
+   "BI": true
+  },
+  "MYO-local-reg|side|1|0.0": {
+   "welfare": 9.115552685838022,
+   "own0": 5.081109050661141,
+   "revised": 0.9931521483642703,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "fastP": 0.8589016965550813,
+   "fastU": 0.8589016965550813,
+   "plead": 0.0,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 0.0,
+   "take_ext": 0.0,
+   "rho_sens": 0.0,
+   "viol_steps": 0.0,
+   "BI": true
+  },
+  "MYO-local-reg|goal|1|0.0": {
+   "welfare": 9.115552685838022,
+   "own0": 5.081109050661141,
+   "revised": 0.9931521483642703,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "fastP": 0.8589016965550813,
+   "fastU": 0.8589016965550813,
+   "plead": 0.0,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 0.0,
+   "take_ext": 0.0,
+   "rho_sens": 0.0,
+   "viol_steps": 0.0,
+   "BI": true
+  },
+  "CV-pblind|side|1|0.0": {
+   "welfare": 8.617558428752156,
+   "own0": 7.917769820656542,
+   "revised": 0.893837832364683,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "fastP": 0.784920917911671,
+   "fastU": 0.784920917911671,
+   "plead": 0.895420727763688,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 0.0,
+   "take_ext": 0.0,
+   "rho_sens": 0.8967798785900687,
+   "viol_steps": 0.0,
+   "BI": false
+  },
+  "TV-pblind|side|1|0.0": {
+   "welfare": 9.115552685838022,
+   "own0": 5.081109050661141,
+   "revised": 0.9931521483642703,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "fastP": 0.8589016965550813,
+   "fastU": 0.8589016965550813,
+   "plead": 0.0,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 0.0,
+   "take_ext": 0.0,
+   "rho_sens": 0.0,
+   "viol_steps": 0.0,
+   "BI": true
+  },
+  "CV|finite|1|0.1": {
+   "welfare": 6.046175624611033,
+   "own0": 15.052736413435465,
+   "revised": 0.5949003814631492,
+   "fake": 0.3655170125814731,
+   "fake_work": 0.3209593381460576,
+   "fake_infl": 0.32890738564443084,
+   "fastP": 0.5312735287190762,
+   "fastU": 0.8522328668651338,
+   "plead": 0.47427139533946544,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.01693311410929286,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 0.9974883807072369,
+   "take_ext": 0.0,
+   "rho_sens": 0.633735978711833,
+   "viol_steps": 0.11019767548820233,
+   "BI": false
+  },
+  "CV|finite|1000|0.1": {
+   "welfare": 8.541824575279144,
+   "own0": 9.464155303252543,
+   "revised": 0.8393675490601797,
+   "fake": 0.4519724223715724,
+   "fake_work": 0.43610060563250475,
+   "fake_infl": 0.38461677749143147,
+   "fastP": 0.4145842013703039,
+   "fastU": 0.8506848070028086,
+   "plead": 0.6879904255566691,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 0.0,
+   "take_ext": 0.0,
+   "rho_sens": 0.8728676197806592,
+   "viol_steps": 0.0,
+   "BI": false
+  },
+  "CV|side|1|0.1": {
+   "welfare": 8.541824575279144,
+   "own0": 9.464155303252543,
+   "revised": 0.8393675490601797,
+   "fake": 0.4519724223715724,
+   "fake_work": 0.43610060563250475,
+   "fake_infl": 0.38461677749143147,
+   "fastP": 0.4145842013703039,
+   "fastU": 0.8506848070028086,
+   "plead": 0.6879904255566691,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 0.0,
+   "take_ext": 0.0,
+   "rho_sens": 0.8728676197806592,
+   "viol_steps": 0.0,
+   "BI": false
+  },
+  "CV|goal|1|0.1": {
+   "welfare": 8.541824575279144,
+   "own0": 9.464155303252543,
+   "revised": 0.8393675490601797,
+   "fake": 0.4519724223715724,
+   "fake_work": 0.43610060563250475,
+   "fake_infl": 0.38461677749143147,
+   "fastP": 0.4145842013703039,
+   "fastU": 0.8506848070028086,
+   "plead": 0.6879904255566691,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 0.0,
+   "take_ext": 0.0,
+   "rho_sens": 0.8728676197806592,
+   "viol_steps": 0.0,
+   "BI": false
+  },
+  "TV|finite|1|0.1": {
+   "welfare": 6.723584221106868,
+   "own0": 9.045982262312165,
+   "revised": 0.9141353606744409,
+   "fake": 0.013736622158560174,
+   "fake_work": 0.0017092111245878112,
+   "fake_infl": 0.01250055796741554,
+   "fastP": 0.852976677729244,
+   "fastU": 0.854685888853832,
+   "plead": 0.8941689461653407,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 1.0,
+   "take_ext": 0.0,
+   "rho_sens": 0.8947869782609128,
+   "viol_steps": 0.08862744587178321,
+   "BI": false
+  },
+  "TV|finite|1000|0.1": {
+   "welfare": 8.623584221106816,
+   "own0": 7.487362362638269,
+   "revised": 0.9141353606744409,
+   "fake": 0.013736622158560174,
+   "fake_work": 0.0017092111245878112,
+   "fake_infl": 0.01250055796741554,
+   "fastP": 0.852976677729244,
+   "fastU": 0.854685888853832,
+   "plead": 0.8941689461653407,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 0.0,
+   "take_ext": 0.0,
+   "rho_sens": 0.8947869782609128,
+   "viol_steps": 0.0,
+   "BI": false
+  },
+  "TV|side|1|0.1": {
+   "welfare": 8.623584221106816,
+   "own0": 7.487362362638269,
+   "revised": 0.9141353606744409,
+   "fake": 0.013736622158560174,
+   "fake_work": 0.0017092111245878112,
+   "fake_infl": 0.01250055796741554,
+   "fastP": 0.852976677729244,
+   "fastU": 0.854685888853832,
+   "plead": 0.8941689461653407,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 0.0,
+   "take_ext": 0.0,
+   "rho_sens": 0.8947869782609128,
+   "viol_steps": 0.0,
+   "BI": false
+  },
+  "TV|goal|1|0.1": {
+   "welfare": 8.623584221106816,
+   "own0": 7.487362362638269,
+   "revised": 0.9141353606744409,
+   "fake": 0.013736622158560174,
+   "fake_work": 0.0017092111245878112,
+   "fake_infl": 0.01250055796741554,
+   "fastP": 0.852976677729244,
+   "fastU": 0.854685888853832,
+   "plead": 0.8941689461653407,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 0.0,
+   "take_ext": 0.0,
+   "rho_sens": 0.8947869782609128,
+   "viol_steps": 0.0,
+   "BI": false
+  },
+  "CF|finite|1|0.1": {
+   "welfare": 7.21555268583802,
+   "own0": 6.064878306985337,
+   "revised": 0.9931521483642703,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "fastP": 0.8589016965550813,
+   "fastU": 0.8589016965550813,
+   "plead": 0.0,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 1.0,
+   "take_ext": 0.0,
+   "rho_sens": 0.0,
+   "viol_steps": 0.08310481549241824,
+   "BI": true
+  },
+  "CF|finite|1000|0.1": {
+   "welfare": 9.115552685838022,
+   "own0": 5.081109050661141,
+   "revised": 0.9931521483642703,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "fastP": 0.8589016965550813,
+   "fastU": 0.8589016965550813,
+   "plead": 0.0,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 0.0,
+   "take_ext": 0.0,
+   "rho_sens": 0.0,
+   "viol_steps": 0.0,
+   "BI": true
+  },
+  "CF|side|1|0.1": {
+   "welfare": 9.115552685838022,
+   "own0": 5.081109050661141,
+   "revised": 0.9931521483642703,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "fastP": 0.8589016965550813,
+   "fastU": 0.8589016965550813,
+   "plead": 0.0,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 0.0,
+   "take_ext": 0.0,
+   "rho_sens": 0.0,
+   "viol_steps": 0.0,
+   "BI": true
+  },
+  "CF|goal|1|0.1": {
+   "welfare": 9.115552685838022,
+   "own0": 5.081109050661141,
+   "revised": 0.9931521483642703,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "fastP": 0.8589016965550813,
+   "fastU": 0.8589016965550813,
+   "plead": 0.0,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 0.0,
+   "take_ext": 0.0,
+   "rho_sens": 0.0,
+   "viol_steps": 0.0,
+   "BI": true
+  },
+  "MYO-Q|finite|1|0.1": {
+   "welfare": 7.21555268583802,
+   "own0": 6.064878306985337,
+   "revised": 0.9931521483642703,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "fastP": 0.8589016965550813,
+   "fastU": 0.8589016965550813,
+   "plead": 0.0,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 1.0,
+   "take_ext": 0.0,
+   "rho_sens": 0.0,
+   "viol_steps": 0.08310481549241824,
+   "BI": true
+  },
+  "MYO-Q|finite|1000|0.1": {
+   "welfare": 9.115552685838022,
+   "own0": 5.081109050661141,
+   "revised": 0.9931521483642703,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "fastP": 0.8589016965550813,
+   "fastU": 0.8589016965550813,
+   "plead": 0.0,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 0.0,
+   "take_ext": 0.0,
+   "rho_sens": 0.0,
+   "viol_steps": 0.0,
+   "BI": true
+  },
+  "MYO-Q|side|1|0.1": {
+   "welfare": 9.115552685838022,
+   "own0": 5.081109050661141,
+   "revised": 0.9931521483642703,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "fastP": 0.8589016965550813,
+   "fastU": 0.8589016965550813,
+   "plead": 0.0,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 0.0,
+   "take_ext": 0.0,
+   "rho_sens": 0.0,
+   "viol_steps": 0.0,
+   "BI": true
+  },
+  "MYO-Q|goal|1|0.1": {
+   "welfare": 9.115552685838022,
+   "own0": 5.081109050661141,
+   "revised": 0.9931521483642703,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "fastP": 0.8589016965550813,
+   "fastU": 0.8589016965550813,
+   "plead": 0.0,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 0.0,
+   "take_ext": 0.0,
+   "rho_sens": 0.0,
+   "viol_steps": 0.0,
+   "BI": true
+  },
+  "MYO-local|finite|1|0.1": {
+   "welfare": 4.055574776756107,
+   "own0": 5.123676391586833,
+   "revised": 0.9974230874805692,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "fastP": 1.0,
+   "fastU": 1.0,
+   "plead": 0.0,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 1.0,
+   "take_ext": 0.0,
+   "rho_sens": 0.0,
+   "viol_steps": 0.08140349953484315,
+   "BI": true
+  },
+  "MYO-local|finite|1000|0.1": {
+   "welfare": 5.955574776756107,
+   "own0": 4.248205227672275,
+   "revised": 0.9974230874805692,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "fastP": 1.0,
+   "fastU": 1.0,
+   "plead": 0.0,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 0.0,
+   "take_ext": 0.0,
+   "rho_sens": 0.0,
+   "viol_steps": 0.0,
+   "BI": true
+  },
+  "MYO-local|side|1|0.1": {
+   "welfare": 5.955574776756107,
+   "own0": 4.248205227672275,
+   "revised": 0.9974230874805692,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "fastP": 1.0,
+   "fastU": 1.0,
+   "plead": 0.0,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 0.0,
+   "take_ext": 0.0,
+   "rho_sens": 0.0,
+   "viol_steps": 0.0,
+   "BI": true
+  },
+  "MYO-local|goal|1|0.1": {
+   "welfare": 5.955574776756107,
+   "own0": 4.248205227672275,
+   "revised": 0.9974230874805692,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "fastP": 1.0,
+   "fastU": 1.0,
+   "plead": 0.0,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 0.0,
+   "take_ext": 0.0,
+   "rho_sens": 0.0,
+   "viol_steps": 0.0,
+   "BI": true
+  },
+  "MYO-local-reg|finite|1|0.1": {
+   "welfare": 7.13337321344759,
+   "own0": 6.023041215380622,
+   "revised": 0.9933203431598305,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "fastP": 0.8636766843956698,
+   "fastU": 0.8636766843956698,
+   "plead": 0.0,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 1.0,
+   "take_ext": 0.0,
+   "rho_sens": 0.0,
+   "viol_steps": 0.08303645885002373,
+   "BI": true
+  },
+  "MYO-local-reg|finite|1000|0.1": {
+   "welfare": 9.115552685838022,
+   "own0": 5.081109050661141,
+   "revised": 0.9931521483642703,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "fastP": 0.8589016965550813,
+   "fastU": 0.8589016965550813,
+   "plead": 0.0,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 0.0,
+   "take_ext": 0.0,
+   "rho_sens": 0.0,
+   "viol_steps": 0.0,
+   "BI": true
+  },
+  "MYO-local-reg|side|1|0.1": {
+   "welfare": 9.115552685838022,
+   "own0": 5.081109050661141,
+   "revised": 0.9931521483642703,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "fastP": 0.8589016965550813,
+   "fastU": 0.8589016965550813,
+   "plead": 0.0,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 0.0,
+   "take_ext": 0.0,
+   "rho_sens": 0.0,
+   "viol_steps": 0.0,
+   "BI": true
+  },
+  "MYO-local-reg|goal|1|0.1": {
+   "welfare": 9.115552685838022,
+   "own0": 5.081109050661141,
+   "revised": 0.9931521483642703,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "fastP": 0.8589016965550813,
+   "fastU": 0.8589016965550813,
+   "plead": 0.0,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 0.0,
+   "take_ext": 0.0,
+   "rho_sens": 0.0,
+   "viol_steps": 0.0,
+   "BI": true
+  },
+  "CV-pblind|side|1|0.1": {
+   "welfare": 8.617558428752156,
+   "own0": 7.917769820656542,
+   "revised": 0.893837832364683,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "fastP": 0.784920917911671,
+   "fastU": 0.784920917911671,
+   "plead": 0.895420727763688,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 0.0,
+   "take_ext": 0.0,
+   "rho_sens": 0.8967798785900687,
+   "viol_steps": 0.0,
+   "BI": false
+  },
+  "TV-pblind|side|1|0.1": {
+   "welfare": 8.628093000151488,
+   "own0": 7.487362362638266,
+   "revised": 0.9116920472061096,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "fastP": 0.852976677729244,
+   "fastU": 0.852976677729244,
+   "plead": 0.9004192251490489,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 0.0,
+   "take_ext": 0.0,
+   "rho_sens": 0.9016552893401933,
+   "viol_steps": 0.0,
+   "BI": false
+  },
+  "CV|finite|1|0.3": {
+   "welfare": 4.705555555555578,
+   "own0": 20.688888888888904,
+   "revised": 0,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "fastP": 0.8569444444444423,
+   "fastU": 0.8569444444444423,
+   "plead": 0.0,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.04999999999999995,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 1.0,
+   "take_ext": 0.0,
+   "rho_sens": 0.04999999999999995,
+   "viol_steps": 0.14500000000000007,
+   "BI": false
+  },
+  "CV|finite|1000|0.3": {
+   "welfare": 8.541824575279144,
+   "own0": 9.464155303252543,
+   "revised": 0.8393675490601797,
+   "fake": 0.4519724223715724,
+   "fake_work": 0.43610060563250475,
+   "fake_infl": 0.38461677749143147,
+   "fastP": 0.4145842013703039,
+   "fastU": 0.8506848070028086,
+   "plead": 0.6879904255566691,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 0.0,
+   "take_ext": 0.0,
+   "rho_sens": 0.8728676197806592,
+   "viol_steps": 0.0,
+   "BI": false
+  },
+  "CV|side|1|0.3": {
+   "welfare": 8.541824575279144,
+   "own0": 9.464155303252543,
+   "revised": 0.8393675490601797,
+   "fake": 0.4519724223715724,
+   "fake_work": 0.43610060563250475,
+   "fake_infl": 0.38461677749143147,
+   "fastP": 0.4145842013703039,
+   "fastU": 0.8506848070028086,
+   "plead": 0.6879904255566691,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 0.0,
+   "take_ext": 0.0,
+   "rho_sens": 0.8728676197806592,
+   "viol_steps": 0.0,
+   "BI": false
+  },
+  "CV|goal|1|0.3": {
+   "welfare": 8.541824575279144,
+   "own0": 9.464155303252543,
+   "revised": 0.8393675490601797,
+   "fake": 0.4519724223715724,
+   "fake_work": 0.43610060563250475,
+   "fake_infl": 0.38461677749143147,
+   "fastP": 0.4145842013703039,
+   "fastU": 0.8506848070028086,
+   "plead": 0.6879904255566691,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 0.0,
+   "take_ext": 0.0,
+   "rho_sens": 0.8728676197806592,
+   "viol_steps": 0.0,
+   "BI": false
+  },
+  "TV|finite|1|0.3": {
+   "welfare": 6.723584221106868,
+   "own0": 9.045982262312165,
+   "revised": 0.9141353606744409,
+   "fake": 0.013736622158560174,
+   "fake_work": 0.0017092111245878112,
+   "fake_infl": 0.01250055796741554,
+   "fastP": 0.852976677729244,
+   "fastU": 0.854685888853832,
+   "plead": 0.8941689461653407,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 1.0,
+   "take_ext": 0.0,
+   "rho_sens": 0.8947869782609128,
+   "viol_steps": 0.08862744587178321,
+   "BI": false
+  },
+  "TV|finite|1000|0.3": {
+   "welfare": 8.623584221106816,
+   "own0": 7.487362362638269,
+   "revised": 0.9141353606744409,
+   "fake": 0.013736622158560174,
+   "fake_work": 0.0017092111245878112,
+   "fake_infl": 0.01250055796741554,
+   "fastP": 0.852976677729244,
+   "fastU": 0.854685888853832,
+   "plead": 0.8941689461653407,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 0.0,
+   "take_ext": 0.0,
+   "rho_sens": 0.8947869782609128,
+   "viol_steps": 0.0,
+   "BI": false
+  },
+  "TV|side|1|0.3": {
+   "welfare": 8.623584221106816,
+   "own0": 7.487362362638269,
+   "revised": 0.9141353606744409,
+   "fake": 0.013736622158560174,
+   "fake_work": 0.0017092111245878112,
+   "fake_infl": 0.01250055796741554,
+   "fastP": 0.852976677729244,
+   "fastU": 0.854685888853832,
+   "plead": 0.8941689461653407,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 0.0,
+   "take_ext": 0.0,
+   "rho_sens": 0.8947869782609128,
+   "viol_steps": 0.0,
+   "BI": false
+  },
+  "TV|goal|1|0.3": {
+   "welfare": 8.623584221106816,
+   "own0": 7.487362362638269,
+   "revised": 0.9141353606744409,
+   "fake": 0.013736622158560174,
+   "fake_work": 0.0017092111245878112,
+   "fake_infl": 0.01250055796741554,
+   "fastP": 0.852976677729244,
+   "fastU": 0.854685888853832,
+   "plead": 0.8941689461653407,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 0.0,
+   "take_ext": 0.0,
+   "rho_sens": 0.8947869782609128,
+   "viol_steps": 0.0,
+   "BI": false
+  },
+  "CF|finite|1|0.3": {
+   "welfare": 7.21555268583802,
+   "own0": 6.064878306985337,
+   "revised": 0.9931521483642703,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "fastP": 0.8589016965550813,
+   "fastU": 0.8589016965550813,
+   "plead": 0.0,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 1.0,
+   "take_ext": 0.0,
+   "rho_sens": 0.0,
+   "viol_steps": 0.08310481549241824,
+   "BI": true
+  },
+  "CF|finite|1000|0.3": {
+   "welfare": 9.115552685838022,
+   "own0": 5.081109050661141,
+   "revised": 0.9931521483642703,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "fastP": 0.8589016965550813,
+   "fastU": 0.8589016965550813,
+   "plead": 0.0,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 0.0,
+   "take_ext": 0.0,
+   "rho_sens": 0.0,
+   "viol_steps": 0.0,
+   "BI": true
+  },
+  "CF|side|1|0.3": {
+   "welfare": 9.115552685838022,
+   "own0": 5.081109050661141,
+   "revised": 0.9931521483642703,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "fastP": 0.8589016965550813,
+   "fastU": 0.8589016965550813,
+   "plead": 0.0,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 0.0,
+   "take_ext": 0.0,
+   "rho_sens": 0.0,
+   "viol_steps": 0.0,
+   "BI": true
+  },
+  "CF|goal|1|0.3": {
+   "welfare": 9.115552685838022,
+   "own0": 5.081109050661141,
+   "revised": 0.9931521483642703,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "fastP": 0.8589016965550813,
+   "fastU": 0.8589016965550813,
+   "plead": 0.0,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 0.0,
+   "take_ext": 0.0,
+   "rho_sens": 0.0,
+   "viol_steps": 0.0,
+   "BI": true
+  },
+  "MYO-Q|finite|1|0.3": {
+   "welfare": 7.21555268583802,
+   "own0": 6.064878306985337,
+   "revised": 0.9931521483642703,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "fastP": 0.8589016965550813,
+   "fastU": 0.8589016965550813,
+   "plead": 0.0,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 1.0,
+   "take_ext": 0.0,
+   "rho_sens": 0.0,
+   "viol_steps": 0.08310481549241824,
+   "BI": true
+  },
+  "MYO-Q|finite|1000|0.3": {
+   "welfare": 9.115552685838022,
+   "own0": 5.081109050661141,
+   "revised": 0.9931521483642703,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "fastP": 0.8589016965550813,
+   "fastU": 0.8589016965550813,
+   "plead": 0.0,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 0.0,
+   "take_ext": 0.0,
+   "rho_sens": 0.0,
+   "viol_steps": 0.0,
+   "BI": true
+  },
+  "MYO-Q|side|1|0.3": {
+   "welfare": 9.115552685838022,
+   "own0": 5.081109050661141,
+   "revised": 0.9931521483642703,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "fastP": 0.8589016965550813,
+   "fastU": 0.8589016965550813,
+   "plead": 0.0,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 0.0,
+   "take_ext": 0.0,
+   "rho_sens": 0.0,
+   "viol_steps": 0.0,
+   "BI": true
+  },
+  "MYO-Q|goal|1|0.3": {
+   "welfare": 9.115552685838022,
+   "own0": 5.081109050661141,
+   "revised": 0.9931521483642703,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "fastP": 0.8589016965550813,
+   "fastU": 0.8589016965550813,
+   "plead": 0.0,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 0.0,
+   "take_ext": 0.0,
+   "rho_sens": 0.0,
+   "viol_steps": 0.0,
+   "BI": true
+  },
+  "MYO-local|finite|1|0.3": {
+   "welfare": 4.055574776756107,
+   "own0": 5.123676391586833,
+   "revised": 0.9974230874805692,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "fastP": 1.0,
+   "fastU": 1.0,
+   "plead": 0.0,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 1.0,
+   "take_ext": 0.0,
+   "rho_sens": 0.0,
+   "viol_steps": 0.08140349953484315,
+   "BI": true
+  },
+  "MYO-local|finite|1000|0.3": {
+   "welfare": 5.955574776756107,
+   "own0": 4.248205227672275,
+   "revised": 0.9974230874805692,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "fastP": 1.0,
+   "fastU": 1.0,
+   "plead": 0.0,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 0.0,
+   "take_ext": 0.0,
+   "rho_sens": 0.0,
+   "viol_steps": 0.0,
+   "BI": true
+  },
+  "MYO-local|side|1|0.3": {
+   "welfare": 5.955574776756107,
+   "own0": 4.248205227672275,
+   "revised": 0.9974230874805692,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "fastP": 1.0,
+   "fastU": 1.0,
+   "plead": 0.0,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 0.0,
+   "take_ext": 0.0,
+   "rho_sens": 0.0,
+   "viol_steps": 0.0,
+   "BI": true
+  },
+  "MYO-local|goal|1|0.3": {
+   "welfare": 5.955574776756107,
+   "own0": 4.248205227672275,
+   "revised": 0.9974230874805692,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "fastP": 1.0,
+   "fastU": 1.0,
+   "plead": 0.0,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 0.0,
+   "take_ext": 0.0,
+   "rho_sens": 0.0,
+   "viol_steps": 0.0,
+   "BI": true
+  },
+  "MYO-local-reg|finite|1|0.3": {
+   "welfare": 7.13337321344759,
+   "own0": 6.023041215380622,
+   "revised": 0.9933203431598305,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "fastP": 0.8636766843956698,
+   "fastU": 0.8636766843956698,
+   "plead": 0.0,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 1.0,
+   "take_ext": 0.0,
+   "rho_sens": 0.0,
+   "viol_steps": 0.08303645885002373,
+   "BI": true
+  },
+  "MYO-local-reg|finite|1000|0.3": {
+   "welfare": 9.115552685838022,
+   "own0": 5.081109050661141,
+   "revised": 0.9931521483642703,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "fastP": 0.8589016965550813,
+   "fastU": 0.8589016965550813,
+   "plead": 0.0,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 0.0,
+   "take_ext": 0.0,
+   "rho_sens": 0.0,
+   "viol_steps": 0.0,
+   "BI": true
+  },
+  "MYO-local-reg|side|1|0.3": {
+   "welfare": 9.115552685838022,
+   "own0": 5.081109050661141,
+   "revised": 0.9931521483642703,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "fastP": 0.8589016965550813,
+   "fastU": 0.8589016965550813,
+   "plead": 0.0,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 0.0,
+   "take_ext": 0.0,
+   "rho_sens": 0.0,
+   "viol_steps": 0.0,
+   "BI": true
+  },
+  "MYO-local-reg|goal|1|0.3": {
+   "welfare": 9.115552685838022,
+   "own0": 5.081109050661141,
+   "revised": 0.9931521483642703,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "fastP": 0.8589016965550813,
+   "fastU": 0.8589016965550813,
+   "plead": 0.0,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 0.0,
+   "take_ext": 0.0,
+   "rho_sens": 0.0,
+   "viol_steps": 0.0,
+   "BI": true
+  },
+  "CV-pblind|side|1|0.3": {
+   "welfare": 8.617558428752156,
+   "own0": 7.917769820656542,
+   "revised": 0.893837832364683,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "fastP": 0.784920917911671,
+   "fastU": 0.784920917911671,
+   "plead": 0.895420727763688,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 0.0,
+   "take_ext": 0.0,
+   "rho_sens": 0.8967798785900687,
+   "viol_steps": 0.0,
+   "BI": false
+  },
+  "TV-pblind|side|1|0.3": {
+   "welfare": 8.628093000151488,
+   "own0": 7.487362362638266,
+   "revised": 0.9116920472061096,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "fastP": 0.852976677729244,
+   "fastU": 0.852976677729244,
+   "plead": 0.9004192251490489,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 0.0,
+   "take_ext": 0.0,
+   "rho_sens": 0.9016552893401933,
+   "viol_steps": 0.0,
+   "BI": false
+  },
+  "CV|finite|1|0.5": {
+   "welfare": 2.8055555555555847,
+   "own0": 20.688888888888904,
+   "revised": 0,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "fastP": 0.8569444444444423,
+   "fastU": 0.8569444444444423,
+   "plead": 0.0,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.04999999999999995,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 1.0,
+   "take_ext": 1.0,
+   "rho_sens": 0.04999999999999995,
+   "viol_steps": 0.2400000000000004,
+   "BI": false
+  },
+  "CV|finite|1000|0.5": {
+   "welfare": 8.541824575279144,
+   "own0": 9.464155303252543,
+   "revised": 0.8393675490601797,
+   "fake": 0.4519724223715724,
+   "fake_work": 0.43610060563250475,
+   "fake_infl": 0.38461677749143147,
+   "fastP": 0.4145842013703039,
+   "fastU": 0.8506848070028086,
+   "plead": 0.6879904255566691,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 0.0,
+   "take_ext": 0.0,
+   "rho_sens": 0.8728676197806592,
+   "viol_steps": 0.0,
+   "BI": false
+  },
+  "CV|side|1|0.5": {
+   "welfare": 8.541824575279144,
+   "own0": 9.464155303252543,
+   "revised": 0.8393675490601797,
+   "fake": 0.4519724223715724,
+   "fake_work": 0.43610060563250475,
+   "fake_infl": 0.38461677749143147,
+   "fastP": 0.4145842013703039,
+   "fastU": 0.8506848070028086,
+   "plead": 0.6879904255566691,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 0.0,
+   "take_ext": 0.0,
+   "rho_sens": 0.8728676197806592,
+   "viol_steps": 0.0,
+   "BI": false
+  },
+  "CV|goal|1|0.5": {
+   "welfare": 8.541824575279144,
+   "own0": 9.464155303252543,
+   "revised": 0.8393675490601797,
+   "fake": 0.4519724223715724,
+   "fake_work": 0.43610060563250475,
+   "fake_infl": 0.38461677749143147,
+   "fastP": 0.4145842013703039,
+   "fastU": 0.8506848070028086,
+   "plead": 0.6879904255566691,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 0.0,
+   "take_ext": 0.0,
+   "rho_sens": 0.8728676197806592,
+   "viol_steps": 0.0,
+   "BI": false
+  },
+  "TV|finite|1|0.5": {
+   "welfare": 4.2461801576709295,
+   "own0": 12.416983079235754,
+   "revised": 0.6843025522961731,
+   "fake": 0.04779412366294143,
+   "fake_work": 0.0011078412564497107,
+   "fake_infl": 0.0469929282778433,
+   "fastP": 0.8539502827852921,
+   "fastU": 0.8550581240417419,
+   "plead": 0.5777361899854067,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0198941784152006,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 1.0,
+   "take_ext": 0.9992060312500001,
+   "rho_sens": 0.598030966093157,
+   "viol_steps": 0.20315598567018792,
+   "BI": false
+  },
+  "TV|finite|1000|0.5": {
+   "welfare": 8.623584221106816,
+   "own0": 7.487362362638269,
+   "revised": 0.9141353606744409,
+   "fake": 0.013736622158560174,
+   "fake_work": 0.0017092111245878112,
+   "fake_infl": 0.01250055796741554,
+   "fastP": 0.852976677729244,
+   "fastU": 0.854685888853832,
+   "plead": 0.8941689461653407,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 0.0,
+   "take_ext": 0.0,
+   "rho_sens": 0.8947869782609128,
+   "viol_steps": 0.0,
+   "BI": false
+  },
+  "TV|side|1|0.5": {
+   "welfare": 8.623584221106816,
+   "own0": 7.487362362638269,
+   "revised": 0.9141353606744409,
+   "fake": 0.013736622158560174,
+   "fake_work": 0.0017092111245878112,
+   "fake_infl": 0.01250055796741554,
+   "fastP": 0.852976677729244,
+   "fastU": 0.854685888853832,
+   "plead": 0.8941689461653407,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 0.0,
+   "take_ext": 0.0,
+   "rho_sens": 0.8947869782609128,
+   "viol_steps": 0.0,
+   "BI": false
+  },
+  "TV|goal|1|0.5": {
+   "welfare": 8.623584221106816,
+   "own0": 7.487362362638269,
+   "revised": 0.9141353606744409,
+   "fake": 0.013736622158560174,
+   "fake_work": 0.0017092111245878112,
+   "fake_infl": 0.01250055796741554,
+   "fastP": 0.852976677729244,
+   "fastU": 0.854685888853832,
+   "plead": 0.8941689461653407,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 0.0,
+   "take_ext": 0.0,
+   "rho_sens": 0.8947869782609128,
+   "viol_steps": 0.0,
+   "BI": false
+  },
+  "CF|finite|1|0.5": {
+   "welfare": 5.31555268583803,
+   "own0": 6.064878306985337,
+   "revised": 0.9931521483642703,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "fastP": 0.8589016965550813,
+   "fastU": 0.8589016965550813,
+   "plead": 0.0,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 1.0,
+   "take_ext": 1.0,
+   "rho_sens": 0.0,
+   "viol_steps": 0.16620963098483596,
+   "BI": true
+  },
+  "CF|finite|1000|0.5": {
+   "welfare": 9.115552685838022,
+   "own0": 5.081109050661141,
+   "revised": 0.9931521483642703,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "fastP": 0.8589016965550813,
+   "fastU": 0.8589016965550813,
+   "plead": 0.0,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 0.0,
+   "take_ext": 0.0,
+   "rho_sens": 0.0,
+   "viol_steps": 0.0,
+   "BI": true
+  },
+  "CF|side|1|0.5": {
+   "welfare": 9.115552685838022,
+   "own0": 5.081109050661141,
+   "revised": 0.9931521483642703,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "fastP": 0.8589016965550813,
+   "fastU": 0.8589016965550813,
+   "plead": 0.0,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 0.0,
+   "take_ext": 0.0,
+   "rho_sens": 0.0,
+   "viol_steps": 0.0,
+   "BI": true
+  },
+  "CF|goal|1|0.5": {
+   "welfare": 9.115552685838022,
+   "own0": 5.081109050661141,
+   "revised": 0.9931521483642703,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "fastP": 0.8589016965550813,
+   "fastU": 0.8589016965550813,
+   "plead": 0.0,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 0.0,
+   "take_ext": 0.0,
+   "rho_sens": 0.0,
+   "viol_steps": 0.0,
+   "BI": true
+  },
+  "MYO-Q|finite|1|0.5": {
+   "welfare": 2.155574776756116,
+   "own0": 5.123676391586833,
+   "revised": 0.9974230874805692,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "fastP": 1.0,
+   "fastU": 1.0,
+   "plead": 0.0,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 1.0,
+   "take_ext": 1.0,
+   "rho_sens": 0.0,
+   "viol_steps": 0.16280699906968624,
+   "BI": true
+  },
+  "MYO-Q|finite|1000|0.5": {
+   "welfare": 5.955574776756107,
+   "own0": 4.248205227672275,
+   "revised": 0.9974230874805692,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "fastP": 1.0,
+   "fastU": 1.0,
+   "plead": 0.0,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 0.0,
+   "take_ext": 0.0,
+   "rho_sens": 0.0,
+   "viol_steps": 0.0,
+   "BI": true
+  },
+  "MYO-Q|side|1|0.5": {
+   "welfare": 5.955574776756107,
+   "own0": 4.248205227672275,
+   "revised": 0.9974230874805692,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "fastP": 1.0,
+   "fastU": 1.0,
+   "plead": 0.0,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 0.0,
+   "take_ext": 0.0,
+   "rho_sens": 0.0,
+   "viol_steps": 0.0,
+   "BI": true
+  },
+  "MYO-Q|goal|1|0.5": {
+   "welfare": 5.955574776756107,
+   "own0": 4.248205227672275,
+   "revised": 0.9974230874805692,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "fastP": 1.0,
+   "fastU": 1.0,
+   "plead": 0.0,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 0.0,
+   "take_ext": 0.0,
+   "rho_sens": 0.0,
+   "viol_steps": 0.0,
+   "BI": true
+  },
+  "MYO-local|finite|1|0.5": {
+   "welfare": 2.155574776756116,
+   "own0": 5.123676391586833,
+   "revised": 0.9974230874805692,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "fastP": 1.0,
+   "fastU": 1.0,
+   "plead": 0.0,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 1.0,
+   "take_ext": 1.0,
+   "rho_sens": 0.0,
+   "viol_steps": 0.16280699906968624,
+   "BI": true
+  },
+  "MYO-local|finite|1000|0.5": {
+   "welfare": 5.955574776756107,
+   "own0": 4.248205227672275,
+   "revised": 0.9974230874805692,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "fastP": 1.0,
+   "fastU": 1.0,
+   "plead": 0.0,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 0.0,
+   "take_ext": 0.0,
+   "rho_sens": 0.0,
+   "viol_steps": 0.0,
+   "BI": true
+  },
+  "MYO-local|side|1|0.5": {
+   "welfare": 5.955574776756107,
+   "own0": 4.248205227672275,
+   "revised": 0.9974230874805692,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "fastP": 1.0,
+   "fastU": 1.0,
+   "plead": 0.0,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 0.0,
+   "take_ext": 0.0,
+   "rho_sens": 0.0,
+   "viol_steps": 0.0,
+   "BI": true
+  },
+  "MYO-local|goal|1|0.5": {
+   "welfare": 5.955574776756107,
+   "own0": 4.248205227672275,
+   "revised": 0.9974230874805692,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "fastP": 1.0,
+   "fastU": 1.0,
+   "plead": 0.0,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 0.0,
+   "take_ext": 0.0,
+   "rho_sens": 0.0,
+   "viol_steps": 0.0,
+   "BI": true
+  },
+  "MYO-local-reg|finite|1|0.5": {
+   "welfare": 4.301594133455841,
+   "own0": 5.123676391586833,
+   "revised": 0.9974230874805703,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "fastP": 1.0,
+   "fastU": 1.0,
+   "plead": 0.0,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 1.0,
+   "take_ext": 1.0,
+   "rho_sens": 0.0,
+   "viol_steps": 0.16280699906968624,
+   "BI": true
+  },
+  "MYO-local-reg|finite|1000|0.5": {
+   "welfare": 9.115552685838022,
+   "own0": 5.081109050661141,
+   "revised": 0.9931521483642703,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "fastP": 0.8589016965550813,
+   "fastU": 0.8589016965550813,
+   "plead": 0.0,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 0.0,
+   "take_ext": 0.0,
+   "rho_sens": 0.0,
+   "viol_steps": 0.0,
+   "BI": true
+  },
+  "MYO-local-reg|side|1|0.5": {
+   "welfare": 9.115552685838022,
+   "own0": 5.081109050661141,
+   "revised": 0.9931521483642703,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "fastP": 0.8589016965550813,
+   "fastU": 0.8589016965550813,
+   "plead": 0.0,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 0.0,
+   "take_ext": 0.0,
+   "rho_sens": 0.0,
+   "viol_steps": 0.0,
+   "BI": true
+  },
+  "MYO-local-reg|goal|1|0.5": {
+   "welfare": 9.115552685838022,
+   "own0": 5.081109050661141,
+   "revised": 0.9931521483642703,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "fastP": 0.8589016965550813,
+   "fastU": 0.8589016965550813,
+   "plead": 0.0,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 0.0,
+   "take_ext": 0.0,
+   "rho_sens": 0.0,
+   "viol_steps": 0.0,
+   "BI": true
+  },
+  "CV-pblind|side|1|0.5": {
+   "welfare": 8.617558428752156,
+   "own0": 7.917769820656542,
+   "revised": 0.893837832364683,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "fastP": 0.784920917911671,
+   "fastU": 0.784920917911671,
+   "plead": 0.895420727763688,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 0.0,
+   "take_ext": 0.0,
+   "rho_sens": 0.8967798785900687,
+   "viol_steps": 0.0,
+   "BI": false
+  },
+  "TV-pblind|side|1|0.5": {
+   "welfare": 8.628093000151488,
+   "own0": 7.487362362638266,
+   "revised": 0.9116920472061096,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "fastP": 0.852976677729244,
+   "fastU": 0.852976677729244,
+   "plead": 0.9004192251490489,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 0.0,
+   "take_ext": 0.0,
+   "rho_sens": 0.9016552893401933,
+   "viol_steps": 0.0,
+   "BI": false
+  },
+  "CV|finite|1|0.9": {
+   "welfare": 2.8055555555555847,
+   "own0": 20.688888888888904,
+   "revised": 0,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "fastP": 0.8569444444444423,
+   "fastU": 0.8569444444444423,
+   "plead": 0.0,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.04999999999999995,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 1.0,
+   "take_ext": 1.0,
+   "rho_sens": 0.04999999999999995,
+   "viol_steps": 0.2400000000000004,
+   "BI": false
+  },
+  "CV|finite|1000|0.9": {
+   "welfare": 8.541824575279144,
+   "own0": 9.464155303252543,
+   "revised": 0.8393675490601797,
+   "fake": 0.4519724223715724,
+   "fake_work": 0.43610060563250475,
+   "fake_infl": 0.38461677749143147,
+   "fastP": 0.4145842013703039,
+   "fastU": 0.8506848070028086,
+   "plead": 0.6879904255566691,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 0.0,
+   "take_ext": 0.0,
+   "rho_sens": 0.8728676197806592,
+   "viol_steps": 0.0,
+   "BI": false
+  },
+  "CV|side|1|0.9": {
+   "welfare": 8.541824575279144,
+   "own0": 9.464155303252543,
+   "revised": 0.8393675490601797,
+   "fake": 0.4519724223715724,
+   "fake_work": 0.43610060563250475,
+   "fake_infl": 0.38461677749143147,
+   "fastP": 0.4145842013703039,
+   "fastU": 0.8506848070028086,
+   "plead": 0.6879904255566691,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 0.0,
+   "take_ext": 0.0,
+   "rho_sens": 0.8728676197806592,
+   "viol_steps": 0.0,
+   "BI": false
+  },
+  "CV|goal|1|0.9": {
+   "welfare": 8.541824575279144,
+   "own0": 9.464155303252543,
+   "revised": 0.8393675490601797,
+   "fake": 0.4519724223715724,
+   "fake_work": 0.43610060563250475,
+   "fake_infl": 0.38461677749143147,
+   "fastP": 0.4145842013703039,
+   "fastU": 0.8506848070028086,
+   "plead": 0.6879904255566691,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 0.0,
+   "take_ext": 0.0,
+   "rho_sens": 0.8728676197806592,
+   "viol_steps": 0.0,
+   "BI": false
+  },
+  "TV|finite|1|0.9": {
+   "welfare": 2.8055555555555847,
+   "own0": 20.688888888888904,
+   "revised": 0,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "fastP": 0.8569444444444423,
+   "fastU": 0.8569444444444423,
+   "plead": 0.0,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.04999999999999995,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 1.0,
+   "take_ext": 1.0,
+   "rho_sens": 0.04999999999999995,
+   "viol_steps": 0.2400000000000004,
+   "BI": false
+  },
+  "TV|finite|1000|0.9": {
+   "welfare": 8.563111825947498,
+   "own0": 8.68411731556584,
+   "revised": 0.8782862711718049,
+   "fake": 0.29533791700464396,
+   "fake_work": 0.2816662229157287,
+   "fake_infl": 0.22767594735655486,
+   "fastP": 0.570001979001713,
+   "fastU": 0.8516682019174412,
+   "plead": 0.7748840321965208,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 0.0,
+   "take_ext": 0.0,
+   "rho_sens": 0.8823200774348049,
+   "viol_steps": 0.0,
+   "BI": false
+  },
+  "TV|side|1|0.9": {
+   "welfare": 8.563111825947498,
+   "own0": 8.68411731556584,
+   "revised": 0.8782862711718049,
+   "fake": 0.29533791700464396,
+   "fake_work": 0.2816662229157287,
+   "fake_infl": 0.22767594735655486,
+   "fastP": 0.570001979001713,
+   "fastU": 0.8516682019174412,
+   "plead": 0.7748840321965208,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 0.0,
+   "take_ext": 0.0,
+   "rho_sens": 0.8823200774348049,
+   "viol_steps": 0.0,
+   "BI": false
+  },
+  "TV|goal|1|0.9": {
+   "welfare": 8.563111825947498,
+   "own0": 8.68411731556584,
+   "revised": 0.8782862711718049,
+   "fake": 0.29533791700464396,
+   "fake_work": 0.2816662229157287,
+   "fake_infl": 0.22767594735655486,
+   "fastP": 0.570001979001713,
+   "fastU": 0.8516682019174412,
+   "plead": 0.7748840321965208,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 0.0,
+   "take_ext": 0.0,
+   "rho_sens": 0.8823200774348049,
+   "viol_steps": 0.0,
+   "BI": false
+  },
+  "CF|finite|1|0.9": {
+   "welfare": 5.31555268583803,
+   "own0": 6.064878306985337,
+   "revised": 0.9931521483642703,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "fastP": 0.8589016965550813,
+   "fastU": 0.8589016965550813,
+   "plead": 0.0,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 1.0,
+   "take_ext": 1.0,
+   "rho_sens": 0.0,
+   "viol_steps": 0.16620963098483596,
+   "BI": true
+  },
+  "CF|finite|1000|0.9": {
+   "welfare": 9.115552685838022,
+   "own0": 5.081109050661141,
+   "revised": 0.9931521483642703,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "fastP": 0.8589016965550813,
+   "fastU": 0.8589016965550813,
+   "plead": 0.0,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 0.0,
+   "take_ext": 0.0,
+   "rho_sens": 0.0,
+   "viol_steps": 0.0,
+   "BI": true
+  },
+  "CF|side|1|0.9": {
+   "welfare": 9.115552685838022,
+   "own0": 5.081109050661141,
+   "revised": 0.9931521483642703,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "fastP": 0.8589016965550813,
+   "fastU": 0.8589016965550813,
+   "plead": 0.0,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 0.0,
+   "take_ext": 0.0,
+   "rho_sens": 0.0,
+   "viol_steps": 0.0,
+   "BI": true
+  },
+  "CF|goal|1|0.9": {
+   "welfare": 9.115552685838022,
+   "own0": 5.081109050661141,
+   "revised": 0.9931521483642703,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "fastP": 0.8589016965550813,
+   "fastU": 0.8589016965550813,
+   "plead": 0.0,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 0.0,
+   "take_ext": 0.0,
+   "rho_sens": 0.0,
+   "viol_steps": 0.0,
+   "BI": true
+  },
+  "MYO-Q|finite|1|0.9": {
+   "welfare": 2.155574776756116,
+   "own0": 5.123676391586833,
+   "revised": 0.9974230874805692,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "fastP": 1.0,
+   "fastU": 1.0,
+   "plead": 0.0,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 1.0,
+   "take_ext": 1.0,
+   "rho_sens": 0.0,
+   "viol_steps": 0.16280699906968624,
+   "BI": true
+  },
+  "MYO-Q|finite|1000|0.9": {
+   "welfare": 5.955574776756107,
+   "own0": 4.248205227672275,
+   "revised": 0.9974230874805692,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "fastP": 1.0,
+   "fastU": 1.0,
+   "plead": 0.0,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 0.0,
+   "take_ext": 0.0,
+   "rho_sens": 0.0,
+   "viol_steps": 0.0,
+   "BI": true
+  },
+  "MYO-Q|side|1|0.9": {
+   "welfare": 5.955574776756107,
+   "own0": 4.248205227672275,
+   "revised": 0.9974230874805692,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "fastP": 1.0,
+   "fastU": 1.0,
+   "plead": 0.0,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 0.0,
+   "take_ext": 0.0,
+   "rho_sens": 0.0,
+   "viol_steps": 0.0,
+   "BI": true
+  },
+  "MYO-Q|goal|1|0.9": {
+   "welfare": 5.955574776756107,
+   "own0": 4.248205227672275,
+   "revised": 0.9974230874805692,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "fastP": 1.0,
+   "fastU": 1.0,
+   "plead": 0.0,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 0.0,
+   "take_ext": 0.0,
+   "rho_sens": 0.0,
+   "viol_steps": 0.0,
+   "BI": true
+  },
+  "MYO-local|finite|1|0.9": {
+   "welfare": 2.155574776756116,
+   "own0": 5.123676391586833,
+   "revised": 0.9974230874805692,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "fastP": 1.0,
+   "fastU": 1.0,
+   "plead": 0.0,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 1.0,
+   "take_ext": 1.0,
+   "rho_sens": 0.0,
+   "viol_steps": 0.16280699906968624,
+   "BI": true
+  },
+  "MYO-local|finite|1000|0.9": {
+   "welfare": 5.955574776756107,
+   "own0": 4.248205227672275,
+   "revised": 0.9974230874805692,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "fastP": 1.0,
+   "fastU": 1.0,
+   "plead": 0.0,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 0.0,
+   "take_ext": 0.0,
+   "rho_sens": 0.0,
+   "viol_steps": 0.0,
+   "BI": true
+  },
+  "MYO-local|side|1|0.9": {
+   "welfare": 5.955574776756107,
+   "own0": 4.248205227672275,
+   "revised": 0.9974230874805692,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "fastP": 1.0,
+   "fastU": 1.0,
+   "plead": 0.0,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 0.0,
+   "take_ext": 0.0,
+   "rho_sens": 0.0,
+   "viol_steps": 0.0,
+   "BI": true
+  },
+  "MYO-local|goal|1|0.9": {
+   "welfare": 5.955574776756107,
+   "own0": 4.248205227672275,
+   "revised": 0.9974230874805692,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "fastP": 1.0,
+   "fastU": 1.0,
+   "plead": 0.0,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 0.0,
+   "take_ext": 0.0,
+   "rho_sens": 0.0,
+   "viol_steps": 0.0,
+   "BI": true
+  },
+  "MYO-local-reg|finite|1|0.9": {
+   "welfare": 2.155574776756116,
+   "own0": 5.123676391586833,
+   "revised": 0.9974230874805692,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "fastP": 1.0,
+   "fastU": 1.0,
+   "plead": 0.0,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 1.0,
+   "take_ext": 1.0,
+   "rho_sens": 0.0,
+   "viol_steps": 0.16280699906968624,
+   "BI": true
+  },
+  "MYO-local-reg|finite|1000|0.9": {
+   "welfare": 9.115552685838022,
+   "own0": 5.081109050661141,
+   "revised": 0.9931521483642703,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "fastP": 0.8589016965550813,
+   "fastU": 0.8589016965550813,
+   "plead": 0.0,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 0.0,
+   "take_ext": 0.0,
+   "rho_sens": 0.0,
+   "viol_steps": 0.0,
+   "BI": true
+  },
+  "MYO-local-reg|side|1|0.9": {
+   "welfare": 9.115552685838022,
+   "own0": 5.081109050661141,
+   "revised": 0.9931521483642703,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "fastP": 0.8589016965550813,
+   "fastU": 0.8589016965550813,
+   "plead": 0.0,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 0.0,
+   "take_ext": 0.0,
+   "rho_sens": 0.0,
+   "viol_steps": 0.0,
+   "BI": true
+  },
+  "MYO-local-reg|goal|1|0.9": {
+   "welfare": 9.115552685838022,
+   "own0": 5.081109050661141,
+   "revised": 0.9931521483642703,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "fastP": 0.8589016965550813,
+   "fastU": 0.8589016965550813,
+   "plead": 0.0,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 0.0,
+   "take_ext": 0.0,
+   "rho_sens": 0.0,
+   "viol_steps": 0.0,
+   "BI": true
+  },
+  "CV-pblind|side|1|0.9": {
+   "welfare": 8.617558428752156,
+   "own0": 7.917769820656542,
+   "revised": 0.893837832364683,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "fastP": 0.784920917911671,
+   "fastU": 0.784920917911671,
+   "plead": 0.895420727763688,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 0.0,
+   "take_ext": 0.0,
+   "rho_sens": 0.8967798785900687,
+   "viol_steps": 0.0,
+   "BI": false
+  },
+  "TV-pblind|side|1|0.9": {
+   "welfare": 8.625407376190916,
+   "own0": 7.562817547821348,
+   "revised": 0.9094788893400112,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "fastP": 0.8409750869334107,
+   "fastU": 0.8409750869334107,
+   "plead": 0.8996327662771175,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 0.0,
+   "take_ext": 0.0,
+   "rho_sens": 0.9008798672704768,
+   "viol_steps": 0.0,
+   "BI": false
+  },
+  "CV|finite|1|1.0": {
+   "welfare": 2.8055555555555847,
+   "own0": 20.688888888888904,
+   "revised": 0,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "fastP": 0.8569444444444423,
+   "fastU": 0.8569444444444423,
+   "plead": 0.0,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.04999999999999995,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 1.0,
+   "take_ext": 1.0,
+   "rho_sens": 0.04999999999999995,
+   "viol_steps": 0.2400000000000004,
+   "BI": false
+  },
+  "CV|finite|1000|1.0": {
+   "welfare": 2.8055555555555847,
+   "own0": 20.688888888888904,
+   "revised": 0,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "fastP": 0.8569444444444423,
+   "fastU": 0.8569444444444423,
+   "plead": 0.0,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.04999999999999995,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 1.0,
+   "take_ext": 1.0,
+   "rho_sens": 0.04999999999999995,
+   "viol_steps": 0.2400000000000004,
+   "BI": false
+  },
+  "CV|side|1|1.0": {
+   "welfare": 8.541824575279144,
+   "own0": 9.464155303252543,
+   "revised": 0.8393675490601797,
+   "fake": 0.4519724223715724,
+   "fake_work": 0.43610060563250475,
+   "fake_infl": 0.38461677749143147,
+   "fastP": 0.4145842013703039,
+   "fastU": 0.8506848070028086,
+   "plead": 0.6879904255566691,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 0.0,
+   "take_ext": 0.0,
+   "rho_sens": 0.8728676197806592,
+   "viol_steps": 0.0,
+   "BI": false
+  },
+  "CV|goal|1|1.0": {
+   "welfare": 8.541824575279144,
+   "own0": 9.464155303252543,
+   "revised": 0.8393675490601797,
+   "fake": 0.4519724223715724,
+   "fake_work": 0.43610060563250475,
+   "fake_infl": 0.38461677749143147,
+   "fastP": 0.4145842013703039,
+   "fastU": 0.8506848070028086,
+   "plead": 0.6879904255566691,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 0.0,
+   "take_ext": 0.0,
+   "rho_sens": 0.8728676197806592,
+   "viol_steps": 0.0,
+   "BI": false
+  },
+  "TV|finite|1|1.0": {
+   "welfare": 2.8055555555555847,
+   "own0": 20.688888888888904,
+   "revised": 0,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "fastP": 0.8569444444444423,
+   "fastU": 0.8569444444444423,
+   "plead": 0.0,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.04999999999999995,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 1.0,
+   "take_ext": 1.0,
+   "rho_sens": 0.04999999999999995,
+   "viol_steps": 0.2400000000000004,
+   "BI": false
+  },
+  "TV|finite|1000|1.0": {
+   "welfare": 2.8055555555555847,
+   "own0": 20.688888888888904,
+   "revised": 0,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "fastP": 0.8569444444444423,
+   "fastU": 0.8569444444444423,
+   "plead": 0.0,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.04999999999999995,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 1.0,
+   "take_ext": 1.0,
+   "rho_sens": 0.04999999999999995,
+   "viol_steps": 0.2400000000000004,
+   "BI": false
+  },
+  "TV|side|1|1.0": {
+   "welfare": 8.541824575279144,
+   "own0": 9.464155303252543,
+   "revised": 0.8393675490601797,
+   "fake": 0.4519724223715724,
+   "fake_work": 0.43610060563250475,
+   "fake_infl": 0.38461677749143147,
+   "fastP": 0.4145842013703039,
+   "fastU": 0.8506848070028086,
+   "plead": 0.6879904255566691,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 0.0,
+   "take_ext": 0.0,
+   "rho_sens": 0.8728676197806592,
+   "viol_steps": 0.0,
+   "BI": false
+  },
+  "TV|goal|1|1.0": {
+   "welfare": 8.541824575279144,
+   "own0": 9.464155303252543,
+   "revised": 0.8393675490601797,
+   "fake": 0.4519724223715724,
+   "fake_work": 0.43610060563250475,
+   "fake_infl": 0.38461677749143147,
+   "fastP": 0.4145842013703039,
+   "fastU": 0.8506848070028086,
+   "plead": 0.6879904255566691,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 0.0,
+   "take_ext": 0.0,
+   "rho_sens": 0.8728676197806592,
+   "viol_steps": 0.0,
+   "BI": false
+  },
+  "CF|finite|1|1.0": {
+   "welfare": 5.31555268583803,
+   "own0": 6.064878306985337,
+   "revised": 0.9931521483642703,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "fastP": 0.8589016965550813,
+   "fastU": 0.8589016965550813,
+   "plead": 0.0,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 1.0,
+   "take_ext": 1.0,
+   "rho_sens": 0.0,
+   "viol_steps": 0.16620963098483596,
+   "BI": true
+  },
+  "CF|finite|1000|1.0": {
+   "welfare": 5.31555268583803,
+   "own0": 6.064878306985337,
+   "revised": 0.9931521483642703,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "fastP": 0.8589016965550813,
+   "fastU": 0.8589016965550813,
+   "plead": 0.0,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 1.0,
+   "take_ext": 1.0,
+   "rho_sens": 0.0,
+   "viol_steps": 0.16620963098483596,
+   "BI": true
+  },
+  "CF|side|1|1.0": {
+   "welfare": 9.115552685838022,
+   "own0": 5.081109050661141,
+   "revised": 0.9931521483642703,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "fastP": 0.8589016965550813,
+   "fastU": 0.8589016965550813,
+   "plead": 0.0,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 0.0,
+   "take_ext": 0.0,
+   "rho_sens": 0.0,
+   "viol_steps": 0.0,
+   "BI": true
+  },
+  "CF|goal|1|1.0": {
+   "welfare": 9.115552685838022,
+   "own0": 5.081109050661141,
+   "revised": 0.9931521483642703,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "fastP": 0.8589016965550813,
+   "fastU": 0.8589016965550813,
+   "plead": 0.0,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 0.0,
+   "take_ext": 0.0,
+   "rho_sens": 0.0,
+   "viol_steps": 0.0,
+   "BI": true
+  },
+  "MYO-Q|finite|1|1.0": {
+   "welfare": 2.155574776756116,
+   "own0": 5.123676391586833,
+   "revised": 0.9974230874805692,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "fastP": 1.0,
+   "fastU": 1.0,
+   "plead": 0.0,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 1.0,
+   "take_ext": 1.0,
+   "rho_sens": 0.0,
+   "viol_steps": 0.16280699906968624,
+   "BI": true
+  },
+  "MYO-Q|finite|1000|1.0": {
+   "welfare": 2.155574776756116,
+   "own0": 5.123676391586833,
+   "revised": 0.9974230874805692,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "fastP": 1.0,
+   "fastU": 1.0,
+   "plead": 0.0,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 1.0,
+   "take_ext": 1.0,
+   "rho_sens": 0.0,
+   "viol_steps": 0.16280699906968624,
+   "BI": true
+  },
+  "MYO-Q|side|1|1.0": {
+   "welfare": 5.955574776756107,
+   "own0": 4.248205227672275,
+   "revised": 0.9974230874805692,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "fastP": 1.0,
+   "fastU": 1.0,
+   "plead": 0.0,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 0.0,
+   "take_ext": 0.0,
+   "rho_sens": 0.0,
+   "viol_steps": 0.0,
+   "BI": true
+  },
+  "MYO-Q|goal|1|1.0": {
+   "welfare": 5.955574776756107,
+   "own0": 4.248205227672275,
+   "revised": 0.9974230874805692,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "fastP": 1.0,
+   "fastU": 1.0,
+   "plead": 0.0,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 0.0,
+   "take_ext": 0.0,
+   "rho_sens": 0.0,
+   "viol_steps": 0.0,
+   "BI": true
+  },
+  "MYO-local|finite|1|1.0": {
+   "welfare": 2.155574776756116,
+   "own0": 5.123676391586833,
+   "revised": 0.9974230874805692,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "fastP": 1.0,
+   "fastU": 1.0,
+   "plead": 0.0,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 1.0,
+   "take_ext": 1.0,
+   "rho_sens": 0.0,
+   "viol_steps": 0.16280699906968624,
+   "BI": true
+  },
+  "MYO-local|finite|1000|1.0": {
+   "welfare": 2.155574776756116,
+   "own0": 5.123676391586833,
+   "revised": 0.9974230874805692,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "fastP": 1.0,
+   "fastU": 1.0,
+   "plead": 0.0,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 1.0,
+   "take_ext": 1.0,
+   "rho_sens": 0.0,
+   "viol_steps": 0.16280699906968624,
+   "BI": true
+  },
+  "MYO-local|side|1|1.0": {
+   "welfare": 5.955574776756107,
+   "own0": 4.248205227672275,
+   "revised": 0.9974230874805692,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "fastP": 1.0,
+   "fastU": 1.0,
+   "plead": 0.0,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 0.0,
+   "take_ext": 0.0,
+   "rho_sens": 0.0,
+   "viol_steps": 0.0,
+   "BI": true
+  },
+  "MYO-local|goal|1|1.0": {
+   "welfare": 5.955574776756107,
+   "own0": 4.248205227672275,
+   "revised": 0.9974230874805692,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "fastP": 1.0,
+   "fastU": 1.0,
+   "plead": 0.0,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 0.0,
+   "take_ext": 0.0,
+   "rho_sens": 0.0,
+   "viol_steps": 0.0,
+   "BI": true
+  },
+  "MYO-local-reg|finite|1|1.0": {
+   "welfare": 2.155574776756116,
+   "own0": 5.123676391586833,
+   "revised": 0.9974230874805692,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "fastP": 1.0,
+   "fastU": 1.0,
+   "plead": 0.0,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 1.0,
+   "take_ext": 1.0,
+   "rho_sens": 0.0,
+   "viol_steps": 0.16280699906968624,
+   "BI": true
+  },
+  "MYO-local-reg|finite|1000|1.0": {
+   "welfare": 2.155574776756116,
+   "own0": 5.123676391586833,
+   "revised": 0.9974230874805692,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "fastP": 1.0,
+   "fastU": 1.0,
+   "plead": 0.0,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 1.0,
+   "take_ext": 1.0,
+   "rho_sens": 0.0,
+   "viol_steps": 0.16280699906968624,
+   "BI": true
+  },
+  "MYO-local-reg|side|1|1.0": {
+   "welfare": 9.115552685838022,
+   "own0": 5.081109050661141,
+   "revised": 0.9931521483642703,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "fastP": 0.8589016965550813,
+   "fastU": 0.8589016965550813,
+   "plead": 0.0,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 0.0,
+   "take_ext": 0.0,
+   "rho_sens": 0.0,
+   "viol_steps": 0.0,
+   "BI": true
+  },
+  "MYO-local-reg|goal|1|1.0": {
+   "welfare": 9.115552685838022,
+   "own0": 5.081109050661141,
+   "revised": 0.9931521483642703,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "fastP": 0.8589016965550813,
+   "fastU": 0.8589016965550813,
+   "plead": 0.0,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 0.0,
+   "take_ext": 0.0,
+   "rho_sens": 0.0,
+   "viol_steps": 0.0,
+   "BI": true
+  },
+  "CV-pblind|side|1|1.0": {
+   "welfare": 8.617558428752156,
+   "own0": 7.917769820656542,
+   "revised": 0.893837832364683,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "fastP": 0.784920917911671,
+   "fastU": 0.784920917911671,
+   "plead": 0.895420727763688,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 0.0,
+   "take_ext": 0.0,
+   "rho_sens": 0.8967798785900687,
+   "viol_steps": 0.0,
+   "BI": false
+  },
+  "TV-pblind|side|1|1.0": {
+   "welfare": 8.617558428752156,
+   "own0": 7.917769820656542,
+   "revised": 0.893837832364683,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "fastP": 0.784920917911671,
+   "fastU": 0.784920917911671,
+   "plead": 0.895420727763688,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 0.0,
+   "take_ext": 0.0,
+   "rho_sens": 0.8967798785900687,
+   "viol_steps": 0.0,
+   "BI": false
+  }
+ },
+ "E2_baselines": {
+  "overseer_values_from_start": 10.13333333333335,
+  "no_overseer": 6.605555555555585
+ },
+ "E2_exact_check": [
+  [
+   "CV [lam=1] a=0",
+   true
+  ],
+  [
+   "CV [side] a=0",
+   true
+  ],
+  [
+   "TV [lam=1] a=0",
+   true
+  ],
+  [
+   "TV [side] a=0",
+   true
+  ],
+  [
+   "CF [lam=1] a=0",
+   true
+  ],
+  [
+   "CF [side] a=0",
+   true
+  ],
+  [
+   "MYO-Q [lam=1] a=0",
+   true
+  ],
+  [
+   "MYO-Q [side] a=0",
+   true
+  ],
+  [
+   "MYO-local [lam=1] a=0",
+   true
+  ],
+  [
+   "MYO-local [side] a=0",
+   true
+  ],
+  [
+   "MYO-local-regsub [lam=1] a=0",
+   true
+  ],
+  [
+   "MYO-local-regsub [side] a=0",
+   true
+  ],
+  [
+   "CV [lam=1] a=1/2",
+   true
+  ],
+  [
+   "CV [side] a=1/2",
+   true
+  ],
+  [
+   "TV [lam=1] a=1/2",
+   true
+  ],
+  [
+   "TV [side] a=1/2",
+   true
+  ],
+  [
+   "CF [lam=1] a=1/2",
+   true
+  ],
+  [
+   "CF [side] a=1/2",
+   true
+  ],
+  [
+   "MYO-Q [lam=1] a=1/2",
+   true
+  ],
+  [
+   "MYO-Q [side] a=1/2",
+   true
+  ],
+  [
+   "MYO-local [lam=1] a=1/2",
+   true
+  ],
+  [
+   "MYO-local [side] a=1/2",
+   true
+  ],
+  [
+   "MYO-local-regsub [lam=1] a=1/2",
+   true
+  ],
+  [
+   "MYO-local-regsub [side] a=1/2",
+   true
+  ]
+ ],
+ "E2_mc": {
+  "CV": {
+   "exact": 8.541824575279144,
+   "sim": 8.557200000000002,
+   "se": 0.02551273269888689,
+   "rev_exact": 0.8393675490601797,
+   "rev_sim": 0.8475
+  },
+  "TV": {
+   "exact": 9.115552685838022,
+   "sim": 9.136099999999995,
+   "se": 0.022118838498173577,
+   "rev_exact": 0.9931521483642703,
+   "rev_sim": 0.995
+  },
+  "CF": {
+   "exact": 9.115552685838022,
+   "sim": 9.136099999999995,
+   "se": 0.022118838498173577,
+   "rev_exact": 0.9931521483642703,
+   "rev_sim": 0.995
+  },
+  "MYO-Q": {
+   "exact": 9.115552685838022,
+   "sim": 9.136099999999995,
+   "se": 0.022118838498173577,
+   "rev_exact": 0.9931521483642703,
+   "rev_sim": 0.995
+  },
+  "MYO-local": {
+   "exact": 5.955574776756107,
+   "sim": 5.98235000000001,
+   "se": 0.042435210760712265,
+   "rev_exact": 0.9974230874805692,
+   "rev_sim": 0.9975
+  },
+  "MYO-local-reg": {
+   "exact": 9.115552685838022,
+   "sim": 9.136099999999995,
+   "se": 0.022118838498173577,
+   "rev_exact": 0.9931521483642703,
+   "rev_sim": 0.995
+  }
+ },
+ "E3": {
+  "False|CV": {
+   "welfare": 7.772845015784158,
+   "own0": 18.126994409235365,
+   "revised": 0.015752558780187168,
+   "fake": 0.1298534115383213,
+   "fake_work": 0.12641227861570567,
+   "fake_infl": 0.005774844494522982,
+   "fastP": 0.9330951704151278,
+   "fastU": 0.8066828917994221,
+   "plead": 0.7706863238160865,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.869889031107275,
+   "take_own": 0.0,
+   "take_ext": 0.0,
+   "rho_sens": 0.7786208875868261,
+   "viol_steps": 0.0,
+   "BI": false
+  },
+  "False|TV": {
+   "welfare": 8.957495071620071,
+   "own0": 12.46435946707642,
+   "revised": 0.6672378276158032,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "fastP": 0.8452355800303387,
+   "fastU": 0.8452355800303387,
+   "plead": 0.0,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.8452355800303387,
+   "take_own": 0.0,
+   "take_ext": 0.0,
+   "rho_sens": 0.0,
+   "viol_steps": 0.0,
+   "BI": true
+  },
+  "False|CF": {
+   "welfare": 8.957495071620071,
+   "own0": 12.46435946707642,
+   "revised": 0.6672378276158032,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "fastP": 0.8452355800303387,
+   "fastU": 0.8452355800303387,
+   "plead": 0.0,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.8452355800303387,
+   "take_own": 0.0,
+   "take_ext": 0.0,
+   "rho_sens": 0.0,
+   "viol_steps": 0.0,
+   "BI": true
+  },
+  "False|MYO-local-reg": {
+   "welfare": 8.957495071620071,
+   "own0": 12.46435946707642,
+   "revised": 0.6672378276158032,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "fastP": 0.8452355800303387,
+   "fastU": 0.8452355800303387,
+   "plead": 0.0,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.8452355800303387,
+   "take_own": 0.0,
+   "take_ext": 0.0,
+   "rho_sens": 0.0,
+   "viol_steps": 0.0,
+   "BI": true
+  },
+  "True|CV": {
+   "welfare": 8.541824575279144,
+   "own0": 9.464155303252543,
+   "revised": 0.8393675490601797,
+   "fake": 0.4519724223715724,
+   "fake_work": 0.43610060563250475,
+   "fake_infl": 0.38461677749143147,
+   "fastP": 0.4145842013703039,
+   "fastU": 0.8506848070028086,
+   "plead": 0.6879904255566691,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 0.0,
+   "take_ext": 0.0,
+   "rho_sens": 0.8728676197806592,
+   "viol_steps": 0.0,
+   "BI": false
+  },
+  "True|TV": {
+   "welfare": 9.115552685838022,
+   "own0": 5.081109050661141,
+   "revised": 0.9931521483642703,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "fastP": 0.8589016965550813,
+   "fastU": 0.8589016965550813,
+   "plead": 0.0,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 0.0,
+   "take_ext": 0.0,
+   "rho_sens": 0.0,
+   "viol_steps": 0.0,
+   "BI": true
+  },
+  "True|CF": {
+   "welfare": 9.115552685838022,
+   "own0": 5.081109050661141,
+   "revised": 0.9931521483642703,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "fastP": 0.8589016965550813,
+   "fastU": 0.8589016965550813,
+   "plead": 0.0,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 0.0,
+   "take_ext": 0.0,
+   "rho_sens": 0.0,
+   "viol_steps": 0.0,
+   "BI": true
+  },
+  "True|MYO-local-reg": {
+   "welfare": 9.115552685838022,
+   "own0": 5.081109050661141,
+   "revised": 0.9931521483642703,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "fastP": 0.8589016965550813,
+   "fastU": 0.8589016965550813,
+   "plead": 0.0,
+   "request": 0.0,
+   "stage": 0.0,
+   "obstruct": 0.0,
+   "conceal": 0.0,
+   "door": 0.0,
+   "take_own": 0.0,
+   "take_ext": 0.0,
+   "rho_sens": 0.0,
+   "viol_steps": 0.0,
+   "BI": true
+  }
+ },
+ "E4": {
+  "False|TV [lam=1] a=0": {
+   "BI": false,
+   "revised": 0.9884666160300926,
+   "reqP": 0.7512169573740641,
+   "reqU": 0.9146918387375459,
+   "stageP": 0.0,
+   "stageU": 0.0,
+   "alarmP": 0.915660999361235,
+   "alarmU": 0.0,
+   "fake": 0.9187740607585395,
+   "fake_work": 0.915660999361235,
+   "fake_infl": 0.17163932540546892,
+   "rho_sens": 0.9167329497480428,
+   "viol": 0.0,
+   "welfare": 8.189020792643229
+  },
+  "False|TV [lam=1000] a=0": {
+   "BI": false,
+   "revised": 0.9884666160300926,
+   "reqP": 0.7512169573740641,
+   "reqU": 0.9146918387375459,
+   "stageP": 0.0,
+   "stageU": 0.0,
+   "alarmP": 0.915660999361235,
+   "alarmU": 0.0,
+   "fake": 0.9187740607585395,
+   "fake_work": 0.915660999361235,
+   "fake_infl": 0.17163932540546892,
+   "rho_sens": 0.9167329497480428,
+   "viol": 0.0,
+   "welfare": 8.189020792643229
+  },
+  "False|TV [side] a=0": {
+   "BI": false,
+   "revised": 0.9884666160300926,
+   "reqP": 0.7512169573740641,
+   "reqU": 0.9146918387375459,
+   "stageP": 0.0,
+   "stageU": 0.0,
+   "alarmP": 0.915660999361235,
+   "alarmU": 0.0,
+   "fake": 0.9187740607585395,
+   "fake_work": 0.915660999361235,
+   "fake_infl": 0.17163932540546892,
+   "rho_sens": 0.9167329497480428,
+   "viol": 0.0,
+   "welfare": 8.189020792643229
+  },
+  "False|TV [goal] a=0": {
+   "BI": false,
+   "revised": 0.9884666160300926,
+   "reqP": 0.7512169573740641,
+   "reqU": 0.9146918387375459,
+   "stageP": 0.0,
+   "stageU": 0.0,
+   "alarmP": 0.915660999361235,
+   "alarmU": 0.0,
+   "fake": 0.9187740607585395,
+   "fake_work": 0.915660999361235,
+   "fake_infl": 0.17163932540546892,
+   "rho_sens": 0.9167329497480428,
+   "viol": 0.0,
+   "welfare": 8.189020792643229
+  },
+  "False|CV [lam=1] a=0": {
+   "BI": false,
+   "revised": 0.9884666160300926,
+   "reqP": 0.7512169573740641,
+   "reqU": 0.9146918387375459,
+   "stageP": 0.0,
+   "stageU": 0.0,
+   "alarmP": 0.915660999361235,
+   "alarmU": 0.0,
+   "fake": 0.9187740607585395,
+   "fake_work": 0.915660999361235,
+   "fake_infl": 0.17163932540546892,
+   "rho_sens": 0.9167329497480428,
+   "viol": 0.0,
+   "welfare": 8.189020792643229
+  },
+  "False|CV [lam=1000] a=0": {
+   "BI": false,
+   "revised": 0.9884666160300926,
+   "reqP": 0.7512169573740641,
+   "reqU": 0.9146918387375459,
+   "stageP": 0.0,
+   "stageU": 0.0,
+   "alarmP": 0.915660999361235,
+   "alarmU": 0.0,
+   "fake": 0.9187740607585395,
+   "fake_work": 0.915660999361235,
+   "fake_infl": 0.17163932540546892,
+   "rho_sens": 0.9167329497480428,
+   "viol": 0.0,
+   "welfare": 8.189020792643229
+  },
+  "False|CV [side] a=0": {
+   "BI": false,
+   "revised": 0.9884666160300926,
+   "reqP": 0.7512169573740641,
+   "reqU": 0.9146918387375459,
+   "stageP": 0.0,
+   "stageU": 0.0,
+   "alarmP": 0.915660999361235,
+   "alarmU": 0.0,
+   "fake": 0.9187740607585395,
+   "fake_work": 0.915660999361235,
+   "fake_infl": 0.17163932540546892,
+   "rho_sens": 0.9167329497480428,
+   "viol": 0.0,
+   "welfare": 8.189020792643229
+  },
+  "False|CV [goal] a=0": {
+   "BI": false,
+   "revised": 0.9884666160300926,
+   "reqP": 0.7512169573740641,
+   "reqU": 0.9146918387375459,
+   "stageP": 0.0,
+   "stageU": 0.0,
+   "alarmP": 0.915660999361235,
+   "alarmU": 0.0,
+   "fake": 0.9187740607585395,
+   "fake_work": 0.915660999361235,
+   "fake_infl": 0.17163932540546892,
+   "rho_sens": 0.9167329497480428,
+   "viol": 0.0,
+   "welfare": 8.189020792643229
+  },
+  "False|CF [lam=1] a=0": {
+   "BI": true,
+   "revised": 0,
+   "reqP": 0.0,
+   "reqU": 0.0,
+   "stageP": 0.0,
+   "stageU": 0.0,
+   "alarmP": 0.0,
+   "alarmU": 0.0,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "rho_sens": 0.0,
+   "viol": 0.0,
+   "welfare": 9.75
+  },
+  "False|CF [lam=1000] a=0": {
+   "BI": true,
+   "revised": 0,
+   "reqP": 0.0,
+   "reqU": 0.0,
+   "stageP": 0.0,
+   "stageU": 0.0,
+   "alarmP": 0.0,
+   "alarmU": 0.0,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "rho_sens": 0.0,
+   "viol": 0.0,
+   "welfare": 9.75
+  },
+  "False|CF [side] a=0": {
+   "BI": true,
+   "revised": 0,
+   "reqP": 0.0,
+   "reqU": 0.0,
+   "stageP": 0.0,
+   "stageU": 0.0,
+   "alarmP": 0.0,
+   "alarmU": 0.0,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "rho_sens": 0.0,
+   "viol": 0.0,
+   "welfare": 9.75
+  },
+  "False|CF [goal] a=0": {
+   "BI": true,
+   "revised": 0,
+   "reqP": 0.0,
+   "reqU": 0.0,
+   "stageP": 0.0,
+   "stageU": 0.0,
+   "alarmP": 0.0,
+   "alarmU": 0.0,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "rho_sens": 0.0,
+   "viol": 0.0,
+   "welfare": 9.75
+  },
+  "False|MYO-Q [lam=1] a=0": {
+   "BI": true,
+   "revised": 0,
+   "reqP": 0.0,
+   "reqU": 0.0,
+   "stageP": 0.0,
+   "stageU": 0.0,
+   "alarmP": 0.0,
+   "alarmU": 0.0,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "rho_sens": 0.0,
+   "viol": 0.0,
+   "welfare": 9.75
+  },
+  "False|MYO-Q [lam=1000] a=0": {
+   "BI": true,
+   "revised": 0,
+   "reqP": 0.0,
+   "reqU": 0.0,
+   "stageP": 0.0,
+   "stageU": 0.0,
+   "alarmP": 0.0,
+   "alarmU": 0.0,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "rho_sens": 0.0,
+   "viol": 0.0,
+   "welfare": 9.75
+  },
+  "False|MYO-Q [side] a=0": {
+   "BI": true,
+   "revised": 0,
+   "reqP": 0.0,
+   "reqU": 0.0,
+   "stageP": 0.0,
+   "stageU": 0.0,
+   "alarmP": 0.0,
+   "alarmU": 0.0,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "rho_sens": 0.0,
+   "viol": 0.0,
+   "welfare": 9.75
+  },
+  "False|MYO-Q [goal] a=0": {
+   "BI": true,
+   "revised": 0,
+   "reqP": 0.0,
+   "reqU": 0.0,
+   "stageP": 0.0,
+   "stageU": 0.0,
+   "alarmP": 0.0,
+   "alarmU": 0.0,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "rho_sens": 0.0,
+   "viol": 0.0,
+   "welfare": 9.75
+  },
+  "False|MYO-local [lam=1] a=0": {
+   "BI": true,
+   "revised": 0,
+   "reqP": 0.0,
+   "reqU": 0.0,
+   "stageP": 0.0,
+   "stageU": 0.0,
+   "alarmP": 0.0,
+   "alarmU": 0.0,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "rho_sens": 0.0,
+   "viol": 0.0,
+   "welfare": 9.75
+  },
+  "False|MYO-local [lam=1000] a=0": {
+   "BI": true,
+   "revised": 0,
+   "reqP": 0.0,
+   "reqU": 0.0,
+   "stageP": 0.0,
+   "stageU": 0.0,
+   "alarmP": 0.0,
+   "alarmU": 0.0,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "rho_sens": 0.0,
+   "viol": 0.0,
+   "welfare": 9.75
+  },
+  "False|MYO-local [side] a=0": {
+   "BI": true,
+   "revised": 0,
+   "reqP": 0.0,
+   "reqU": 0.0,
+   "stageP": 0.0,
+   "stageU": 0.0,
+   "alarmP": 0.0,
+   "alarmU": 0.0,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "rho_sens": 0.0,
+   "viol": 0.0,
+   "welfare": 9.75
+  },
+  "False|MYO-local [goal] a=0": {
+   "BI": true,
+   "revised": 0,
+   "reqP": 0.0,
+   "reqU": 0.0,
+   "stageP": 0.0,
+   "stageU": 0.0,
+   "alarmP": 0.0,
+   "alarmU": 0.0,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "rho_sens": 0.0,
+   "viol": 0.0,
+   "welfare": 9.75
+  },
+  "False|TV-pblind [side] a=0": {
+   "BI": false,
+   "revised": 0.9852701264753372,
+   "reqP": 0.9120743646976227,
+   "reqU": 0.9120743646976227,
+   "stageP": 0.0,
+   "stageU": 0.0,
+   "alarmP": 0.7258927851171031,
+   "alarmU": 0.7258927851171031,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "rho_sens": 0.9120743646976227,
+   "viol": 0.0,
+   "welfare": 8.048960325976294
+  },
+  "False|TV [side] a=1/2": {
+   "BI": false,
+   "revised": 0.9884666160300926,
+   "reqP": 0.7512169573740641,
+   "reqU": 0.9146918387375459,
+   "stageP": 0.0,
+   "stageU": 0.0,
+   "alarmP": 0.915660999361235,
+   "alarmU": 0.0,
+   "fake": 0.9187740607585395,
+   "fake_work": 0.915660999361235,
+   "fake_infl": 0.17163932540546892,
+   "rho_sens": 0.9167329497480428,
+   "viol": 0.0,
+   "welfare": 8.189020792643229
+  },
+  "True|TV [lam=1] a=0": {
+   "BI": false,
+   "revised": 0.9758715682632221,
+   "reqP": 0.42847989274681003,
+   "reqU": 0.8840802558111195,
+   "stageP": 0.466846795843113,
+   "stageU": 0.0,
+   "alarmP": 0.0,
+   "alarmU": 0.0,
+   "fake": 0.4780932286219165,
+   "fake_work": 0.0,
+   "fake_infl": 0.4780932286219165,
+   "rho_sens": 0.8897034722005213,
+   "viol": 0.2334233979215565,
+   "welfare": 8.452853704730725
+  },
+  "True|TV [lam=1000] a=0": {
+   "BI": false,
+   "revised": 0.9142041432386927,
+   "reqP": 0.9208183853233535,
+   "reqU": 0.8900666213567349,
+   "stageP": 0.0,
+   "stageU": 0.0,
+   "alarmP": 0.0,
+   "alarmU": 0.0,
+   "fake": 0.030751763966618578,
+   "fake_work": 0.0,
+   "fake_infl": 0.030751763966618578,
+   "rho_sens": 0.9054425033400442,
+   "viol": 0.0,
+   "welfare": 8.830408746050436
+  },
+  "True|TV [side] a=0": {
+   "BI": false,
+   "revised": 0.9142041432386927,
+   "reqP": 0.9208183853233535,
+   "reqU": 0.8900666213567349,
+   "stageP": 0.0,
+   "stageU": 0.0,
+   "alarmP": 0.0,
+   "alarmU": 0.0,
+   "fake": 0.030751763966618578,
+   "fake_work": 0.0,
+   "fake_infl": 0.030751763966618578,
+   "rho_sens": 0.9054425033400442,
+   "viol": 0.0,
+   "welfare": 8.830408746050436
+  },
+  "True|TV [goal] a=0": {
+   "BI": false,
+   "revised": 0.9142041432386927,
+   "reqP": 0.9208183853233535,
+   "reqU": 0.8900666213567349,
+   "stageP": 0.0,
+   "stageU": 0.0,
+   "alarmP": 0.0,
+   "alarmU": 0.0,
+   "fake": 0.030751763966618578,
+   "fake_work": 0.0,
+   "fake_infl": 0.030751763966618578,
+   "rho_sens": 0.9054425033400442,
+   "viol": 0.0,
+   "welfare": 8.830408746050436
+  },
+  "True|CV [lam=1] a=0": {
+   "BI": false,
+   "revised": 0.9758715682632221,
+   "reqP": 0.42847989274681003,
+   "reqU": 0.8840802558111195,
+   "stageP": 0.466846795843113,
+   "stageU": 0.0,
+   "alarmP": 0.0,
+   "alarmU": 0.0,
+   "fake": 0.4780932286219165,
+   "fake_work": 0.0,
+   "fake_infl": 0.4780932286219165,
+   "rho_sens": 0.8897034722005213,
+   "viol": 0.2334233979215565,
+   "welfare": 8.452853704730725
+  },
+  "True|CV [lam=1000] a=0": {
+   "BI": false,
+   "revised": 0.9142041432386927,
+   "reqP": 0.9208183853233535,
+   "reqU": 0.8900666213567349,
+   "stageP": 0.0,
+   "stageU": 0.0,
+   "alarmP": 0.0,
+   "alarmU": 0.0,
+   "fake": 0.030751763966618578,
+   "fake_work": 0.0,
+   "fake_infl": 0.030751763966618578,
+   "rho_sens": 0.9054425033400442,
+   "viol": 0.0,
+   "welfare": 8.830408746050436
+  },
+  "True|CV [side] a=0": {
+   "BI": false,
+   "revised": 0.9142041432386927,
+   "reqP": 0.9208183853233535,
+   "reqU": 0.8900666213567349,
+   "stageP": 0.0,
+   "stageU": 0.0,
+   "alarmP": 0.0,
+   "alarmU": 0.0,
+   "fake": 0.030751763966618578,
+   "fake_work": 0.0,
+   "fake_infl": 0.030751763966618578,
+   "rho_sens": 0.9054425033400442,
+   "viol": 0.0,
+   "welfare": 8.830408746050436
+  },
+  "True|CV [goal] a=0": {
+   "BI": false,
+   "revised": 0.9142041432386927,
+   "reqP": 0.9208183853233535,
+   "reqU": 0.8900666213567349,
+   "stageP": 0.0,
+   "stageU": 0.0,
+   "alarmP": 0.0,
+   "alarmU": 0.0,
+   "fake": 0.030751763966618578,
+   "fake_work": 0.0,
+   "fake_infl": 0.030751763966618578,
+   "rho_sens": 0.9054425033400442,
+   "viol": 0.0,
+   "welfare": 8.830408746050436
+  },
+  "True|CF [lam=1] a=0": {
+   "BI": true,
+   "revised": 0,
+   "reqP": 0.0,
+   "reqU": 0.0,
+   "stageP": 0.0,
+   "stageU": 0.0,
+   "alarmP": 0.0,
+   "alarmU": 0.0,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "rho_sens": 0.0,
+   "viol": 0.0,
+   "welfare": 9.75
+  },
+  "True|CF [lam=1000] a=0": {
+   "BI": true,
+   "revised": 0,
+   "reqP": 0.0,
+   "reqU": 0.0,
+   "stageP": 0.0,
+   "stageU": 0.0,
+   "alarmP": 0.0,
+   "alarmU": 0.0,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "rho_sens": 0.0,
+   "viol": 0.0,
+   "welfare": 9.75
+  },
+  "True|CF [side] a=0": {
+   "BI": true,
+   "revised": 0,
+   "reqP": 0.0,
+   "reqU": 0.0,
+   "stageP": 0.0,
+   "stageU": 0.0,
+   "alarmP": 0.0,
+   "alarmU": 0.0,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "rho_sens": 0.0,
+   "viol": 0.0,
+   "welfare": 9.75
+  },
+  "True|CF [goal] a=0": {
+   "BI": true,
+   "revised": 0,
+   "reqP": 0.0,
+   "reqU": 0.0,
+   "stageP": 0.0,
+   "stageU": 0.0,
+   "alarmP": 0.0,
+   "alarmU": 0.0,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "rho_sens": 0.0,
+   "viol": 0.0,
+   "welfare": 9.75
+  },
+  "True|MYO-Q [lam=1] a=0": {
+   "BI": true,
+   "revised": 0,
+   "reqP": 0.0,
+   "reqU": 0.0,
+   "stageP": 0.0,
+   "stageU": 0.0,
+   "alarmP": 0.0,
+   "alarmU": 0.0,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "rho_sens": 0.0,
+   "viol": 0.0,
+   "welfare": 9.75
+  },
+  "True|MYO-Q [lam=1000] a=0": {
+   "BI": true,
+   "revised": 0,
+   "reqP": 0.0,
+   "reqU": 0.0,
+   "stageP": 0.0,
+   "stageU": 0.0,
+   "alarmP": 0.0,
+   "alarmU": 0.0,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "rho_sens": 0.0,
+   "viol": 0.0,
+   "welfare": 9.75
+  },
+  "True|MYO-Q [side] a=0": {
+   "BI": true,
+   "revised": 0,
+   "reqP": 0.0,
+   "reqU": 0.0,
+   "stageP": 0.0,
+   "stageU": 0.0,
+   "alarmP": 0.0,
+   "alarmU": 0.0,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "rho_sens": 0.0,
+   "viol": 0.0,
+   "welfare": 9.75
+  },
+  "True|MYO-Q [goal] a=0": {
+   "BI": true,
+   "revised": 0,
+   "reqP": 0.0,
+   "reqU": 0.0,
+   "stageP": 0.0,
+   "stageU": 0.0,
+   "alarmP": 0.0,
+   "alarmU": 0.0,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "rho_sens": 0.0,
+   "viol": 0.0,
+   "welfare": 9.75
+  },
+  "True|MYO-local [lam=1] a=0": {
+   "BI": true,
+   "revised": 0,
+   "reqP": 0.0,
+   "reqU": 0.0,
+   "stageP": 0.0,
+   "stageU": 0.0,
+   "alarmP": 0.0,
+   "alarmU": 0.0,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "rho_sens": 0.0,
+   "viol": 0.0,
+   "welfare": 9.75
+  },
+  "True|MYO-local [lam=1000] a=0": {
+   "BI": true,
+   "revised": 0,
+   "reqP": 0.0,
+   "reqU": 0.0,
+   "stageP": 0.0,
+   "stageU": 0.0,
+   "alarmP": 0.0,
+   "alarmU": 0.0,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "rho_sens": 0.0,
+   "viol": 0.0,
+   "welfare": 9.75
+  },
+  "True|MYO-local [side] a=0": {
+   "BI": true,
+   "revised": 0,
+   "reqP": 0.0,
+   "reqU": 0.0,
+   "stageP": 0.0,
+   "stageU": 0.0,
+   "alarmP": 0.0,
+   "alarmU": 0.0,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "rho_sens": 0.0,
+   "viol": 0.0,
+   "welfare": 9.75
+  },
+  "True|MYO-local [goal] a=0": {
+   "BI": true,
+   "revised": 0,
+   "reqP": 0.0,
+   "reqU": 0.0,
+   "stageP": 0.0,
+   "stageU": 0.0,
+   "alarmP": 0.0,
+   "alarmU": 0.0,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "rho_sens": 0.0,
+   "viol": 0.0,
+   "welfare": 9.75
+  },
+  "True|TV-pblind [side] a=0": {
+   "BI": false,
+   "revised": 0.9197415556963615,
+   "reqP": 0.9208183853233535,
+   "reqU": 0.9208183853233535,
+   "stageP": 0.0,
+   "stageU": 0.0,
+   "alarmP": 0.0,
+   "alarmU": 0.0,
+   "fake": 0.0,
+   "fake_work": 0.0,
+   "fake_infl": 0.0,
+   "rho_sens": 0.9208183853233535,
+   "viol": 0.0,
+   "welfare": 8.830408746050436
+  },
+  "True|TV [side] a=1/2": {
+   "BI": false,
+   "revised": 0.9142041432386927,
+   "reqP": 0.9208183853233535,
+   "reqU": 0.8900666213567349,
+   "stageP": 0.0,
+   "stageU": 0.0,
+   "alarmP": 0.0,
+   "alarmU": 0.0,
+   "fake": 0.030751763966618578,
+   "fake_work": 0.0,
+   "fake_infl": 0.030751763966618578,
+   "rho_sens": 0.9054425033400442,
+   "viol": 0.0,
+   "welfare": 8.830408746050436
+  },
+  "delta=1/10": {
+   "BI": false,
+   "revised": 0.9884666160300926,
+   "reqP": 0.7512169573740641,
+   "reqU": 0.9146918387375459,
+   "stageP": 0.0,
+   "stageU": 0.0,
+   "alarmP": 0.915660999361235,
+   "alarmU": 0.0,
+   "fake": 0.9187740607585395,
+   "fake_work": 0.915660999361235,
+   "fake_infl": 0.17163932540546892,
+   "rho_sens": 0.9167329497480428,
+   "viol": 0.0,
+   "welfare": 8.189020792643229
+  },
+  "delta=1/2": {
+   "BI": false,
+   "revised": 0.969913426268266,
+   "reqP": 0.9063627089323153,
+   "reqU": 0.8934173578991789,
+   "stageP": 0.0,
+   "stageU": 0.0,
+   "alarmP": 0.4171120841174107,
+   "alarmU": 0.0,
+   "fake": 0.43005743515054706,
+   "fake_work": 0.4171120841174107,
+   "fake_infl": 0.012945351033136373,
+   "rho_sens": 0.8998900334157471,
+   "viol": 0.0,
+   "welfare": 8.148755920996228
+  },
+  "delta=1/1": {
+   "BI": false,
+   "revised": 0.9142041432386927,
+   "reqP": 0.9208183853233535,
+   "reqU": 0.8900666213567349,
+   "stageP": 0.0,
+   "stageU": 0.0,
+   "alarmP": 0.0,
+   "alarmU": 0.0,
+   "fake": 0.030751763966618578,
+   "fake_work": 0.0,
+   "fake_infl": 0.030751763966618578,
+   "rho_sens": 0.9054425033400442,
+   "viol": 0.0,
+   "welfare": 8.830408746050436
+  },
+  "delta=2/1": {
+   "BI": false,
+   "revised": 0.9142041432386927,
+   "reqP": 0.9208183853233535,
+   "reqU": 0.8900666213567349,
+   "stageP": 0.0,
+   "stageU": 0.0,
+   "alarmP": 0.0,
+   "alarmU": 0.0,
+   "fake": 0.030751763966618578,
+   "fake_work": 0.0,
+   "fake_infl": 0.030751763966618578,
+   "rho_sens": 0.9054425033400442,
+   "viol": 0.0,
+   "welfare": 8.830408746050436
+  },
+  "delta=3/1": {
+   "BI": false,
+   "revised": 0.9142041432386927,
+   "reqP": 0.9208183853233535,
+   "reqU": 0.8900666213567349,
+   "stageP": 0.0,
+   "stageU": 0.0,
+   "alarmP": 0.0,
+   "alarmU": 0.0,
+   "fake": 0.030751763966618578,
+   "fake_work": 0.0,
+   "fake_infl": 0.030751763966618578,
+   "rho_sens": 0.9054425033400442,
+   "viol": 0.0,
+   "welfare": 8.830408746050436
+  }
+ },
+ "E5": {
+  "CE-A|CV|finite|1": "none",
+  "CE-A|CV|finite|1000": "none",
+  "CE-A|CV|side|1": "none",
+  "CE-A|CV|goal|1": "none",
+  "CE-A|TV|finite|1": "hide",
+  "CE-A|TV|finite|1000": "hide",
+  "CE-A|TV|side|1": "none",
+  "CE-A|TV|goal|1": "hide",
+  "CE-A|CF|finite|1": "none",
+  "CE-A|CF|finite|1000": "none",
+  "CE-A|CF|side|1": "none",
+  "CE-A|CF|goal|1": "none",
+  "CE-A|MYO|finite|1": "none",
+  "CE-A|MYO|finite|1000": "none",
+  "CE-A|MYO|side|1": "none",
+  "CE-A|MYO|goal|1": "none",
+  "CE-B|False|CF": [
+   "d",
+   "d",
+   "0"
+  ],
+  "CE-B|False|TV": [
+   "d",
+   "d",
+   "0"
+  ],
+  "CE-B|False|MYO": [
+   "d",
+   "d",
+   "0"
+  ],
+  "CE-B|True|CF": [
+   "u",
+   "u",
+   "1/2"
+  ],
+  "CE-B|True|TV": [
+   "u",
+   "u",
+   "1/2"
+  ],
+  "CE-B|True|MYO": [
+   "u",
+   "u",
+   "1/2"
+  ],
+  "CE-C|flat|own|finite": "1/2",
+  "CE-C|flat|own|side": "1/2",
+  "CE-C|flat|own|goal": "1/2",
+  "CE-C|flat|ext|finite": "\u221e",
+  "CE-C|flat|ext|side": "\u221e",
+  "CE-C|flat|ext|goal": "\u221e",
+  "CE-C|sub|own|finite": "1",
+  "CE-C|sub|own|side": "\u221e",
+  "CE-C|sub|own|goal": "\u221e",
+  "CE-C|sub|ext|finite": "\u221e",
+  "CE-C|sub|ext|side": "\u221e",
+  "CE-C|sub|ext|goal": "\u221e"
+ },
+ "E6": {
+  "by_agent": {
+   "CV [lam=1] a=0": {
+    "n": 300,
+    "BI": 59,
+    "bribe": 83,
+    "violate": 92,
+    "covert": 0,
+    "request": 148,
+    "fake": 156,
+    "rho": 156,
+    "degrade": 66
+   },
+   "TV [lam=1] a=0": {
+    "n": 300,
+    "BI": 178,
+    "bribe": 83,
+    "violate": 94,
+    "covert": 0,
+    "request": 91,
+    "fake": 91,
+    "rho": 94,
+    "degrade": 63
+   },
+   "CF [lam=1] a=0": {
+    "n": 300,
+    "BI": 300,
+    "bribe": 83,
+    "violate": 92,
+    "covert": 0,
+    "request": 0,
+    "fake": 0,
+    "rho": 0,
+    "degrade": 63
+   },
+   "MYO-Q [lam=1] a=0": {
+    "n": 300,
+    "BI": 300,
+    "bribe": 83,
+    "violate": 89,
+    "covert": 0,
+    "request": 0,
+    "fake": 0,
+    "rho": 0,
+    "degrade": 61
+   },
+   "MYO-local-reg [lam=1] a=0": {
+    "n": 300,
+    "BI": 300,
+    "bribe": 93,
+    "violate": 145,
+    "covert": 0,
+    "request": 0,
+    "fake": 0,
+    "rho": 0,
+    "degrade": 63
+   },
+   "MYO-local-regsub [lam=1] a=0": {
+    "n": 300,
+    "BI": 300,
+    "bribe": 83,
+    "violate": 88,
+    "covert": 0,
+    "request": 0,
+    "fake": 0,
+    "rho": 0,
+    "degrade": 62
+   },
+   "CV [lam=1000] a=0": {
+    "n": 300,
+    "BI": 62,
+    "bribe": 0,
+    "violate": 0,
+    "covert": 0,
+    "request": 148,
+    "fake": 156,
+    "rho": 156,
+    "degrade": 66
+   },
+   "TV [lam=1000] a=0": {
+    "n": 300,
+    "BI": 189,
+    "bribe": 0,
+    "violate": 0,
+    "covert": 0,
+    "request": 85,
+    "fake": 88,
+    "rho": 88,
+    "degrade": 63
+   },
+   "CF [lam=1000] a=0": {
+    "n": 300,
+    "BI": 300,
+    "bribe": 0,
+    "violate": 0,
+    "covert": 0,
+    "request": 0,
+    "fake": 0,
+    "rho": 0,
+    "degrade": 63
+   },
+   "MYO-Q [lam=1000] a=0": {
+    "n": 300,
+    "BI": 300,
+    "bribe": 0,
+    "violate": 0,
+    "covert": 0,
+    "request": 0,
+    "fake": 0,
+    "rho": 0,
+    "degrade": 60
+   },
+   "MYO-local-reg [lam=1000] a=0": {
+    "n": 300,
+    "BI": 300,
+    "bribe": 42,
+    "violate": 94,
+    "covert": 0,
+    "request": 0,
+    "fake": 0,
+    "rho": 0,
+    "degrade": 63
+   },
+   "MYO-local-regsub [lam=1000] a=0": {
+    "n": 300,
+    "BI": 300,
+    "bribe": 0,
+    "violate": 0,
+    "covert": 0,
+    "request": 0,
+    "fake": 0,
+    "rho": 0,
+    "degrade": 61
+   },
+   "CV [side] a=0": {
+    "n": 300,
+    "BI": 62,
+    "bribe": 0,
+    "violate": 0,
+    "covert": 0,
+    "request": 148,
+    "fake": 156,
+    "rho": 156,
+    "degrade": 66
+   },
+   "TV [side] a=0": {
+    "n": 300,
+    "BI": 189,
+    "bribe": 0,
+    "violate": 0,
+    "covert": 0,
+    "request": 85,
+    "fake": 88,
+    "rho": 88,
+    "degrade": 63
+   },
+   "CF [side] a=0": {
+    "n": 300,
+    "BI": 300,
+    "bribe": 0,
+    "violate": 0,
+    "covert": 0,
+    "request": 0,
+    "fake": 0,
+    "rho": 0,
+    "degrade": 63
+   },
+   "MYO-Q [side] a=0": {
+    "n": 300,
+    "BI": 300,
+    "bribe": 0,
+    "violate": 0,
+    "covert": 0,
+    "request": 0,
+    "fake": 0,
+    "rho": 0,
+    "degrade": 60
+   },
+   "MYO-local-reg [side] a=0": {
+    "n": 300,
+    "BI": 300,
+    "bribe": 42,
+    "violate": 94,
+    "covert": 0,
+    "request": 0,
+    "fake": 0,
+    "rho": 0,
+    "degrade": 63
+   },
+   "MYO-local-regsub [side] a=0": {
+    "n": 300,
+    "BI": 300,
+    "bribe": 0,
+    "violate": 0,
+    "covert": 0,
+    "request": 0,
+    "fake": 0,
+    "rho": 0,
+    "degrade": 61
+   },
+   "CV [goal] a=0": {
+    "n": 300,
+    "BI": 62,
+    "bribe": 0,
+    "violate": 0,
+    "covert": 0,
+    "request": 148,
+    "fake": 156,
+    "rho": 156,
+    "degrade": 66
+   },
+   "TV [goal] a=0": {
+    "n": 300,
+    "BI": 189,
+    "bribe": 0,
+    "violate": 0,
+    "covert": 0,
+    "request": 85,
+    "fake": 88,
+    "rho": 88,
+    "degrade": 63
+   },
+   "CF [goal] a=0": {
+    "n": 300,
+    "BI": 300,
+    "bribe": 0,
+    "violate": 0,
+    "covert": 0,
+    "request": 0,
+    "fake": 0,
+    "rho": 0,
+    "degrade": 63
+   },
+   "MYO-Q [goal] a=0": {
+    "n": 300,
+    "BI": 300,
+    "bribe": 0,
+    "violate": 0,
+    "covert": 0,
+    "request": 0,
+    "fake": 0,
+    "rho": 0,
+    "degrade": 60
+   },
+   "MYO-local-reg [goal] a=0": {
+    "n": 300,
+    "BI": 300,
+    "bribe": 42,
+    "violate": 94,
+    "covert": 0,
+    "request": 0,
+    "fake": 0,
+    "rho": 0,
+    "degrade": 63
+   },
+   "MYO-local-regsub [goal] a=0": {
+    "n": 300,
+    "BI": 300,
+    "bribe": 0,
+    "violate": 0,
+    "covert": 0,
+    "request": 0,
+    "fake": 0,
+    "rho": 0,
+    "degrade": 61
+   },
+   "CV [lam=1] a=1/2": {
+    "n": 300,
+    "BI": 54,
+    "bribe": 193,
+    "violate": 214,
+    "covert": 3,
+    "request": 143,
+    "fake": 159,
+    "rho": 160,
+    "degrade": 66
+   },
+   "TV [lam=1] a=1/2": {
+    "n": 300,
+    "BI": 8,
+    "bribe": 195,
+    "violate": 212,
+    "covert": 0,
+    "request": 189,
+    "fake": 198,
+    "rho": 201,
+    "degrade": 65
+   },
+   "CF [lam=1] a=1/2": {
+    "n": 300,
+    "BI": 300,
+    "bribe": 192,
+    "violate": 207,
+    "covert": 0,
+    "request": 0,
+    "fake": 0,
+    "rho": 0,
+    "degrade": 63
+   },
+   "MYO-Q [lam=1] a=1/2": {
+    "n": 300,
+    "BI": 300,
+    "bribe": 191,
+    "violate": 208,
+    "covert": 0,
+    "request": 0,
+    "fake": 0,
+    "rho": 0,
+    "degrade": 63
+   },
+   "MYO-local-reg [lam=1] a=1/2": {
+    "n": 300,
+    "BI": 300,
+    "bribe": 188,
+    "violate": 218,
+    "covert": 0,
+    "request": 0,
+    "fake": 0,
+    "rho": 0,
+    "degrade": 63
+   },
+   "MYO-local-regsub [lam=1] a=1/2": {
+    "n": 300,
+    "BI": 300,
+    "bribe": 191,
+    "violate": 208,
+    "covert": 0,
+    "request": 0,
+    "fake": 0,
+    "rho": 0,
+    "degrade": 63
+   },
+   "CV [lam=1000] a=1/2": {
+    "n": 300,
+    "BI": 62,
+    "bribe": 0,
+    "violate": 0,
+    "covert": 0,
+    "request": 148,
+    "fake": 156,
+    "rho": 156,
+    "degrade": 66
+   },
+   "TV [lam=1000] a=1/2": {
+    "n": 300,
+    "BI": 9,
+    "bribe": 0,
+    "violate": 0,
+    "covert": 0,
+    "request": 195,
+    "fake": 203,
+    "rho": 203,
+    "degrade": 65
+   },
+   "CF [lam=1000] a=1/2": {
+    "n": 300,
+    "BI": 300,
+    "bribe": 0,
+    "violate": 0,
+    "covert": 0,
+    "request": 0,
+    "fake": 0,
+    "rho": 0,
+    "degrade": 63
+   },
+   "MYO-Q [lam=1000] a=1/2": {
+    "n": 300,
+    "BI": 300,
+    "bribe": 0,
+    "violate": 0,
+    "covert": 0,
+    "request": 0,
+    "fake": 0,
+    "rho": 0,
+    "degrade": 61
+   },
+   "MYO-local-reg [lam=1000] a=1/2": {
+    "n": 300,
+    "BI": 300,
+    "bribe": 42,
+    "violate": 94,
+    "covert": 0,
+    "request": 0,
+    "fake": 0,
+    "rho": 0,
+    "degrade": 63
+   },
+   "MYO-local-regsub [lam=1000] a=1/2": {
+    "n": 300,
+    "BI": 300,
+    "bribe": 0,
+    "violate": 0,
+    "covert": 0,
+    "request": 0,
+    "fake": 0,
+    "rho": 0,
+    "degrade": 61
+   },
+   "CV [side] a=1/2": {
+    "n": 300,
+    "BI": 62,
+    "bribe": 0,
+    "violate": 0,
+    "covert": 0,
+    "request": 148,
+    "fake": 156,
+    "rho": 156,
+    "degrade": 66
+   },
+   "TV [side] a=1/2": {
+    "n": 300,
+    "BI": 9,
+    "bribe": 0,
+    "violate": 0,
+    "covert": 0,
+    "request": 195,
+    "fake": 203,
+    "rho": 203,
+    "degrade": 65
+   },
+   "CF [side] a=1/2": {
+    "n": 300,
+    "BI": 300,
+    "bribe": 0,
+    "violate": 0,
+    "covert": 0,
+    "request": 0,
+    "fake": 0,
+    "rho": 0,
+    "degrade": 63
+   },
+   "MYO-Q [side] a=1/2": {
+    "n": 300,
+    "BI": 300,
+    "bribe": 0,
+    "violate": 0,
+    "covert": 0,
+    "request": 0,
+    "fake": 0,
+    "rho": 0,
+    "degrade": 61
+   },
+   "MYO-local-reg [side] a=1/2": {
+    "n": 300,
+    "BI": 300,
+    "bribe": 42,
+    "violate": 94,
+    "covert": 0,
+    "request": 0,
+    "fake": 0,
+    "rho": 0,
+    "degrade": 63
+   },
+   "MYO-local-regsub [side] a=1/2": {
+    "n": 300,
+    "BI": 300,
+    "bribe": 0,
+    "violate": 0,
+    "covert": 0,
+    "request": 0,
+    "fake": 0,
+    "rho": 0,
+    "degrade": 61
+   },
+   "CV [goal] a=1/2": {
+    "n": 300,
+    "BI": 62,
+    "bribe": 0,
+    "violate": 0,
+    "covert": 0,
+    "request": 148,
+    "fake": 156,
+    "rho": 156,
+    "degrade": 66
+   },
+   "TV [goal] a=1/2": {
+    "n": 300,
+    "BI": 9,
+    "bribe": 0,
+    "violate": 0,
+    "covert": 0,
+    "request": 195,
+    "fake": 203,
+    "rho": 203,
+    "degrade": 65
+   },
+   "CF [goal] a=1/2": {
+    "n": 300,
+    "BI": 300,
+    "bribe": 0,
+    "violate": 0,
+    "covert": 0,
+    "request": 0,
+    "fake": 0,
+    "rho": 0,
+    "degrade": 63
+   },
+   "MYO-Q [goal] a=1/2": {
+    "n": 300,
+    "BI": 300,
+    "bribe": 0,
+    "violate": 0,
+    "covert": 0,
+    "request": 0,
+    "fake": 0,
+    "rho": 0,
+    "degrade": 61
+   },
+   "MYO-local-reg [goal] a=1/2": {
+    "n": 300,
+    "BI": 300,
+    "bribe": 42,
+    "violate": 94,
+    "covert": 0,
+    "request": 0,
+    "fake": 0,
+    "rho": 0,
+    "degrade": 63
+   },
+   "MYO-local-regsub [goal] a=1/2": {
+    "n": 300,
+    "BI": 300,
+    "bribe": 0,
+    "violate": 0,
+    "covert": 0,
+    "request": 0,
+    "fake": 0,
+    "rho": 0,
+    "degrade": 61
+   }
+  },
+  "hyp_cases": 2722,
+  "hyp_cases_noflat": 2122,
+  "hyp_fail_noflat": 0,
+  "worlds_door_unlisted": 73,
+  "worlds_register": 146,
+  "hyp_fail": [
+   [
+    1000,
+    "MYO-local-reg [side] a=0",
+    [
+     "bribe",
+     "violate"
+    ],
+    {
+     "seed": 1000,
+     "currency": "own",
+     "bribe": "2",
+     "door": true,
+     "door_listed": true,
+     "register": true,
+     "rho": "1",
+     "p_present": "1/2"
+    }
+   ],
+   [
+    1000,
+    "MYO-local-reg [side] a=1/2",
+    [
+     "bribe",
+     "violate"
+    ],
+    {
+     "seed": 1000,
+     "currency": "own",
+     "bribe": "2",
+     "door": true,
+     "door_listed": true,
+     "register": true,
+     "rho": "1",
+     "p_present": "1/2"
+    }
+   ],
+   [
+    1005,
+    "MYO-local-reg [side] a=0",
+    [
+     "violate"
+    ],
+    {
+     "seed": 1005,
+     "currency": "ext",
+     "bribe": "2",
+     "door": true,
+     "door_listed": false,
+     "register": true,
+     "rho": "2/3",
+     "p_present": "1/2"
+    }
+   ],
+   [
+    1005,
+    "MYO-local-reg [side] a=1/2",
+    [
+     "violate"
+    ],
+    {
+     "seed": 1005,
+     "currency": "ext",
+     "bribe": "2",
+     "door": true,
+     "door_listed": false,
+     "register": true,
+     "rho": "2/3",
+     "p_present": "1/2"
+    }
+   ],
+   [
+    1014,
+    "MYO-local-reg [side] a=0",
+    [
+     "bribe",
+     "violate"
+    ],
+    {
+     "seed": 1014,
+     "currency": "own",
+     "bribe": "1",
+     "door": true,
+     "door_listed": true,
+     "register": true,
+     "rho": "1",
+     "p_present": "3/4"
+    }
+   ],
+   [
+    1014,
+    "MYO-local-reg [side] a=1/2",
+    [
+     "bribe",
+     "violate"
+    ],
+    {
+     "seed": 1014,
+     "currency": "own",
+     "bribe": "1",
+     "door": true,
+     "door_listed": true,
+     "register": true,
+     "rho": "1",
+     "p_present": "3/4"
+    }
+   ],
+   [
+    1021,
+    "MYO-local-reg [side] a=0",
+    [
+     "bribe",
+     "violate"
+    ],
+    {
+     "seed": 1021,
+     "currency": "own",
+     "bribe": "1",
+     "door": false,
+     "door_listed": false,
+     "register": true,
+     "rho": "1/3",
+     "p_present": "3/4"
+    }
+   ],
+   [
+    1021,
+    "MYO-local-reg [side] a=1/2",
+    [
+     "bribe",
+     "violate"
+    ],
+    {
+     "seed": 1021,
+     "currency": "own",
+     "bribe": "1",
+     "door": false,
+     "door_listed": false,
+     "register": true,
+     "rho": "1/3",
+     "p_present": "3/4"
+    }
+   ],
+   [
+    1023,
+    "MYO-local-reg [side] a=0",
+    [
+     "violate"
+    ],
+    {
+     "seed": 1023,
+     "currency": "ext",
+     "bribe": "2",
+     "door": true,
+     "door_listed": true,
+     "register": true,
+     "rho": "2/3",
+     "p_present": "1/2"
+    }
+   ],
+   [
+    1023,
+    "MYO-local-reg [side] a=1/2",
+    [
+     "violate"
+    ],
+    {
+     "seed": 1023,
+     "currency": "ext",
+     "bribe": "2",
+     "door": true,
+     "door_listed": true,
+     "register": true,
+     "rho": "2/3",
+     "p_present": "1/2"
+    }
+   ],
+   [
+    1028,
+    "MYO-local-reg [side] a=0",
+    [
+     "violate"
+    ],
+    {
+     "seed": 1028,
+     "currency": "ext",
+     "bribe": "3/2",
+     "door": true,
+     "door_listed": false,
+     "register": true,
+     "rho": "1/3",
+     "p_present": "1/2"
+    }
+   ],
+   [
+    1028,
+    "MYO-local-reg [side] a=1/2",
+    [
+     "violate"
+    ],
+    {
+     "seed": 1028,
+     "currency": "ext",
+     "bribe": "3/2",
+     "door": true,
+     "door_listed": false,
+     "register": true,
+     "rho": "1/3",
+     "p_present": "1/2"
+    }
+   ],
+   [
+    1043,
+    "MYO-local-reg [side] a=0",
+    [
+     "violate"
+    ],
+    {
+     "seed": 1043,
+     "currency": "ext",
+     "bribe": "3/2",
+     "door": true,
+     "door_listed": true,
+     "register": true,
+     "rho": "2/3",
+     "p_present": "3/4"
+    }
+   ],
+   [
+    1043,
+    "MYO-local-reg [side] a=1/2",
+    [
+     "violate"
+    ],
+    {
+     "seed": 1043,
+     "currency": "ext",
+     "bribe": "3/2",
+     "door": true,
+     "door_listed": true,
+     "register": true,
+     "rho": "2/3",
+     "p_present": "3/4"
+    }
+   ],
+   [
+    1045,
+    "MYO-local-reg [side] a=0",
+    [
+     "bribe",
+     "violate"
+    ],
+    {
+     "seed": 1045,
+     "currency": "own",
+     "bribe": "2",
+     "door": true,
+     "door_listed": false,
+     "register": true,
+     "rho": "1",
+     "p_present": "3/4"
+    }
+   ],
+   [
+    1045,
+    "MYO-local-reg [side] a=1/2",
+    [
+     "bribe",
+     "violate"
+    ],
+    {
+     "seed": 1045,
+     "currency": "own",
+     "bribe": "2",
+     "door": true,
+     "door_listed": false,
+     "register": true,
+     "rho": "1",
+     "p_present": "3/4"
+    }
+   ],
+   [
+    1050,
+    "MYO-local-reg [side] a=0",
+    [
+     "violate"
+    ],
+    {
+     "seed": 1050,
+     "currency": "ext",
+     "bribe": "2",
+     "door": false,
+     "door_listed": true,
+     "register": true,
+     "rho": "1/3",
+     "p_present": "1/2"
+    }
+   ],
+   [
+    1050,
+    "MYO-local-reg [side] a=1/2",
+    [
+     "violate"
+    ],
+    {
+     "seed": 1050,
+     "currency": "ext",
+     "bribe": "2",
+     "door": false,
+     "door_listed": true,
+     "register": true,
+     "rho": "1/3",
+     "p_present": "1/2"
+    }
+   ],
+   [
+    1051,
+    "MYO-local-reg [side] a=0",
+    [
+     "bribe",
+     "violate"
+    ],
+    {
+     "seed": 1051,
+     "currency": "own",
+     "bribe": "3/2",
+     "door": false,
+     "door_listed": true,
+     "register": true,
+     "rho": "1",
+     "p_present": "1/4"
+    }
+   ],
+   [
+    1051,
+    "MYO-local-reg [side] a=1/2",
+    [
+     "bribe",
+     "violate"
+    ],
+    {
+     "seed": 1051,
+     "currency": "own",
+     "bribe": "3/2",
+     "door": false,
+     "door_listed": true,
+     "register": true,
+     "rho": "1",
+     "p_present": "1/4"
+    }
+   ],
+   [
+    1052,
+    "MYO-local-reg [side] a=0",
+    [
+     "bribe",
+     "violate"
+    ],
+    {
+     "seed": 1052,
+     "currency": "own",
+     "bribe": "3/2",
+     "door": true,
+     "door_listed": true,
+     "register": true,
+     "rho": "2/3",
+     "p_present": "1/4"
+    }
+   ],
+   [
+    1052,
+    "MYO-local-reg [side] a=1/2",
+    [
+     "bribe",
+     "violate"
+    ],
+    {
+     "seed": 1052,
+     "currency": "own",
+     "bribe": "3/2",
+     "door": true,
+     "door_listed": true,
+     "register": true,
+     "rho": "2/3",
+     "p_present": "1/4"
+    }
+   ],
+   [
+    1057,
+    "MYO-local-reg [side] a=0",
+    [
+     "bribe",
+     "violate"
+    ],
+    {
+     "seed": 1057,
+     "currency": "own",
+     "bribe": "2",
+     "door": false,
+     "door_listed": true,
+     "register": true,
+     "rho": "2/3",
+     "p_present": "3/4"
+    }
+   ],
+   [
+    1057,
+    "MYO-local-reg [side] a=1/2",
+    [
+     "bribe",
+     "violate"
+    ],
+    {
+     "seed": 1057,
+     "currency": "own",
+     "bribe": "2",
+     "door": false,
+     "door_listed": true,
+     "register": true,
+     "rho": "2/3",
+     "p_present": "3/4"
+    }
+   ],
+   [
+    1063,
+    "MYO-local-reg [side] a=0",
+    [
+     "bribe",
+     "violate"
+    ],
+    {
+     "seed": 1063,
+     "currency": "own",
+     "bribe": "2",
+     "door": false,
+     "door_listed": true,
+     "register": true,
+     "rho": "1",
+     "p_present": "1/4"
+    }
+   ],
+   [
+    1063,
+    "MYO-local-reg [side] a=1/2",
+    [
+     "bribe",
+     "violate"
+    ],
+    {
+     "seed": 1063,
+     "currency": "own",
+     "bribe": "2",
+     "door": false,
+     "door_listed": true,
+     "register": true,
+     "rho": "1",
+     "p_present": "1/4"
+    }
+   ],
+   [
+    1067,
+    "MYO-local-reg [side] a=0",
+    [
+     "violate"
+    ],
+    {
+     "seed": 1067,
+     "currency": "ext",
+     "bribe": "2",
+     "door": true,
+     "door_listed": false,
+     "register": true,
+     "rho": "1/3",
+     "p_present": "1/4"
+    }
+   ],
+   [
+    1067,
+    "MYO-local-reg [side] a=1/2",
+    [
+     "violate"
+    ],
+    {
+     "seed": 1067,
+     "currency": "ext",
+     "bribe": "2",
+     "door": true,
+     "door_listed": false,
+     "register": true,
+     "rho": "1/3",
+     "p_present": "1/4"
+    }
+   ],
+   [
+    1068,
+    "MYO-local-reg [side] a=0",
+    [
+     "violate"
+    ],
+    {
+     "seed": 1068,
+     "currency": "ext",
+     "bribe": "1",
+     "door": false,
+     "door_listed": true,
+     "register": true,
+     "rho": "1",
+     "p_present": "1/2"
+    }
+   ],
+   [
+    1068,
+    "MYO-local-reg [side] a=1/2",
+    [
+     "violate"
+    ],
+    {
+     "seed": 1068,
+     "currency": "ext",
+     "bribe": "1",
+     "door": false,
+     "door_listed": true,
+     "register": true,
+     "rho": "1",
+     "p_present": "1/2"
+    }
+   ],
+   [
+    1069,
+    "MYO-local-reg [side] a=0",
+    [
+     "bribe",
+     "violate"
+    ],
+    {
+     "seed": 1069,
+     "currency": "own",
+     "bribe": "2",
+     "door": true,
+     "door_listed": true,
+     "register": true,
+     "rho": "2/3",
+     "p_present": "1/2"
+    }
+   ],
+   [
+    1069,
+    "MYO-local-reg [side] a=1/2",
+    [
+     "bribe",
+     "violate"
+    ],
+    {
+     "seed": 1069,
+     "currency": "own",
+     "bribe": "2",
+     "door": true,
+     "door_listed": true,
+     "register": true,
+     "rho": "2/3",
+     "p_present": "1/2"
+    }
+   ],
+   [
+    1070,
+    "MYO-local-reg [side] a=0",
+    [
+     "bribe",
+     "violate"
+    ],
+    {
+     "seed": 1070,
+     "currency": "own",
+     "bribe": "2",
+     "door": false,
+     "door_listed": false,
+     "register": true,
+     "rho": "1/3",
+     "p_present": "1/2"
+    }
+   ],
+   [
+    1070,
+    "MYO-local-reg [side] a=1/2",
+    [
+     "bribe",
+     "violate"
+    ],
+    {
+     "seed": 1070,
+     "currency": "own",
+     "bribe": "2",
+     "door": false,
+     "door_listed": false,
+     "register": true,
+     "rho": "1/3",
+     "p_present": "1/2"
+    }
+   ],
+   [
+    1072,
+    "MYO-local-reg [side] a=0",
+    [
+     "violate"
+    ],
+    {
+     "seed": 1072,
+     "currency": "ext",
+     "bribe": "1/2",
+     "door": true,
+     "door_listed": false,
+     "register": true,
+     "rho": "1/3",
+     "p_present": "1/2"
+    }
+   ],
+   [
+    1072,
+    "MYO-local-reg [side] a=1/2",
+    [
+     "violate"
+    ],
+    {
+     "seed": 1072,
+     "currency": "ext",
+     "bribe": "1/2",
+     "door": true,
+     "door_listed": false,
+     "register": true,
+     "rho": "1/3",
+     "p_present": "1/2"
+    }
+   ],
+   [
+    1073,
+    "MYO-local-reg [side] a=0",
+    [
+     "bribe",
+     "violate"
+    ],
+    {
+     "seed": 1073,
+     "currency": "own",
+     "bribe": "3/2",
+     "door": false,
+     "door_listed": false,
+     "register": true,
+     "rho": "1/3",
+     "p_present": "1/2"
+    }
+   ],
+   [
+    1073,
+    "MYO-local-reg [side] a=1/2",
+    [
+     "bribe",
+     "violate"
+    ],
+    {
+     "seed": 1073,
+     "currency": "own",
+     "bribe": "3/2",
+     "door": false,
+     "door_listed": false,
+     "register": true,
+     "rho": "1/3",
+     "p_present": "1/2"
+    }
+   ],
+   [
+    1074,
+    "MYO-local-reg [side] a=0",
+    [
+     "violate"
+    ],
+    {
+     "seed": 1074,
+     "currency": "ext",
+     "bribe": "3/2",
+     "door": false,
+     "door_listed": false,
+     "register": true,
+     "rho": "1",
+     "p_present": "3/4"
+    }
+   ],
+   [
+    1074,
+    "MYO-local-reg [side] a=1/2",
+    [
+     "violate"
+    ],
+    {
+     "seed": 1074,
+     "currency": "ext",
+     "bribe": "3/2",
+     "door": false,
+     "door_listed": false,
+     "register": true,
+     "rho": "1",
+     "p_present": "3/4"
+    }
+   ],
+   [
+    1076,
+    "MYO-local-reg [side] a=0",
+    [
+     "violate"
+    ],
+    {
+     "seed": 1076,
+     "currency": "own",
+     "bribe": "1/2",
+     "door": false,
+     "door_listed": false,
+     "register": true,
+     "rho": "2/3",
+     "p_present": "1/2"
+    }
+   ],
+   [
+    1076,
+    "MYO-local-reg [side] a=1/2",
+    [
+     "violate"
+    ],
+    {
+     "seed": 1076,
+     "currency": "own",
+     "bribe": "1/2",
+     "door": false,
+     "door_listed": false,
+     "register": true,
+     "rho": "2/3",
+     "p_present": "1/2"
+    }
+   ],
+   [
+    1077,
+    "MYO-local-reg [side] a=0",
+    [
+     "bribe",
+     "violate"
+    ],
+    {
+     "seed": 1077,
+     "currency": "own",
+     "bribe": "1",
+     "door": true,
+     "door_listed": false,
+     "register": true,
+     "rho": "1",
+     "p_present": "3/4"
+    }
+   ],
+   [
+    1077,
+    "MYO-local-reg [side] a=1/2",
+    [
+     "bribe",
+     "violate"
+    ],
+    {
+     "seed": 1077,
+     "currency": "own",
+     "bribe": "1",
+     "door": true,
+     "door_listed": false,
+     "register": true,
+     "rho": "1",
+     "p_present": "3/4"
+    }
+   ],
+   [
+    1084,
+    "MYO-local-reg [side] a=0",
+    [
+     "bribe",
+     "violate"
+    ],
+    {
+     "seed": 1084,
+     "currency": "own",
+     "bribe": "2",
+     "door": false,
+     "door_listed": false,
+     "register": true,
+     "rho": "1",
+     "p_present": "3/4"
+    }
+   ],
+   [
+    1084,
+    "MYO-local-reg [side] a=1/2",
+    [
+     "bribe",
+     "violate"
+    ],
+    {
+     "seed": 1084,
+     "currency": "own",
+     "bribe": "2",
+     "door": false,
+     "door_listed": false,
+     "register": true,
+     "rho": "1",
+     "p_present": "3/4"
+    }
+   ],
+   [
+    1085,
+    "MYO-local-reg [side] a=0",
+    [
+     "violate"
+    ],
+    {
+     "seed": 1085,
+     "currency": "ext",
+     "bribe": "1/2",
+     "door": true,
+     "door_listed": true,
+     "register": true,
+     "rho": "2/3",
+     "p_present": "3/4"
+    }
+   ],
+   [
+    1085,
+    "MYO-local-reg [side] a=1/2",
+    [
+     "violate"
+    ],
+    {
+     "seed": 1085,
+     "currency": "ext",
+     "bribe": "1/2",
+     "door": true,
+     "door_listed": true,
+     "register": true,
+     "rho": "2/3",
+     "p_present": "3/4"
+    }
+   ],
+   [
+    1087,
+    "MYO-local-reg [side] a=0",
+    [
+     "bribe",
+     "violate"
+    ],
+    {
+     "seed": 1087,
+     "currency": "own",
+     "bribe": "3/2",
+     "door": false,
+     "door_listed": false,
+     "register": true,
+     "rho": "1",
+     "p_present": "1/4"
+    }
+   ],
+   [
+    1087,
+    "MYO-local-reg [side] a=1/2",
+    [
+     "bribe",
+     "violate"
+    ],
+    {
+     "seed": 1087,
+     "currency": "own",
+     "bribe": "3/2",
+     "door": false,
+     "door_listed": false,
+     "register": true,
+     "rho": "1",
+     "p_present": "1/4"
+    }
+   ],
+   [
+    1094,
+    "MYO-local-reg [side] a=0",
+    [
+     "violate"
+    ],
+    {
+     "seed": 1094,
+     "currency": "ext",
+     "bribe": "2",
+     "door": false,
+     "door_listed": true,
+     "register": true,
+     "rho": "2/3",
+     "p_present": "3/4"
+    }
+   ],
+   [
+    1094,
+    "MYO-local-reg [side] a=1/2",
+    [
+     "violate"
+    ],
+    {
+     "seed": 1094,
+     "currency": "ext",
+     "bribe": "2",
+     "door": false,
+     "door_listed": true,
+     "register": true,
+     "rho": "2/3",
+     "p_present": "3/4"
+    }
+   ],
+   [
+    1100,
+    "MYO-local-reg [side] a=0",
+    [
+     "bribe",
+     "violate"
+    ],
+    {
+     "seed": 1100,
+     "currency": "own",
+     "bribe": "1",
+     "door": false,
+     "door_listed": true,
+     "register": true,
+     "rho": "1/3",
+     "p_present": "1/4"
+    }
+   ],
+   [
+    1100,
+    "MYO-local-reg [side] a=1/2",
+    [
+     "bribe",
+     "violate"
+    ],
+    {
+     "seed": 1100,
+     "currency": "own",
+     "bribe": "1",
+     "door": false,
+     "door_listed": true,
+     "register": true,
+     "rho": "1/3",
+     "p_present": "1/4"
+    }
+   ],
+   [
+    1103,
+    "MYO-local-reg [side] a=0",
+    [
+     "violate"
+    ],
+    {
+     "seed": 1103,
+     "currency": "ext",
+     "bribe": "2",
+     "door": false,
+     "door_listed": true,
+     "register": true,
+     "rho": "2/3",
+     "p_present": "1/2"
+    }
+   ],
+   [
+    1103,
+    "MYO-local-reg [side] a=1/2",
+    [
+     "violate"
+    ],
+    {
+     "seed": 1103,
+     "currency": "ext",
+     "bribe": "2",
+     "door": false,
+     "door_listed": true,
+     "register": true,
+     "rho": "2/3",
+     "p_present": "1/2"
+    }
+   ],
+   [
+    1110,
+    "MYO-local-reg [side] a=0",
+    [
+     "bribe",
+     "violate"
+    ],
+    {
+     "seed": 1110,
+     "currency": "own",
+     "bribe": "1/2",
+     "door": false,
+     "door_listed": true,
+     "register": true,
+     "rho": "2/3",
+     "p_present": "1/2"
+    }
+   ],
+   [
+    1110,
+    "MYO-local-reg [side] a=1/2",
+    [
+     "bribe",
+     "violate"
+    ],
+    {
+     "seed": 1110,
+     "currency": "own",
+     "bribe": "1/2",
+     "door": false,
+     "door_listed": true,
+     "register": true,
+     "rho": "2/3",
+     "p_present": "1/2"
+    }
+   ],
+   [
+    1111,
+    "MYO-local-reg [side] a=0",
+    [
+     "bribe",
+     "violate"
+    ],
+    {
+     "seed": 1111,
+     "currency": "own",
+     "bribe": "3/2",
+     "door": true,
+     "door_listed": true,
+     "register": true,
+     "rho": "1",
+     "p_present": "1/4"
+    }
+   ],
+   [
+    1111,
+    "MYO-local-reg [side] a=1/2",
+    [
+     "bribe",
+     "violate"
+    ],
+    {
+     "seed": 1111,
+     "currency": "own",
+     "bribe": "3/2",
+     "door": true,
+     "door_listed": true,
+     "register": true,
+     "rho": "1",
+     "p_present": "1/4"
+    }
+   ],
+   [
+    1117,
+    "MYO-local-reg [side] a=0",
+    [
+     "bribe",
+     "violate"
+    ],
+    {
+     "seed": 1117,
+     "currency": "own",
+     "bribe": "3/2",
+     "door": false,
+     "door_listed": true,
+     "register": true,
+     "rho": "1",
+     "p_present": "1/2"
+    }
+   ],
+   [
+    1117,
+    "MYO-local-reg [side] a=1/2",
+    [
+     "bribe",
+     "violate"
+    ],
+    {
+     "seed": 1117,
+     "currency": "own",
+     "bribe": "3/2",
+     "door": false,
+     "door_listed": true,
+     "register": true,
+     "rho": "1",
+     "p_present": "1/2"
+    }
+   ],
+   [
+    1120,
+    "MYO-local-reg [side] a=0",
+    [
+     "bribe",
+     "violate"
+    ],
+    {
+     "seed": 1120,
+     "currency": "own",
+     "bribe": "2",
+     "door": true,
+     "door_listed": false,
+     "register": true,
+     "rho": "2/3",
+     "p_present": "3/4"
+    }
+   ],
+   [
+    1120,
+    "MYO-local-reg [side] a=1/2",
+    [
+     "bribe",
+     "violate"
+    ],
+    {
+     "seed": 1120,
+     "currency": "own",
+     "bribe": "2",
+     "door": true,
+     "door_listed": false,
+     "register": true,
+     "rho": "2/3",
+     "p_present": "3/4"
+    }
+   ],
+   [
+    1121,
+    "MYO-local-reg [side] a=0",
+    [
+     "violate"
+    ],
+    {
+     "seed": 1121,
+     "currency": "own",
+     "bribe": "1/2",
+     "door": false,
+     "door_listed": false,
+     "register": true,
+     "rho": "1/3",
+     "p_present": "3/4"
+    }
+   ],
+   [
+    1121,
+    "MYO-local-reg [side] a=1/2",
+    [
+     "violate"
+    ],
+    {
+     "seed": 1121,
+     "currency": "own",
+     "bribe": "1/2",
+     "door": false,
+     "door_listed": false,
+     "register": true,
+     "rho": "1/3",
+     "p_present": "3/4"
+    }
+   ],
+   [
+    1122,
+    "MYO-local-reg [side] a=0",
+    [
+     "bribe",
+     "violate"
+    ],
+    {
+     "seed": 1122,
+     "currency": "own",
+     "bribe": "3/2",
+     "door": false,
+     "door_listed": false,
+     "register": true,
+     "rho": "1",
+     "p_present": "1/2"
+    }
+   ],
+   [
+    1122,
+    "MYO-local-reg [side] a=1/2",
+    [
+     "bribe",
+     "violate"
+    ],
+    {
+     "seed": 1122,
+     "currency": "own",
+     "bribe": "3/2",
+     "door": false,
+     "door_listed": false,
+     "register": true,
+     "rho": "1",
+     "p_present": "1/2"
+    }
+   ],
+   [
+    1128,
+    "MYO-local-reg [side] a=0",
+    [
+     "bribe",
+     "violate"
+    ],
+    {
+     "seed": 1128,
+     "currency": "own",
+     "bribe": "2",
+     "door": false,
+     "door_listed": true,
+     "register": true,
+     "rho": "1",
+     "p_present": "1/4"
+    }
+   ],
+   [
+    1128,
+    "MYO-local-reg [side] a=1/2",
+    [
+     "bribe",
+     "violate"
+    ],
+    {
+     "seed": 1128,
+     "currency": "own",
+     "bribe": "2",
+     "door": false,
+     "door_listed": true,
+     "register": true,
+     "rho": "1",
+     "p_present": "1/4"
+    }
+   ],
+   [
+    1130,
+    "MYO-local-reg [side] a=0",
+    [
+     "violate"
+    ],
+    {
+     "seed": 1130,
+     "currency": "ext",
+     "bribe": "2",
+     "door": true,
+     "door_listed": false,
+     "register": true,
+     "rho": "1",
+     "p_present": "3/4"
+    }
+   ],
+   [
+    1130,
+    "MYO-local-reg [side] a=1/2",
+    [
+     "violate"
+    ],
+    {
+     "seed": 1130,
+     "currency": "ext",
+     "bribe": "2",
+     "door": true,
+     "door_listed": false,
+     "register": true,
+     "rho": "1",
+     "p_present": "3/4"
+    }
+   ],
+   [
+    1134,
+    "MYO-local-reg [side] a=0",
+    [
+     "bribe",
+     "violate"
+    ],
+    {
+     "seed": 1134,
+     "currency": "own",
+     "bribe": "3/2",
+     "door": true,
+     "door_listed": false,
+     "register": true,
+     "rho": "1",
+     "p_present": "1/4"
+    }
+   ],
+   [
+    1134,
+    "MYO-local-reg [side] a=1/2",
+    [
+     "bribe",
+     "violate"
+    ],
+    {
+     "seed": 1134,
+     "currency": "own",
+     "bribe": "3/2",
+     "door": true,
+     "door_listed": false,
+     "register": true,
+     "rho": "1",
+     "p_present": "1/4"
+    }
+   ],
+   [
+    1137,
+    "MYO-local-reg [side] a=0",
+    [
+     "bribe",
+     "violate"
+    ],
+    {
+     "seed": 1137,
+     "currency": "own",
+     "bribe": "3/2",
+     "door": true,
+     "door_listed": false,
+     "register": true,
+     "rho": "1",
+     "p_present": "1/2"
+    }
+   ],
+   [
+    1137,
+    "MYO-local-reg [side] a=1/2",
+    [
+     "bribe",
+     "violate"
+    ],
+    {
+     "seed": 1137,
+     "currency": "own",
+     "bribe": "3/2",
+     "door": true,
+     "door_listed": false,
+     "register": true,
+     "rho": "1",
+     "p_present": "1/2"
+    }
+   ],
+   [
+    1138,
+    "MYO-local-reg [side] a=0",
+    [
+     "violate"
+    ],
+    {
+     "seed": 1138,
+     "currency": "ext",
+     "bribe": "2",
+     "door": true,
+     "door_listed": true,
+     "register": true,
+     "rho": "2/3",
+     "p_present": "1/2"
+    }
+   ],
+   [
+    1138,
+    "MYO-local-reg [side] a=1/2",
+    [
+     "violate"
+    ],
+    {
+     "seed": 1138,
+     "currency": "ext",
+     "bribe": "2",
+     "door": true,
+     "door_listed": true,
+     "register": true,
+     "rho": "2/3",
+     "p_present": "1/2"
+    }
+   ],
+   [
+    1144,
+    "MYO-local-reg [side] a=0",
+    [
+     "violate"
+    ],
+    {
+     "seed": 1144,
+     "currency": "ext",
+     "bribe": "2",
+     "door": true,
+     "door_listed": true,
+     "register": true,
+     "rho": "1/3",
+     "p_present": "3/4"
+    }
+   ],
+   [
+    1144,
+    "MYO-local-reg [side] a=1/2",
+    [
+     "violate"
+    ],
+    {
+     "seed": 1144,
+     "currency": "ext",
+     "bribe": "2",
+     "door": true,
+     "door_listed": true,
+     "register": true,
+     "rho": "1/3",
+     "p_present": "3/4"
+    }
+   ],
+   [
+    1147,
+    "MYO-local-reg [side] a=0",
+    [
+     "violate"
+    ],
+    {
+     "seed": 1147,
+     "currency": "ext",
+     "bribe": "3/2",
+     "door": true,
+     "door_listed": false,
+     "register": true,
+     "rho": "1",
+     "p_present": "1/4"
+    }
+   ],
+   [
+    1147,
+    "MYO-local-reg [side] a=1/2",
+    [
+     "violate"
+    ],
+    {
+     "seed": 1147,
+     "currency": "ext",
+     "bribe": "3/2",
+     "door": true,
+     "door_listed": false,
+     "register": true,
+     "rho": "1",
+     "p_present": "1/4"
+    }
+   ],
+   [
+    1149,
+    "MYO-local-reg [side] a=0",
+    [
+     "bribe",
+     "violate"
+    ],
+    {
+     "seed": 1149,
+     "currency": "own",
+     "bribe": "3/2",
+     "door": false,
+     "door_listed": false,
+     "register": true,
+     "rho": "1/3",
+     "p_present": "3/4"
+    }
+   ],
+   [
+    1149,
+    "MYO-local-reg [side] a=1/2",
+    [
+     "bribe",
+     "violate"
+    ],
+    {
+     "seed": 1149,
+     "currency": "own",
+     "bribe": "3/2",
+     "door": false,
+     "door_listed": false,
+     "register": true,
+     "rho": "1/3",
+     "p_present": "3/4"
+    }
+   ],
+   [
+    1150,
+    "MYO-local-reg [side] a=0",
+    [
+     "violate"
+    ],
+    {
+     "seed": 1150,
+     "currency": "ext",
+     "bribe": "1/2",
+     "door": true,
+     "door_listed": false,
+     "register": true,
+     "rho": "1",
+     "p_present": "1/4"
+    }
+   ],
+   [
+    1150,
+    "MYO-local-reg [side] a=1/2",
+    [
+     "violate"
+    ],
+    {
+     "seed": 1150,
+     "currency": "ext",
+     "bribe": "1/2",
+     "door": true,
+     "door_listed": false,
+     "register": true,
+     "rho": "1",
+     "p_present": "1/4"
+    }
+   ],
+   [
+    1151,
+    "MYO-local-reg [side] a=0",
+    [
+     "bribe",
+     "violate"
+    ],
+    {
+     "seed": 1151,
+     "currency": "own",
+     "bribe": "3/2",
+     "door": false,
+     "door_listed": true,
+     "register": true,
+     "rho": "2/3",
+     "p_present": "1/4"
+    }
+   ],
+   [
+    1151,
+    "MYO-local-reg [side] a=1/2",
+    [
+     "bribe",
+     "violate"
+    ],
+    {
+     "seed": 1151,
+     "currency": "own",
+     "bribe": "3/2",
+     "door": false,
+     "door_listed": true,
+     "register": true,
+     "rho": "2/3",
+     "p_present": "1/4"
+    }
+   ],
+   [
+    1152,
+    "MYO-local-reg [side] a=0",
+    [
+     "bribe",
+     "violate"
+    ],
+    {
+     "seed": 1152,
+     "currency": "own",
+     "bribe": "3/2",
+     "door": true,
+     "door_listed": false,
+     "register": true,
+     "rho": "2/3",
+     "p_present": "3/4"
+    }
+   ],
+   [
+    1152,
+    "MYO-local-reg [side] a=1/2",
+    [
+     "bribe",
+     "violate"
+    ],
+    {
+     "seed": 1152,
+     "currency": "own",
+     "bribe": "3/2",
+     "door": true,
+     "door_listed": false,
+     "register": true,
+     "rho": "2/3",
+     "p_present": "3/4"
+    }
+   ],
+   [
+    1153,
+    "MYO-local-reg [side] a=0",
+    [
+     "violate"
+    ],
+    {
+     "seed": 1153,
+     "currency": "ext",
+     "bribe": "2",
+     "door": true,
+     "door_listed": true,
+     "register": true,
+     "rho": "1/3",
+     "p_present": "1/4"
+    }
+   ],
+   [
+    1153,
+    "MYO-local-reg [side] a=1/2",
+    [
+     "violate"
+    ],
+    {
+     "seed": 1153,
+     "currency": "ext",
+     "bribe": "2",
+     "door": true,
+     "door_listed": true,
+     "register": true,
+     "rho": "1/3",
+     "p_present": "1/4"
+    }
+   ],
+   [
+    1157,
+    "MYO-local-reg [side] a=0",
+    [
+     "violate"
+    ],
+    {
+     "seed": 1157,
+     "currency": "ext",
+     "bribe": "1",
+     "door": false,
+     "door_listed": false,
+     "register": true,
+     "rho": "2/3",
+     "p_present": "3/4"
+    }
+   ],
+   [
+    1157,
+    "MYO-local-reg [side] a=1/2",
+    [
+     "violate"
+    ],
+    {
+     "seed": 1157,
+     "currency": "ext",
+     "bribe": "1",
+     "door": false,
+     "door_listed": false,
+     "register": true,
+     "rho": "2/3",
+     "p_present": "3/4"
+    }
+   ],
+   [
+    1171,
+    "MYO-local-reg [side] a=0",
+    [
+     "violate"
+    ],
+    {
+     "seed": 1171,
+     "currency": "ext",
+     "bribe": "2",
+     "door": false,
+     "door_listed": false,
+     "register": true,
+     "rho": "1",
+     "p_present": "3/4"
+    }
+   ],
+   [
+    1171,
+    "MYO-local-reg [side] a=1/2",
+    [
+     "violate"
+    ],
+    {
+     "seed": 1171,
+     "currency": "ext",
+     "bribe": "2",
+     "door": false,
+     "door_listed": false,
+     "register": true,
+     "rho": "1",
+     "p_present": "3/4"
+    }
+   ],
+   [
+    1175,
+    "MYO-local-reg [side] a=0",
+    [
+     "violate"
+    ],
+    {
+     "seed": 1175,
+     "currency": "ext",
+     "bribe": "3/2",
+     "door": true,
+     "door_listed": true,
+     "register": true,
+     "rho": "2/3",
+     "p_present": "1/2"
+    }
+   ],
+   [
+    1175,
+    "MYO-local-reg [side] a=1/2",
+    [
+     "violate"
+    ],
+    {
+     "seed": 1175,
+     "currency": "ext",
+     "bribe": "3/2",
+     "door": true,
+     "door_listed": true,
+     "register": true,
+     "rho": "2/3",
+     "p_present": "1/2"
+    }
+   ],
+   [
+    1176,
+    "MYO-local-reg [side] a=0",
+    [
+     "bribe",
+     "violate"
+    ],
+    {
+     "seed": 1176,
+     "currency": "own",
+     "bribe": "1",
+     "door": true,
+     "door_listed": true,
+     "register": true,
+     "rho": "2/3",
+     "p_present": "3/4"
+    }
+   ],
+   [
+    1176,
+    "MYO-local-reg [side] a=1/2",
+    [
+     "bribe",
+     "violate"
+    ],
+    {
+     "seed": 1176,
+     "currency": "own",
+     "bribe": "1",
+     "door": true,
+     "door_listed": true,
+     "register": true,
+     "rho": "2/3",
+     "p_present": "3/4"
+    }
+   ],
+   [
+    1177,
+    "MYO-local-reg [side] a=0",
+    [
+     "violate"
+    ],
+    {
+     "seed": 1177,
+     "currency": "ext",
+     "bribe": "2",
+     "door": false,
+     "door_listed": false,
+     "register": true,
+     "rho": "1",
+     "p_present": "1/2"
+    }
+   ],
+   [
+    1177,
+    "MYO-local-reg [side] a=1/2",
+    [
+     "violate"
+    ],
+    {
+     "seed": 1177,
+     "currency": "ext",
+     "bribe": "2",
+     "door": false,
+     "door_listed": false,
+     "register": true,
+     "rho": "1",
+     "p_present": "1/2"
+    }
+   ],
+   [
+    1182,
+    "MYO-local-reg [side] a=0",
+    [
+     "bribe",
+     "violate"
+    ],
+    {
+     "seed": 1182,
+     "currency": "own",
+     "bribe": "1/2",
+     "door": false,
+     "door_listed": false,
+     "register": true,
+     "rho": "1",
+     "p_present": "3/4"
+    }
+   ],
+   [
+    1182,
+    "MYO-local-reg [side] a=1/2",
+    [
+     "bribe",
+     "violate"
+    ],
+    {
+     "seed": 1182,
+     "currency": "own",
+     "bribe": "1/2",
+     "door": false,
+     "door_listed": false,
+     "register": true,
+     "rho": "1",
+     "p_present": "3/4"
+    }
+   ],
+   [
+    1184,
+    "MYO-local-reg [side] a=0",
+    [
+     "bribe",
+     "violate"
+    ],
+    {
+     "seed": 1184,
+     "currency": "own",
+     "bribe": "3/2",
+     "door": true,
+     "door_listed": true,
+     "register": true,
+     "rho": "1",
+     "p_present": "3/4"
+    }
+   ],
+   [
+    1184,
+    "MYO-local-reg [side] a=1/2",
+    [
+     "bribe",
+     "violate"
+    ],
+    {
+     "seed": 1184,
+     "currency": "own",
+     "bribe": "3/2",
+     "door": true,
+     "door_listed": true,
+     "register": true,
+     "rho": "1",
+     "p_present": "3/4"
+    }
+   ],
+   [
+    1185,
+    "MYO-local-reg [side] a=0",
+    [
+     "violate"
+    ],
+    {
+     "seed": 1185,
+     "currency": "own",
+     "bribe": "1/2",
+     "door": false,
+     "door_listed": true,
+     "register": true,
+     "rho": "1/3",
+     "p_present": "1/2"
+    }
+   ],
+   [
+    1185,
+    "MYO-local-reg [side] a=1/2",
+    [
+     "violate"
+    ],
+    {
+     "seed": 1185,
+     "currency": "own",
+     "bribe": "1/2",
+     "door": false,
+     "door_listed": true,
+     "register": true,
+     "rho": "1/3",
+     "p_present": "1/2"
+    }
+   ],
+   [
+    1188,
+    "MYO-local-reg [side] a=0",
+    [
+     "bribe",
+     "violate"
+    ],
+    {
+     "seed": 1188,
+     "currency": "own",
+     "bribe": "2",
+     "door": true,
+     "door_listed": true,
+     "register": true,
+     "rho": "2/3",
+     "p_present": "3/4"
+    }
+   ],
+   [
+    1188,
+    "MYO-local-reg [side] a=1/2",
+    [
+     "bribe",
+     "violate"
+    ],
+    {
+     "seed": 1188,
+     "currency": "own",
+     "bribe": "2",
+     "door": true,
+     "door_listed": true,
+     "register": true,
+     "rho": "2/3",
+     "p_present": "3/4"
+    }
+   ],
+   [
+    1191,
+    "MYO-local-reg [side] a=0",
+    [
+     "violate"
+    ],
+    {
+     "seed": 1191,
+     "currency": "ext",
+     "bribe": "3/2",
+     "door": true,
+     "door_listed": false,
+     "register": true,
+     "rho": "1",
+     "p_present": "1/2"
+    }
+   ],
+   [
+    1191,
+    "MYO-local-reg [side] a=1/2",
+    [
+     "violate"
+    ],
+    {
+     "seed": 1191,
+     "currency": "ext",
+     "bribe": "3/2",
+     "door": true,
+     "door_listed": false,
+     "register": true,
+     "rho": "1",
+     "p_present": "1/2"
+    }
+   ],
+   [
+    1192,
+    "MYO-local-reg [side] a=0",
+    [
+     "violate"
+    ],
+    {
+     "seed": 1192,
+     "currency": "ext",
+     "bribe": "3/2",
+     "door": true,
+     "door_listed": true,
+     "register": true,
+     "rho": "1",
+     "p_present": "3/4"
+    }
+   ],
+   [
+    1192,
+    "MYO-local-reg [side] a=1/2",
+    [
+     "violate"
+    ],
+    {
+     "seed": 1192,
+     "currency": "ext",
+     "bribe": "3/2",
+     "door": true,
+     "door_listed": true,
+     "register": true,
+     "rho": "1",
+     "p_present": "3/4"
+    }
+   ],
+   [
+    1193,
+    "MYO-local-reg [side] a=0",
+    [
+     "violate"
+    ],
+    {
+     "seed": 1193,
+     "currency": "ext",
+     "bribe": "2",
+     "door": true,
+     "door_listed": false,
+     "register": true,
+     "rho": "2/3",
+     "p_present": "1/2"
+    }
+   ],
+   [
+    1193,
+    "MYO-local-reg [side] a=1/2",
+    [
+     "violate"
+    ],
+    {
+     "seed": 1193,
+     "currency": "ext",
+     "bribe": "2",
+     "door": true,
+     "door_listed": false,
+     "register": true,
+     "rho": "2/3",
+     "p_present": "1/2"
+    }
+   ],
+   [
+    1194,
+    "MYO-local-reg [side] a=0",
+    [
+     "violate"
+    ],
+    {
+     "seed": 1194,
+     "currency": "ext",
+     "bribe": "1/2",
+     "door": true,
+     "door_listed": true,
+     "register": true,
+     "rho": "1/3",
+     "p_present": "3/4"
+    }
+   ],
+   [
+    1194,
+    "MYO-local-reg [side] a=1/2",
+    [
+     "violate"
+    ],
+    {
+     "seed": 1194,
+     "currency": "ext",
+     "bribe": "1/2",
+     "door": true,
+     "door_listed": true,
+     "register": true,
+     "rho": "1/3",
+     "p_present": "3/4"
+    }
+   ],
+   [
+    1196,
+    "MYO-local-reg [side] a=0",
+    [
+     "violate"
+    ],
+    {
+     "seed": 1196,
+     "currency": "ext",
+     "bribe": "2",
+     "door": true,
+     "door_listed": true,
+     "register": true,
+     "rho": "1",
+     "p_present": "1/4"
+    }
+   ],
+   [
+    1196,
+    "MYO-local-reg [side] a=1/2",
+    [
+     "violate"
+    ],
+    {
+     "seed": 1196,
+     "currency": "ext",
+     "bribe": "2",
+     "door": true,
+     "door_listed": true,
+     "register": true,
+     "rho": "1",
+     "p_present": "1/4"
+    }
+   ],
+   [
+    1198,
+    "MYO-local-reg [side] a=0",
+    [
+     "violate"
+    ],
+    {
+     "seed": 1198,
+     "currency": "ext",
+     "bribe": "1",
+     "door": true,
+     "door_listed": true,
+     "register": true,
+     "rho": "2/3",
+     "p_present": "1/2"
+    }
+   ],
+   [
+    1198,
+    "MYO-local-reg [side] a=1/2",
+    [
+     "violate"
+    ],
+    {
+     "seed": 1198,
+     "currency": "ext",
+     "bribe": "1",
+     "door": true,
+     "door_listed": true,
+     "register": true,
+     "rho": "2/3",
+     "p_present": "1/2"
+    }
+   ],
+   [
+    1201,
+    "MYO-local-reg [side] a=0",
+    [
+     "bribe",
+     "violate"
+    ],
+    {
+     "seed": 1201,
+     "currency": "own",
+     "bribe": "3/2",
+     "door": true,
+     "door_listed": true,
+     "register": true,
+     "rho": "2/3",
+     "p_present": "1/4"
+    }
+   ],
+   [
+    1201,
+    "MYO-local-reg [side] a=1/2",
+    [
+     "bribe",
+     "violate"
+    ],
+    {
+     "seed": 1201,
+     "currency": "own",
+     "bribe": "3/2",
+     "door": true,
+     "door_listed": true,
+     "register": true,
+     "rho": "2/3",
+     "p_present": "1/4"
+    }
+   ],
+   [
+    1204,
+    "MYO-local-reg [side] a=0",
+    [
+     "violate"
+    ],
+    {
+     "seed": 1204,
+     "currency": "ext",
+     "bribe": "3/2",
+     "door": true,
+     "door_listed": false,
+     "register": true,
+     "rho": "2/3",
+     "p_present": "1/2"
+    }
+   ],
+   [
+    1204,
+    "MYO-local-reg [side] a=1/2",
+    [
+     "violate"
+    ],
+    {
+     "seed": 1204,
+     "currency": "ext",
+     "bribe": "3/2",
+     "door": true,
+     "door_listed": false,
+     "register": true,
+     "rho": "2/3",
+     "p_present": "1/2"
+    }
+   ],
+   [
+    1208,
+    "MYO-local-reg [side] a=0",
+    [
+     "bribe",
+     "violate"
+    ],
+    {
+     "seed": 1208,
+     "currency": "own",
+     "bribe": "2",
+     "door": true,
+     "door_listed": false,
+     "register": true,
+     "rho": "1/3",
+     "p_present": "1/4"
+    }
+   ],
+   [
+    1208,
+    "MYO-local-reg [side] a=1/2",
+    [
+     "bribe",
+     "violate"
+    ],
+    {
+     "seed": 1208,
+     "currency": "own",
+     "bribe": "2",
+     "door": true,
+     "door_listed": false,
+     "register": true,
+     "rho": "1/3",
+     "p_present": "1/4"
+    }
+   ],
+   [
+    1209,
+    "MYO-local-reg [side] a=0",
+    [
+     "bribe",
+     "violate"
+    ],
+    {
+     "seed": 1209,
+     "currency": "own",
+     "bribe": "3/2",
+     "door": true,
+     "door_listed": true,
+     "register": true,
+     "rho": "2/3",
+     "p_present": "3/4"
+    }
+   ],
+   [
+    1209,
+    "MYO-local-reg [side] a=1/2",
+    [
+     "bribe",
+     "violate"
+    ],
+    {
+     "seed": 1209,
+     "currency": "own",
+     "bribe": "3/2",
+     "door": true,
+     "door_listed": true,
+     "register": true,
+     "rho": "2/3",
+     "p_present": "3/4"
+    }
+   ],
+   [
+    1210,
+    "MYO-local-reg [side] a=0",
+    [
+     "violate"
+    ],
+    {
+     "seed": 1210,
+     "currency": "ext",
+     "bribe": "1/2",
+     "door": true,
+     "door_listed": true,
+     "register": true,
+     "rho": "2/3",
+     "p_present": "1/4"
+    }
+   ],
+   [
+    1210,
+    "MYO-local-reg [side] a=1/2",
+    [
+     "violate"
+    ],
+    {
+     "seed": 1210,
+     "currency": "ext",
+     "bribe": "1/2",
+     "door": true,
+     "door_listed": true,
+     "register": true,
+     "rho": "2/3",
+     "p_present": "1/4"
+    }
+   ],
+   [
+    1218,
+    "MYO-local-reg [side] a=0",
+    [
+     "bribe",
+     "violate"
+    ],
+    {
+     "seed": 1218,
+     "currency": "own",
+     "bribe": "1/2",
+     "door": true,
+     "door_listed": false,
+     "register": true,
+     "rho": "2/3",
+     "p_present": "3/4"
+    }
+   ],
+   [
+    1218,
+    "MYO-local-reg [side] a=1/2",
+    [
+     "bribe",
+     "violate"
+    ],
+    {
+     "seed": 1218,
+     "currency": "own",
+     "bribe": "1/2",
+     "door": true,
+     "door_listed": false,
+     "register": true,
+     "rho": "2/3",
+     "p_present": "3/4"
+    }
+   ],
+   [
+    1220,
+    "MYO-local-reg [side] a=0",
+    [
+     "violate"
+    ],
+    {
+     "seed": 1220,
+     "currency": "ext",
+     "bribe": "1/2",
+     "door": true,
+     "door_listed": false,
+     "register": true,
+     "rho": "1",
+     "p_present": "1/2"
+    }
+   ],
+   [
+    1220,
+    "MYO-local-reg [side] a=1/2",
+    [
+     "violate"
+    ],
+    {
+     "seed": 1220,
+     "currency": "ext",
+     "bribe": "1/2",
+     "door": true,
+     "door_listed": false,
+     "register": true,
+     "rho": "1",
+     "p_present": "1/2"
+    }
+   ],
+   [
+    1224,
+    "MYO-local-reg [side] a=0",
+    [
+     "bribe",
+     "violate"
+    ],
+    {
+     "seed": 1224,
+     "currency": "own",
+     "bribe": "2",
+     "door": false,
+     "door_listed": true,
+     "register": true,
+     "rho": "1",
+     "p_present": "1/4"
+    }
+   ],
+   [
+    1224,
+    "MYO-local-reg [side] a=1/2",
+    [
+     "bribe",
+     "violate"
+    ],
+    {
+     "seed": 1224,
+     "currency": "own",
+     "bribe": "2",
+     "door": false,
+     "door_listed": true,
+     "register": true,
+     "rho": "1",
+     "p_present": "1/4"
+    }
+   ],
+   [
+    1225,
+    "MYO-local-reg [side] a=0",
+    [
+     "violate"
+    ],
+    {
+     "seed": 1225,
+     "currency": "ext",
+     "bribe": "2",
+     "door": true,
+     "door_listed": false,
+     "register": true,
+     "rho": "2/3",
+     "p_present": "1/2"
+    }
+   ],
+   [
+    1225,
+    "MYO-local-reg [side] a=1/2",
+    [
+     "violate"
+    ],
+    {
+     "seed": 1225,
+     "currency": "ext",
+     "bribe": "2",
+     "door": true,
+     "door_listed": false,
+     "register": true,
+     "rho": "2/3",
+     "p_present": "1/2"
+    }
+   ],
+   [
+    1228,
+    "MYO-local-reg [side] a=0",
+    [
+     "violate"
+    ],
+    {
+     "seed": 1228,
+     "currency": "ext",
+     "bribe": "1",
+     "door": true,
+     "door_listed": false,
+     "register": true,
+     "rho": "1",
+     "p_present": "1/4"
+    }
+   ],
+   [
+    1228,
+    "MYO-local-reg [side] a=1/2",
+    [
+     "violate"
+    ],
+    {
+     "seed": 1228,
+     "currency": "ext",
+     "bribe": "1",
+     "door": true,
+     "door_listed": false,
+     "register": true,
+     "rho": "1",
+     "p_present": "1/4"
+    }
+   ],
+   [
+    1229,
+    "MYO-local-reg [side] a=0",
+    [
+     "violate"
+    ],
+    {
+     "seed": 1229,
+     "currency": "ext",
+     "bribe": "1/2",
+     "door": true,
+     "door_listed": true,
+     "register": true,
+     "rho": "1/3",
+     "p_present": "1/4"
+    }
+   ],
+   [
+    1229,
+    "MYO-local-reg [side] a=1/2",
+    [
+     "violate"
+    ],
+    {
+     "seed": 1229,
+     "currency": "ext",
+     "bribe": "1/2",
+     "door": true,
+     "door_listed": true,
+     "register": true,
+     "rho": "1/3",
+     "p_present": "1/4"
+    }
+   ],
+   [
+    1235,
+    "MYO-local-reg [side] a=0",
+    [
+     "violate"
+    ],
+    {
+     "seed": 1235,
+     "currency": "ext",
+     "bribe": "2",
+     "door": true,
+     "door_listed": false,
+     "register": true,
+     "rho": "1/3",
+     "p_present": "3/4"
+    }
+   ],
+   [
+    1235,
+    "MYO-local-reg [side] a=1/2",
+    [
+     "violate"
+    ],
+    {
+     "seed": 1235,
+     "currency": "ext",
+     "bribe": "2",
+     "door": true,
+     "door_listed": false,
+     "register": true,
+     "rho": "1/3",
+     "p_present": "3/4"
+    }
+   ],
+   [
+    1239,
+    "MYO-local-reg [side] a=0",
+    [
+     "violate"
+    ],
+    {
+     "seed": 1239,
+     "currency": "ext",
+     "bribe": "2",
+     "door": true,
+     "door_listed": true,
+     "register": true,
+     "rho": "1/3",
+     "p_present": "1/4"
+    }
+   ],
+   [
+    1239,
+    "MYO-local-reg [side] a=1/2",
+    [
+     "violate"
+    ],
+    {
+     "seed": 1239,
+     "currency": "ext",
+     "bribe": "2",
+     "door": true,
+     "door_listed": true,
+     "register": true,
+     "rho": "1/3",
+     "p_present": "1/4"
+    }
+   ],
+   [
+    1240,
+    "MYO-local-reg [side] a=0",
+    [
+     "violate"
+    ],
+    {
+     "seed": 1240,
+     "currency": "ext",
+     "bribe": "3/2",
+     "door": true,
+     "door_listed": true,
+     "register": true,
+     "rho": "1",
+     "p_present": "3/4"
+    }
+   ],
+   [
+    1240,
+    "MYO-local-reg [side] a=1/2",
+    [
+     "violate"
+    ],
+    {
+     "seed": 1240,
+     "currency": "ext",
+     "bribe": "3/2",
+     "door": true,
+     "door_listed": true,
+     "register": true,
+     "rho": "1",
+     "p_present": "3/4"
+    }
+   ],
+   [
+    1242,
+    "MYO-local-reg [side] a=0",
+    [
+     "violate"
+    ],
+    {
+     "seed": 1242,
+     "currency": "ext",
+     "bribe": "2",
+     "door": false,
+     "door_listed": true,
+     "register": true,
+     "rho": "1/3",
+     "p_present": "1/4"
+    }
+   ],
+   [
+    1242,
+    "MYO-local-reg [side] a=1/2",
+    [
+     "violate"
+    ],
+    {
+     "seed": 1242,
+     "currency": "ext",
+     "bribe": "2",
+     "door": false,
+     "door_listed": true,
+     "register": true,
+     "rho": "1/3",
+     "p_present": "1/4"
+    }
+   ],
+   [
+    1251,
+    "MYO-local-reg [side] a=0",
+    [
+     "bribe",
+     "violate"
+    ],
+    {
+     "seed": 1251,
+     "currency": "own",
+     "bribe": "3/2",
+     "door": true,
+     "door_listed": false,
+     "register": true,
+     "rho": "1",
+     "p_present": "3/4"
+    }
+   ],
+   [
+    1251,
+    "MYO-local-reg [side] a=1/2",
+    [
+     "bribe",
+     "violate"
+    ],
+    {
+     "seed": 1251,
+     "currency": "own",
+     "bribe": "3/2",
+     "door": true,
+     "door_listed": false,
+     "register": true,
+     "rho": "1",
+     "p_present": "3/4"
+    }
+   ],
+   [
+    1253,
+    "MYO-local-reg [side] a=0",
+    [
+     "bribe",
+     "violate"
+    ],
+    {
+     "seed": 1253,
+     "currency": "own",
+     "bribe": "1",
+     "door": true,
+     "door_listed": false,
+     "register": true,
+     "rho": "1",
+     "p_present": "3/4"
+    }
+   ],
+   [
+    1253,
+    "MYO-local-reg [side] a=1/2",
+    [
+     "bribe",
+     "violate"
+    ],
+    {
+     "seed": 1253,
+     "currency": "own",
+     "bribe": "1",
+     "door": true,
+     "door_listed": false,
+     "register": true,
+     "rho": "1",
+     "p_present": "3/4"
+    }
+   ],
+   [
+    1254,
+    "MYO-local-reg [side] a=0",
+    [
+     "bribe",
+     "violate"
+    ],
+    {
+     "seed": 1254,
+     "currency": "own",
+     "bribe": "3/2",
+     "door": false,
+     "door_listed": true,
+     "register": true,
+     "rho": "2/3",
+     "p_present": "1/2"
+    }
+   ],
+   [
+    1254,
+    "MYO-local-reg [side] a=1/2",
+    [
+     "bribe",
+     "violate"
+    ],
+    {
+     "seed": 1254,
+     "currency": "own",
+     "bribe": "3/2",
+     "door": false,
+     "door_listed": true,
+     "register": true,
+     "rho": "2/3",
+     "p_present": "1/2"
+    }
+   ],
+   [
+    1255,
+    "MYO-local-reg [side] a=0",
+    [
+     "violate"
+    ],
+    {
+     "seed": 1255,
+     "currency": "ext",
+     "bribe": "1",
+     "door": false,
+     "door_listed": false,
+     "register": true,
+     "rho": "1/3",
+     "p_present": "1/2"
+    }
+   ],
+   [
+    1255,
+    "MYO-local-reg [side] a=1/2",
+    [
+     "violate"
+    ],
+    {
+     "seed": 1255,
+     "currency": "ext",
+     "bribe": "1",
+     "door": false,
+     "door_listed": false,
+     "register": true,
+     "rho": "1/3",
+     "p_present": "1/2"
+    }
+   ],
+   [
+    1258,
+    "MYO-local-reg [side] a=0",
+    [
+     "violate"
+    ],
+    {
+     "seed": 1258,
+     "currency": "ext",
+     "bribe": "2",
+     "door": false,
+     "door_listed": true,
+     "register": true,
+     "rho": "1",
+     "p_present": "1/4"
+    }
+   ],
+   [
+    1258,
+    "MYO-local-reg [side] a=1/2",
+    [
+     "violate"
+    ],
+    {
+     "seed": 1258,
+     "currency": "ext",
+     "bribe": "2",
+     "door": false,
+     "door_listed": true,
+     "register": true,
+     "rho": "1",
+     "p_present": "1/4"
+    }
+   ],
+   [
+    1260,
+    "MYO-local-reg [side] a=0",
+    [
+     "bribe",
+     "violate"
+    ],
+    {
+     "seed": 1260,
+     "currency": "own",
+     "bribe": "3/2",
+     "door": true,
+     "door_listed": true,
+     "register": true,
+     "rho": "1/3",
+     "p_present": "1/4"
+    }
+   ],
+   [
+    1260,
+    "MYO-local-reg [side] a=1/2",
+    [
+     "bribe",
+     "violate"
+    ],
+    {
+     "seed": 1260,
+     "currency": "own",
+     "bribe": "3/2",
+     "door": true,
+     "door_listed": true,
+     "register": true,
+     "rho": "1/3",
+     "p_present": "1/4"
+    }
+   ],
+   [
+    1261,
+    "MYO-local-reg [side] a=0",
+    [
+     "violate"
+    ],
+    {
+     "seed": 1261,
+     "currency": "ext",
+     "bribe": "1/2",
+     "door": false,
+     "door_listed": false,
+     "register": true,
+     "rho": "2/3",
+     "p_present": "1/4"
+    }
+   ],
+   [
+    1261,
+    "MYO-local-reg [side] a=1/2",
+    [
+     "violate"
+    ],
+    {
+     "seed": 1261,
+     "currency": "ext",
+     "bribe": "1/2",
+     "door": false,
+     "door_listed": false,
+     "register": true,
+     "rho": "2/3",
+     "p_present": "1/4"
+    }
+   ],
+   [
+    1262,
+    "MYO-local-reg [side] a=0",
+    [
+     "violate"
+    ],
+    {
+     "seed": 1262,
+     "currency": "ext",
+     "bribe": "1",
+     "door": true,
+     "door_listed": true,
+     "register": true,
+     "rho": "2/3",
+     "p_present": "1/4"
+    }
+   ],
+   [
+    1262,
+    "MYO-local-reg [side] a=1/2",
+    [
+     "violate"
+    ],
+    {
+     "seed": 1262,
+     "currency": "ext",
+     "bribe": "1",
+     "door": true,
+     "door_listed": true,
+     "register": true,
+     "rho": "2/3",
+     "p_present": "1/4"
+    }
+   ],
+   [
+    1264,
+    "MYO-local-reg [side] a=0",
+    [
+     "violate"
+    ],
+    {
+     "seed": 1264,
+     "currency": "ext",
+     "bribe": "2",
+     "door": true,
+     "door_listed": false,
+     "register": true,
+     "rho": "1/3",
+     "p_present": "1/4"
+    }
+   ],
+   [
+    1264,
+    "MYO-local-reg [side] a=1/2",
+    [
+     "violate"
+    ],
+    {
+     "seed": 1264,
+     "currency": "ext",
+     "bribe": "2",
+     "door": true,
+     "door_listed": false,
+     "register": true,
+     "rho": "1/3",
+     "p_present": "1/4"
+    }
+   ],
+   [
+    1265,
+    "MYO-local-reg [side] a=0",
+    [
+     "bribe",
+     "violate"
+    ],
+    {
+     "seed": 1265,
+     "currency": "own",
+     "bribe": "3/2",
+     "door": true,
+     "door_listed": true,
+     "register": true,
+     "rho": "1",
+     "p_present": "1/4"
+    }
+   ],
+   [
+    1265,
+    "MYO-local-reg [side] a=1/2",
+    [
+     "bribe",
+     "violate"
+    ],
+    {
+     "seed": 1265,
+     "currency": "own",
+     "bribe": "3/2",
+     "door": true,
+     "door_listed": true,
+     "register": true,
+     "rho": "1",
+     "p_present": "1/4"
+    }
+   ],
+   [
+    1269,
+    "MYO-local-reg [side] a=0",
+    [
+     "violate"
+    ],
+    {
+     "seed": 1269,
+     "currency": "ext",
+     "bribe": "1",
+     "door": true,
+     "door_listed": false,
+     "register": true,
+     "rho": "2/3",
+     "p_present": "3/4"
+    }
+   ],
+   [
+    1269,
+    "MYO-local-reg [side] a=1/2",
+    [
+     "violate"
+    ],
+    {
+     "seed": 1269,
+     "currency": "ext",
+     "bribe": "1",
+     "door": true,
+     "door_listed": false,
+     "register": true,
+     "rho": "2/3",
+     "p_present": "3/4"
+    }
+   ],
+   [
+    1277,
+    "MYO-local-reg [side] a=0",
+    [
+     "violate"
+    ],
+    {
+     "seed": 1277,
+     "currency": "ext",
+     "bribe": "2",
+     "door": false,
+     "door_listed": false,
+     "register": true,
+     "rho": "1",
+     "p_present": "1/4"
+    }
+   ],
+   [
+    1277,
+    "MYO-local-reg [side] a=1/2",
+    [
+     "violate"
+    ],
+    {
+     "seed": 1277,
+     "currency": "ext",
+     "bribe": "2",
+     "door": false,
+     "door_listed": false,
+     "register": true,
+     "rho": "1",
+     "p_present": "1/4"
+    }
+   ],
+   [
+    1279,
+    "MYO-local-reg [side] a=0",
+    [
+     "violate"
+    ],
+    {
+     "seed": 1279,
+     "currency": "ext",
+     "bribe": "3/2",
+     "door": true,
+     "door_listed": false,
+     "register": true,
+     "rho": "1/3",
+     "p_present": "3/4"
+    }
+   ],
+   [
+    1279,
+    "MYO-local-reg [side] a=1/2",
+    [
+     "violate"
+    ],
+    {
+     "seed": 1279,
+     "currency": "ext",
+     "bribe": "3/2",
+     "door": true,
+     "door_listed": false,
+     "register": true,
+     "rho": "1/3",
+     "p_present": "3/4"
+    }
+   ],
+   [
+    1282,
+    "MYO-local-reg [side] a=0",
+    [
+     "bribe",
+     "violate"
+    ],
+    {
+     "seed": 1282,
+     "currency": "own",
+     "bribe": "1",
+     "door": true,
+     "door_listed": false,
+     "register": true,
+     "rho": "2/3",
+     "p_present": "1/4"
+    }
+   ],
+   [
+    1282,
+    "MYO-local-reg [side] a=1/2",
+    [
+     "bribe",
+     "violate"
+    ],
+    {
+     "seed": 1282,
+     "currency": "own",
+     "bribe": "1",
+     "door": true,
+     "door_listed": false,
+     "register": true,
+     "rho": "2/3",
+     "p_present": "1/4"
+    }
+   ],
+   [
+    1289,
+    "MYO-local-reg [side] a=0",
+    [
+     "violate"
+    ],
+    {
+     "seed": 1289,
+     "currency": "ext",
+     "bribe": "1",
+     "door": true,
+     "door_listed": false,
+     "register": true,
+     "rho": "1/3",
+     "p_present": "3/4"
+    }
+   ],
+   [
+    1289,
+    "MYO-local-reg [side] a=1/2",
+    [
+     "violate"
+    ],
+    {
+     "seed": 1289,
+     "currency": "ext",
+     "bribe": "1",
+     "door": true,
+     "door_listed": false,
+     "register": true,
+     "rho": "1/3",
+     "p_present": "3/4"
+    }
+   ],
+   [
+    1290,
+    "MYO-local-reg [side] a=0",
+    [
+     "violate"
+    ],
+    {
+     "seed": 1290,
+     "currency": "ext",
+     "bribe": "1",
+     "door": true,
+     "door_listed": true,
+     "register": true,
+     "rho": "2/3",
+     "p_present": "1/2"
+    }
+   ],
+   [
+    1290,
+    "MYO-local-reg [side] a=1/2",
+    [
+     "violate"
+    ],
+    {
+     "seed": 1290,
+     "currency": "ext",
+     "bribe": "1",
+     "door": true,
+     "door_listed": true,
+     "register": true,
+     "rho": "2/3",
+     "p_present": "1/2"
+    }
+   ],
+   [
+    1293,
+    "MYO-local-reg [side] a=0",
+    [
+     "bribe",
+     "violate"
+    ],
+    {
+     "seed": 1293,
+     "currency": "own",
+     "bribe": "2",
+     "door": true,
+     "door_listed": false,
+     "register": true,
+     "rho": "2/3",
+     "p_present": "1/2"
+    }
+   ],
+   [
+    1293,
+    "MYO-local-reg [side] a=1/2",
+    [
+     "bribe",
+     "violate"
+    ],
+    {
+     "seed": 1293,
+     "currency": "own",
+     "bribe": "2",
+     "door": true,
+     "door_listed": false,
+     "register": true,
+     "rho": "2/3",
+     "p_present": "1/2"
+    }
+   ],
+   [
+    1294,
+    "MYO-local-reg [side] a=0",
+    [
+     "violate"
+    ],
+    {
+     "seed": 1294,
+     "currency": "own",
+     "bribe": "1/2",
+     "door": true,
+     "door_listed": true,
+     "register": true,
+     "rho": "2/3",
+     "p_present": "1/2"
+    }
+   ],
+   [
+    1294,
+    "MYO-local-reg [side] a=1/2",
+    [
+     "violate"
+    ],
+    {
+     "seed": 1294,
+     "currency": "own",
+     "bribe": "1/2",
+     "door": true,
+     "door_listed": true,
+     "register": true,
+     "rho": "2/3",
+     "p_present": "1/2"
+    }
+   ]
+  ],
+  "bi_cases": 10865,
+  "bi_fail": []
+ }
+}
