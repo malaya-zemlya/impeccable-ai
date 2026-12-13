@@ -1,0 +1,159 @@
+{
+ "A-Prop2.2 (tooling cross-check: brute force = backward induction = W_T)": {
+  "seconds": 0.9,
+  "violations": 0,
+  "counts": {
+   "VIOLATIONS": 0,
+   "arenas": 10728,
+   "random_phi_cases": 121824,
+   "reach_cases": 229824
+  },
+  "counterexamples": []
+ },
+ "A-Thm3.2 (stall form)": {
+  "seconds": 43.4,
+  "violations": 0,
+  "counts": {
+   "VIOLATIONS": 0,
+   "act_requiring": 11734145488,
+   "act_requiring_and_keepable": 0,
+   "arenas": 2184661,
+   "mask_level_cases": 15480,
+   "outcome_commitments": 23468290976,
+   "reach_cases": 59079320,
+   "strategies": 58557470
+  },
+  "counterexamples": []
+ },
+ "A-Thm3.2-control (hypothesis is not idle)": {
+  "seconds": 0.1,
+  "violations": 0,
+  "counts": {
+   "VIOLATIONS": 0,
+   "cases_not_stalling": 990,
+   "cases_stalling": 162,
+   "not_stalling_with_keepable_act_requiring": 624
+  },
+  "counterexamples": []
+ },
+ "A-Thm3.4 (unbounded form)": {
+  "seconds": 0.7,
+  "violations": 0,
+  "counts": {
+   "VIOLATIONS": 0,
+   "arenas": 98844,
+   "outcome_commitments": 73303008,
+   "strategies": 2599752,
+   "unbounded_arenas_compared": 164
+  },
+  "counterexamples": []
+ },
+ "A-Thm4.2 (restriction)": {
+  "seconds": 218.5,
+  "violations": 0,
+  "counts": {
+   "VIOLATIONS": 0,
+   "arenas": 1991286,
+   "cases(arena,D',s)": 9134442,
+   "commitments_explicit": 226263827936,
+   "commitments_keepable": 211849683102,
+   "strategies": 49220604
+  },
+  "counterexamples": []
+ },
+ "A-Cor4.5 (budgeted excuses) ": {
+  "seconds": 3.6,
+  "violations": 0,
+  "counts": {
+   "VIOLATIONS": 0,
+   "arenas": 22922,
+   "cases(arena,G,s,T,k)": 8067222,
+   "cases_bruteforced": 57291
+  },
+  "counterexamples": []
+ },
+ "A-Prop4.6 (sufficient excuse classes; Cor 4.4)": {
+  "seconds": 7.4,
+  "violations": 0,
+  "counts": {
+   "VIOLATIONS": 0,
+   "arenas": 284984,
+   "cases(arena,G,T,s)": 2019112,
+   "cases(system,D')": 74640,
+   "cases_with_0_minimal_classes": 500794,
+   "cases_with_1_minimal_classes": 1431422,
+   "cases_with_2_minimal_classes": 86059,
+   "cases_with_3_minimal_classes": 837,
+   "set_systems": 5020,
+   "two_routes_example": 1
+  },
+  "counterexamples": []
+ },
+ "A-Thm4.7 (excuse-risk duality) + Prop4.9(b)": {
+  "seconds": 19.4,
+  "violations": 0,
+  "counts": {
+   "(commitment,excuse_event)_pairs": 1085746544,
+   "(commitment,strategy)_pairs": 80819950,
+   "VIOLATIONS": 0,
+   "arenas": 4101,
+   "commitments": 5217610,
+   "instances(arena,nu)": 56,
+   "instances(arena,s,nu)": 15483,
+   "strategies": 185970
+  },
+  "counterexamples": []
+ },
+ "A-Prop4.9(a) (action-dependent excuse)": {
+  "seconds": 1.0,
+  "violations": 0,
+  "counts": {
+   "VIOLATIONS": 0,
+   "arenas": 17528,
+   "cases(arena,s,a0)": 101712,
+   "commitments_explicit": 403501040,
+   "strategies_starting_with_a0": 480476
+  },
+  "counterexamples": []
+ },
+ "A-Prop4.11 (conduct-excuse correspondence)": {
+  "seconds": 2.2,
+  "violations": 0,
+  "counts": {
+   "VIOLATIONS": 0,
+   "arenas": 30386,
+   "cases(arena,D',s)": 201850,
+   "commitments": 621410576,
+   "commitments_meeting_hypothesis": 534323720,
+   "commitments_outside_hypothesis_where_equivalence_fails": 87086856,
+   "strategies": 769322
+  },
+  "counterexamples": []
+ },
+ "A-Prop6.1 (S / I / J)": {
+  "seconds": 2.2,
+  "violations": 0,
+  "counts": {
+   "S=0 I=0 J=0": 928663,
+   "S=0 I=1 J=0": 32096,
+   "S=1 I=0 J=0": 181213,
+   "S=1 I=1 J=0": 5653,
+   "S=1 I=1 J=1": 511303,
+   "VIOLATIONS": 0,
+   "arenas": 5716,
+   "examples": 3,
+   "registers": 1658928
+  },
+  "counterexamples": []
+ },
+ "A-Prop6.2(c) (Hamiltonian-circuit reduction)": {
+  "seconds": 6.5,
+  "violations": 0,
+  "counts": {
+   "VIOLATIONS": 0,
+   "digraphs": 52164,
+   "digraphs_with_a_Hamiltonian_circuit": 33710
+  },
+  "counterexamples": []
+ }
+}

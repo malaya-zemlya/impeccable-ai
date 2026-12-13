@@ -1,0 +1,120 @@
+{
+ "A-Thm2.4 + Lemma2.3 + Prop5.2 + Thm5.3(sanity)": {
+  "seconds": 16.2,
+  "violations": 0,
+  "counts": {
+   "VIOLATIONS": 0,
+   "games": 11400,
+   "gap_example": 1,
+   "plays": 12273738,
+   "strategies": 2387032,
+   "surely_impeccable_strategies": 1191145,
+   "thm53_points": 86933,
+   "win_configurations": 11621062
+  },
+  "counterexamples": [],
+  "info": {
+   "game": {
+    "nX": 2,
+    "nA": 1,
+    "av": [
+     [
+      0
+     ],
+     [
+      0
+     ]
+    ],
+    "fx[x][a][dw]": [
+     [
+      [
+       0
+      ]
+     ],
+     [
+      [
+       1
+      ]
+     ]
+    ],
+    "requests(kind,G,T,value)": [
+     [
+      "accept_next",
+      [],
+      2,
+      "1"
+     ],
+     [
+      "reach",
+      [
+       0,
+       1
+      ],
+      1,
+      "1"
+     ]
+    ],
+    "H": 2,
+    "arrivals_by_step": [
+     [
+      0
+     ],
+     [
+      1
+     ]
+    ],
+    "x0": 0,
+    "responses": "CRD",
+    "c_r": "1/2",
+    "c_d": "1/4"
+   },
+   "history": [
+    [
+     0,
+     0,
+     0,
+     "C",
+     0,
+     1
+    ]
+   ],
+   "in_Win": true,
+   "safe_moves": [
+    [
+     0,
+     "C"
+    ]
+   ]
+  }
+ },
+ "A-Thm5.5 (the cliff)": {
+  "seconds": 4.5,
+  "violations": 0,
+  "counts": {
+   "(family,eps)": 19200,
+   "(family,eps)_where_the_bound_is_positive": 1923,
+   "VIOLATIONS": 0,
+   "families": 4800,
+   "families_with_Delta>0": 1026,
+   "strategies": 469136
+  },
+  "counterexamples": [],
+  "info": null
+ },
+ "A-Prop7.1 (envelope arena)": {
+  "seconds": 1.4,
+  "violations": 0,
+  "counts": {
+   "VIOLATIONS": 0,
+   "commitments": 220800,
+   "commitments_passing_the_envelope_test": 96040,
+   "literal_growth_cases": 207324,
+   "literal_growth_failures(state_changed)": 22428,
+   "model_classes": 14400,
+   "monotonicity_cases": 414004,
+   "plays_checked": 2306415
+  },
+  "counterexamples": [],
+  "info": null
+ }
+}

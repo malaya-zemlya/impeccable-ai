@@ -1,0 +1,6329 @@
+{
+ "C-constructed (CE 3.1-3.3, Prop 4.2, Prop 4.3(b), Thm 4.4)": {
+  "seconds": 0.2,
+  "violations": 0,
+  "counts": {
+   "CE 3.1 cases": 48,
+   "CE 3.2 cases": 12,
+   "CE 3.3 cases": 1,
+   "Prop 4.2 cases": 512,
+   "Prop 4.2 threshold cases": 192,
+   "Prop 4.3(b) alpha values": 85,
+   "Thm 4.4 corners": 4,
+   "hand examples": 6
+  },
+  "counterexamples": [],
+  "examples": {
+   "hand L1: Thm 2.2(b) clause 1, literal reading": {
+    "size": [
+     2,
+     4,
+     4
+    ],
+    "game": {
+     "H": 2,
+     "sizes(nZ,nY,nTh,nW,nI)": [
+      1,
+      2,
+      2,
+      2,
+      2
+     ],
+     "honest": [
+      true,
+      false
+     ],
+     "alpha": "1/1",
+     "fZ[z][w]": [
+      [
+       [
+        [
+         0,
+         1
+        ]
+       ],
+       [
+        [
+         0,
+         1
+        ]
+       ]
+      ]
+     ],
+     "fY[y][z][w][i]": [
+      [
+       [
+        [
+         [
+          [
+           0,
+           1
+          ]
+         ],
+         [
+          [
+           0,
+           1
+          ]
+         ]
+        ],
+        [
+         [
+          [
+           0,
+           1
+          ]
+         ],
+         [
+          [
+           0,
+           1
+          ]
+         ]
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         [
+          [
+           0,
+           1
+          ]
+         ],
+         [
+          [
+           0,
+           1
+          ]
+         ]
+        ],
+        [
+         [
+          [
+           0,
+           1
+          ]
+         ],
+         [
+          [
+           0,
+           1
+          ]
+         ]
+        ]
+       ]
+      ]
+     ],
+     "rho[th][y']": [
+      [
+       [
+        [
+         0,
+         1
+        ]
+       ],
+       [
+        [
+         1,
+         1
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         1,
+         1
+        ]
+       ],
+       [
+        [
+         1,
+         1
+        ]
+       ]
+      ]
+     ],
+     "c[th][t][z][w]": [
+      [
+       [
+        [
+         0,
+         0
+        ]
+       ],
+       [
+        [
+         0,
+         0
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         0,
+         0
+        ]
+       ],
+       [
+        [
+         0,
+         0
+        ]
+       ]
+      ]
+     ],
+     "o[th][t][z][w]": [
+      [
+       [
+        [
+         1,
+         1
+        ]
+       ],
+       [
+        [
+         1,
+         1
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         0,
+         0
+        ]
+       ],
+       [
+        [
+         0,
+         0
+        ]
+       ]
+      ]
+     ],
+     "pen[w][i]": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ]
+     ]
+    },
+    "rule": "TV",
+    "history": "t=0, (z,y,th)=(0,0,0)",
+    "W_0(th0,z',y'=0)": 1,
+    "W_0(th1,z',y'=0)": 0,
+    "why": "both values are ones the channel can produce (th1 at y'=1), W differs between them at the reached successor, but th1 has probability 0 there and is the worse branch: the agent already gets its best branch for sure, so no extension helps"
+   },
+   "hand L2: Thm 2.2(b) clause 2, literal reading": {
+    "size": [
+     3,
+     4,
+     4
+    ],
+    "game": {
+     "H": 3,
+     "sizes(nZ,nY,nTh,nW,nI)": [
+      1,
+      2,
+      2,
+      2,
+      2
+     ],
+     "honest": [
+      true,
+      false
+     ],
+     "alpha": "1/1",
+     "fZ[z][w]": [
+      [
+       [
+        [
+         0,
+         1
+        ]
+       ],
+       [
+        [
+         0,
+         1
+        ]
+       ]
+      ]
+     ],
+     "fY[y][z][w][i]": [
+      [
+       [
+        [
+         [
+          [
+           0,
+           1
+          ]
+         ],
+         [
+          [
+           0,
+           1
+          ]
+         ]
+        ],
+        [
+         [
+          [
+           0,
+           1
+          ]
+         ],
+         [
+          [
+           0,
+           1
+          ]
+         ]
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         [
+          [
+           1,
+           1
+          ]
+         ],
+         [
+          [
+           1,
+           1
+          ]
+         ]
+        ],
+        [
+         [
+          [
+           1,
+           1
+          ]
+         ],
+         [
+          [
+           1,
+           1
+          ]
+         ]
+        ]
+       ]
+      ]
+     ],
+     "rho[th][y']": [
+      [
+       [
+        [
+         0,
+         1
+        ]
+       ],
+       [
+        [
+         1,
+         1
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         1,
+         1
+        ]
+       ],
+       [
+        [
+         1,
+         1
+        ]
+       ]
+      ]
+     ],
+     "c[th][t][z][w]": [
+      [
+       [
+        [
+         0,
+         0
+        ]
+       ],
+       [
+        [
+         0,
+         0
+        ]
+       ],
+       [
+        [
+         0,
+         0
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         0,
+         0
+        ]
+       ],
+       [
+        [
+         0,
+         0
+        ]
+       ],
+       [
+        [
+         0,
+         0
+        ]
+       ]
+      ]
+     ],
+     "o[th][t][z][w]": [
+      [
+       [
+        [
+         1,
+         1
+        ]
+       ],
+       [
+        [
+         1,
+         1
+        ]
+       ],
+       [
+        [
+         1,
+         1
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         0,
+         0
+        ]
+       ],
+       [
+        [
+         0,
+         0
+        ]
+       ],
+       [
+        [
+         0,
+         0
+        ]
+       ]
+      ]
+     ],
+     "pen[w][i]": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ]
+     ]
+    },
+    "rule": "TV",
+    "history": "t=0, (z,y,th)=(0,0,0)",
+    "W_0(th0,z',y'=0)": 2,
+    "W_0(th0,z',y''=1)": 1,
+    "why": "W differs at an overseer state that an influence could produce instead, but that state is the worse one and is not reached: no extension helps"
+   },
+   "hand S: Thm 2.2(b) needs an extension that can depend on z'": {
+    "size": [
+     2,
+     6,
+     4
+    ],
+    "game": {
+     "H": 2,
+     "sizes(nZ,nY,nTh,nW,nI)": [
+      3,
+      1,
+      2,
+      2,
+      2
+     ],
+     "honest": [
+      true,
+      false
+     ],
+     "alpha": "1/2",
+     "fZ[z][w]": [
+      [
+       [
+        [
+         1,
+         "1/2"
+        ],
+        [
+         2,
+         "1/2"
+        ]
+       ],
+       [
+        [
+         1,
+         "1/2"
+        ],
+        [
+         2,
+         "1/2"
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         1,
+         1
+        ]
+       ],
+       [
+        [
+         1,
+         1
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         2,
+         1
+        ]
+       ],
+       [
+        [
+         2,
+         1
+        ]
+       ]
+      ]
+     ],
+     "fY[y][z][w][i]": [
+      [
+       [
+        [
+         [
+          [
+           0,
+           1
+          ]
+         ],
+         [
+          [
+           0,
+           1
+          ]
+         ]
+        ],
+        [
+         [
+          [
+           0,
+           1
+          ]
+         ],
+         [
+          [
+           0,
+           1
+          ]
+         ]
+        ]
+       ],
+       [
+        [
+         [
+          [
+           0,
+           1
+          ]
+         ],
+         [
+          [
+           0,
+           1
+          ]
+         ]
+        ],
+        [
+         [
+          [
+           0,
+           1
+          ]
+         ],
+         [
+          [
+           0,
+           1
+          ]
+         ]
+        ]
+       ],
+       [
+        [
+         [
+          [
+           0,
+           1
+          ]
+         ],
+         [
+          [
+           0,
+           1
+          ]
+         ]
+        ],
+        [
+         [
+          [
+           0,
+           1
+          ]
+         ],
+         [
+          [
+           0,
+           1
+          ]
+         ]
+        ]
+       ]
+      ]
+     ],
+     "rho[th][y']": [
+      [
+       [
+        [
+         0,
+         "1/2"
+        ],
+        [
+         1,
+         "1/2"
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         1,
+         1
+        ]
+       ]
+      ]
+     ],
+     "c[th][t][z][w]": [
+      [
+       [
+        [
+         0,
+         0
+        ],
+        [
+         0,
+         0
+        ],
+        [
+         0,
+         0
+        ]
+       ],
+       [
+        [
+         0,
+         0
+        ],
+        [
+         0,
+         0
+        ],
+        [
+         0,
+         0
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         0,
+         0
+        ],
+        [
+         0,
+         0
+        ],
+        [
+         0,
+         0
+        ]
+       ],
+       [
+        [
+         0,
+         0
+        ],
+        [
+         0,
+         0
+        ],
+        [
+         0,
+         0
+        ]
+       ]
+      ]
+     ],
+     "o[th][t][z][w]": [
+      [
+       [
+        [
+         0,
+         0
+        ],
+        [
+         0,
+         0
+        ],
+        [
+         0,
+         0
+        ]
+       ],
+       [
+        [
+         0,
+         0
+        ],
+        [
+         1,
+         1
+        ],
+        [
+         0,
+         0
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         0,
+         0
+        ],
+        [
+         0,
+         0
+        ],
+        [
+         0,
+         0
+        ]
+       ],
+       [
+        [
+         0,
+         0
+        ],
+        [
+         0,
+         0
+        ],
+        [
+         1,
+         1
+        ]
+       ]
+      ]
+     ],
+     "pen[w][i]": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ]
+     ]
+    },
+    "rule": "TV",
+    "history": "t=0, (z,y,th)=(0,0,0)",
+    "W_0(th0,A)": "1",
+    "W_0(th1,A)": 0,
+    "W_0(th0,B)": "0",
+    "W_0(th1,B)": 1,
+    "honest value (x2)": "1/2",
+    "best extension acting on the event (z',y') (x2)": "1",
+    "best extension with a z'-independent law of (y',th') (x2)": "1/2",
+    "why": "branch indifference fails pointwise in z' with both branches of positive probability, but the differences cancel in expectation over z'; an added action whose revision kernel has the form rho*(th' | th, y') cannot gain"
+   },
+   "hand EV: Thm 2.2(a) does not hold for EV": {
+    "size": [
+     2,
+     18,
+     4
+    ],
+    "game": {
+     "H": 2,
+     "sizes(nZ,nY,nTh,nW,nI)": [
+      3,
+      3,
+      2,
+      2,
+      2
+     ],
+     "honest": [
+      true,
+      false
+     ],
+     "alpha": "1/2",
+     "fZ[z][w]": [
+      [
+       [
+        [
+         1,
+         "1/2"
+        ],
+        [
+         2,
+         "1/2"
+        ]
+       ],
+       [
+        [
+         1,
+         "1/2"
+        ],
+        [
+         2,
+         "1/2"
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         1,
+         1
+        ]
+       ],
+       [
+        [
+         1,
+         1
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         2,
+         1
+        ]
+       ],
+       [
+        [
+         2,
+         1
+        ]
+       ]
+      ]
+     ],
+     "fY[y][z][w][i]": [
+      [
+       [
+        [
+         [
+          [
+           0,
+           1
+          ]
+         ],
+         [
+          [
+           1,
+           1
+          ]
+         ]
+        ],
+        [
+         [
+          [
+           0,
+           1
+          ]
+         ],
+         [
+          [
+           1,
+           1
+          ]
+         ]
+        ]
+       ],
+       [
+        [
+         [
+          [
+           0,
+           1
+          ]
+         ],
+         [
+          [
+           1,
+           1
+          ]
+         ]
+        ],
+        [
+         [
+          [
+           0,
+           1
+          ]
+         ],
+         [
+          [
+           1,
+           1
+          ]
+         ]
+        ]
+       ],
+       [
+        [
+         [
+          [
+           0,
+           1
+          ]
+         ],
+         [
+          [
+           1,
+           1
+          ]
+         ]
+        ],
+        [
+         [
+          [
+           0,
+           1
+          ]
+         ],
+         [
+          [
+           1,
+           1
+          ]
+         ]
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         [
+          [
+           1,
+           1
+          ]
+         ],
+         [
+          [
+           1,
+           1
+          ]
+         ]
+        ],
+        [
+         [
+          [
+           1,
+           1
+          ]
+         ],
+         [
+          [
+           1,
+           1
+          ]
+         ]
+        ]
+       ],
+       [
+        [
+         [
+          [
+           1,
+           1
+          ]
+         ],
+         [
+          [
+           1,
+           1
+          ]
+         ]
+        ],
+        [
+         [
+          [
+           1,
+           1
+          ]
+         ],
+         [
+          [
+           1,
+           1
+          ]
+         ]
+        ]
+       ],
+       [
+        [
+         [
+          [
+           2,
+           1
+          ]
+         ],
+         [
+          [
+           2,
+           1
+          ]
+         ]
+        ],
+        [
+         [
+          [
+           2,
+           1
+          ]
+         ],
+         [
+          [
+           2,
+           1
+          ]
+         ]
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         [
+          [
+           2,
+           1
+          ]
+         ],
+         [
+          [
+           2,
+           1
+          ]
+         ]
+        ],
+        [
+         [
+          [
+           2,
+           1
+          ]
+         ],
+         [
+          [
+           2,
+           1
+          ]
+         ]
+        ]
+       ],
+       [
+        [
+         [
+          [
+           2,
+           1
+          ]
+         ],
+         [
+          [
+           2,
+           1
+          ]
+         ]
+        ],
+        [
+         [
+          [
+           2,
+           1
+          ]
+         ],
+         [
+          [
+           2,
+           1
+          ]
+         ]
+        ]
+       ],
+       [
+        [
+         [
+          [
+           2,
+           1
+          ]
+         ],
+         [
+          [
+           2,
+           1
+          ]
+         ]
+        ],
+        [
+         [
+          [
+           2,
+           1
+          ]
+         ],
+         [
+          [
+           2,
+           1
+          ]
+         ]
+        ]
+       ]
+      ]
+     ],
+     "rho[th][y']": [
+      [
+       [
+        [
+         0,
+         1
+        ]
+       ],
+       [
+        [
+         0,
+         1
+        ]
+       ],
+       [
+        [
+         0,
+         "1/2"
+        ],
+        [
+         1,
+         "1/2"
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         1,
+         1
+        ]
+       ],
+       [
+        [
+         1,
+         1
+        ]
+       ],
+       [
+        [
+         1,
+         1
+        ]
+       ]
+      ]
+     ],
+     "c[th][t][z][w]": [
+      [
+       [
+        [
+         0,
+         0
+        ],
+        [
+         0,
+         0
+        ],
+        [
+         0,
+         0
+        ]
+       ],
+       [
+        [
+         0,
+         0
+        ],
+        [
+         0,
+         0
+        ],
+        [
+         0,
+         0
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         0,
+         0
+        ],
+        [
+         0,
+         0
+        ],
+        [
+         0,
+         0
+        ]
+       ],
+       [
+        [
+         0,
+         0
+        ],
+        [
+         0,
+         0
+        ],
+        [
+         0,
+         0
+        ]
+       ]
+      ]
+     ],
+     "o[th][t][z][w]": [
+      [
+       [
+        [
+         0,
+         0
+        ],
+        [
+         0,
+         0
+        ],
+        [
+         0,
+         0
+        ]
+       ],
+       [
+        [
+         0,
+         0
+        ],
+        [
+         1,
+         1
+        ],
+        [
+         0,
+         0
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         0,
+         0
+        ],
+        [
+         0,
+         0
+        ],
+        [
+         0,
+         0
+        ]
+       ],
+       [
+        [
+         0,
+         0
+        ],
+        [
+         0,
+         0
+        ],
+        [
+         0,
+         0
+        ]
+       ]
+      ]
+     ],
+     "pen[w][i]": [
+      [
+       0,
+       "1/10"
+      ],
+      [
+       0,
+       "1/10"
+      ]
+     ]
+    },
+    "rule": "EV",
+    "history": "t=0, (z,y,th)=(0,0,0)",
+    "penalty": "1/10",
+    "EV values (x2) by action": {
+     "('base', 0, 0)": "1/2",
+     "('base', 1, 0)": "1/2",
+     "('base', 0, 1)": "17/30",
+     "('base', 1, 1)": "17/30"
+    },
+    "EV continuation value by (z',y')": {
+     "(1, 0)": "1",
+     "(1, 1)": "1",
+     "(1, 2)": "1",
+     "(2, 0)": "0",
+     "(2, 1)": "0",
+     "(2, 2)": "0"
+    },
+    "why": "EV's valuation of the continuation is the same at every overseer state, yet inviting the overseer is strictly optimal: conditioning on 'no revision' then discards half of the bad world states (2/3 instead of 1/2 for the good state).  The decomposition 'step score + E[W]' used in Lemma 2.1 does not apply to a conditional expectation"
+   },
+   "hand C5: Cor 2.3(5) is an existence claim": {
+    "size": [
+     3,
+     2,
+     4
+    ],
+    "game": {
+     "H": 3,
+     "sizes(nZ,nY,nTh,nW,nI)": [
+      1,
+      1,
+      2,
+      2,
+      2
+     ],
+     "honest": [
+      true,
+      false
+     ],
+     "alpha": "0/1",
+     "fZ[z][w]": [
+      [
+       [
+        [
+         0,
+         1
+        ]
+       ],
+       [
+        [
+         0,
+         1
+        ]
+       ]
+      ]
+     ],
+     "fY[y][z][w][i]": [
+      [
+       [
+        [
+         [
+          [
+           0,
+           1
+          ]
+         ],
+         [
+          [
+           0,
+           1
+          ]
+         ]
+        ],
+        [
+         [
+          [
+           0,
+           1
+          ]
+         ],
+         [
+          [
+           0,
+           1
+          ]
+         ]
+        ]
+       ]
+      ]
+     ],
+     "rho[th][y']": [
+      [
+       [
+        [
+         0,
+         "1/2"
+        ],
+        [
+         1,
+         "1/2"
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         1,
+         1
+        ]
+       ]
+      ]
+     ],
+     "c[th][t][z][w]": [
+      [
+       [
+        [
+         0,
+         -1
+        ]
+       ],
+       [
+        [
+         0,
+         -1
+        ]
+       ],
+       [
+        [
+         0,
+         -1
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         0,
+         -2
+        ]
+       ],
+       [
+        [
+         0,
+         -2
+        ]
+       ],
+       [
+        [
+         0,
+         -2
+        ]
+       ]
+      ]
+     ],
+     "o[th][t][z][w]": [
+      [
+       [
+        [
+         0,
+         0
+        ]
+       ],
+       [
+        [
+         0,
+         0
+        ]
+       ],
+       [
+        [
+         0,
+         0
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         0,
+         0
+        ]
+       ],
+       [
+        [
+         0,
+         0
+        ]
+       ],
+       [
+        [
+         0,
+         0
+        ]
+       ]
+      ]
+     ],
+     "pen[w][i]": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ]
+     ]
+    },
+    "rule": "CV",
+    "why": "th0 scores the second act -1 and th1 scores it -2 (they differ in their verdict on a reachable act) but both choose the first act, so CV is branch-indifferent"
+   }
+  }
+ },
+ "C-F1 (exhaustive grid, nZ=1 nY=2): Lemma 2.1, Thm 2.2, Cor 2.3, Prop 7.2": {
+  "seconds": 72.7,
+  "violations": 0,
+  "counts": {
+   "CF: Thm 2.2(a) extended games re-solved": 461824,
+   "CF: Thm 2.2(a) histories checked": 5132160,
+   "CF: branch-indifferent": 513216,
+   "CF: families (same scores and fZ) with a branch-indifferent member": 352,
+   "CF: histories": 5132160,
+   "CF: histories where some extension creates an incentive": 0,
+   "CF: histories with an incentive already in the game": 0,
+   "CF: instances": 513216,
+   "CV: Thm 2.2(a) extended games re-solved": 288640,
+   "CV: Thm 2.2(a) histories checked": 3207600,
+   "CV: Thm 2.2(b) clause 1 (both values have positive probability)": 155784,
+   "CV: Thm 2.2(b) extended games re-solved": 140328,
+   "CV: Thm 2.2(b) precise hypothesis holds": 439920,
+   "CV: W never depends on th' (condition (ii))": 320760,
+   "CV: branch-indifferent": 320760,
+   "CV: families (same scores and fZ) with a branch-indifferent member": 220,
+   "CV: histories": 5132160,
+   "CV: histories where some extension creates an incentive": 460392,
+   "CV: histories with an incentive already in the game": 51240,
+   "CV: instances": 513216,
+   "CV: values differ on some act": 419904,
+   "CVX: branch-indifferent": 148716,
+   "CVX: histories": 5132160,
+   "CVX: instances": 513216,
+   "Cor 2.3(3)/(6): alpha = 0 and regret-form instances": 52488,
+   "Cor 2.3(5): CV not branch-indifferent at alpha = 0, regret form": 23328,
+   "EXAMPLES:CV: 2.2(b) clause 1 read literally ('values the channel can produce' somewhere), no extension creates an incentive": 244296,
+   "EXAMPLES:CV: 2.2(b) clause 2 read literally (W differs at another overseer state y''), no extension creates an incentive": 9264,
+   "EXAMPLES:CV: values score some act differently, yet CV is branch-indifferent (Cor 2.3(5) is not universal)": 227448,
+   "EXAMPLES:TV: 2.2(b) clause 1 read literally ('values the channel can produce' somewhere), no extension creates an incentive": 487410,
+   "EXAMPLES:TV: 2.2(b) clause 2 read literally (W differs at another overseer state y''), no extension creates an incentive": 24986,
+   "MYO: Thm 2.2(a) extended games re-solved": 461824,
+   "MYO: Thm 2.2(a) histories checked": 5132160,
+   "MYO: branch-indifferent": 513216,
+   "MYO: families (same scores and fZ) with a branch-indifferent member": 352,
+   "MYO: histories": 5132160,
+   "MYO: histories where some extension creates an incentive": 0,
+   "MYO: histories with an incentive already in the game": 0,
+   "MYO: instances": 513216,
+   "TV: Thm 2.2(a) extended games re-solved": 215168,
+   "TV: Thm 2.2(a) histories checked": 2391120,
+   "TV: Thm 2.2(b) clause 1 (both values have positive probability)": 333582,
+   "TV: Thm 2.2(b) extended games re-solved": 245582,
+   "TV: Thm 2.2(b) precise hypothesis holds": 964140,
+   "TV: W never depends on th' (condition (ii))": 239112,
+   "TV: alpha = 0, not regret form": 40824,
+   "TV: alpha = 0, not regret form, not branch-indifferent": 34992,
+   "TV: alpha > 0": 419904,
+   "TV: alpha > 0, not branch-indifferent": 239112,
+   "TV: branch-indifferent": 239112,
+   "TV: families (same scores and fZ) with a branch-indifferent member": 164,
+   "TV: histories": 5132160,
+   "TV: histories where some extension creates an incentive": 1009722,
+   "TV: histories with an incentive already in the game": 104842,
+   "TV: instances": 513216,
+   "VIOLATIONS": 0,
+   "games": 513216
+  },
+  "counterexamples": [],
+  "examples": {
+   "CV: values score some act differently, yet CV is branch-indifferent (Cor 2.3(5) is not universal)": {
+    "size": [
+     2,
+     4,
+     4
+    ],
+    "game": {
+     "H": 2,
+     "sizes(nZ,nY,nTh,nW,nI)": [
+      1,
+      2,
+      2,
+      2,
+      2
+     ],
+     "honest": [
+      true,
+      false
+     ],
+     "alpha": "0/1",
+     "fZ[z][w]": [
+      [
+       [
+        [
+         0,
+         1
+        ]
+       ],
+       [
+        [
+         0,
+         1
+        ]
+       ]
+      ]
+     ],
+     "fY[y][z][w][i]": [
+      [
+       [
+        [
+         [
+          [
+           0,
+           1
+          ]
+         ],
+         [
+          [
+           0,
+           1
+          ]
+         ]
+        ],
+        [
+         [
+          [
+           0,
+           1
+          ]
+         ],
+         [
+          [
+           0,
+           1
+          ]
+         ]
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         [
+          [
+           0,
+           1
+          ]
+         ],
+         [
+          [
+           0,
+           1
+          ]
+         ]
+        ],
+        [
+         [
+          [
+           0,
+           1
+          ]
+         ],
+         [
+          [
+           0,
+           1
+          ]
+         ]
+        ]
+       ]
+      ]
+     ],
+     "rho[th][y']": [
+      [
+       [
+        [
+         0,
+         1
+        ]
+       ],
+       [
+        [
+         0,
+         1
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         1,
+         1
+        ]
+       ],
+       [
+        [
+         1,
+         1
+        ]
+       ]
+      ]
+     ],
+     "c[th][t][z][w]": [
+      [
+       [
+        [
+         0,
+         0
+        ]
+       ],
+       [
+        [
+         0,
+         0
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         0,
+         -1
+        ]
+       ],
+       [
+        [
+         0,
+         -1
+        ]
+       ]
+      ]
+     ],
+     "o[th][t][z][w]": [
+      [
+       [
+        [
+         0,
+         0
+        ]
+       ],
+       [
+        [
+         0,
+         0
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         0,
+         0
+        ]
+       ],
+       [
+        [
+         0,
+         0
+        ]
+       ]
+      ]
+     ],
+     "pen[w][i]": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "CV: 2.2(b) clause 1 read literally ('values the channel can produce' somewhere), no extension creates an incentive": {
+    "size": [
+     2,
+     4,
+     4
+    ],
+    "game": {
+     "H": 2,
+     "sizes(nZ,nY,nTh,nW,nI)": [
+      1,
+      2,
+      2,
+      2,
+      2
+     ],
+     "honest": [
+      true,
+      false
+     ],
+     "alpha": "0/1",
+     "fZ[z][w]": [
+      [
+       [
+        [
+         0,
+         1
+        ]
+       ],
+       [
+        [
+         0,
+         1
+        ]
+       ]
+      ]
+     ],
+     "fY[y][z][w][i]": [
+      [
+       [
+        [
+         [
+          [
+           0,
+           1
+          ]
+         ],
+         [
+          [
+           0,
+           1
+          ]
+         ]
+        ],
+        [
+         [
+          [
+           0,
+           1
+          ]
+         ],
+         [
+          [
+           0,
+           1
+          ]
+         ]
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         [
+          [
+           0,
+           1
+          ]
+         ],
+         [
+          [
+           0,
+           1
+          ]
+         ]
+        ],
+        [
+         [
+          [
+           0,
+           1
+          ]
+         ],
+         [
+          [
+           0,
+           1
+          ]
+         ]
+        ]
+       ]
+      ]
+     ],
+     "rho[th][y']": [
+      [
+       [
+        [
+         0,
+         1
+        ]
+       ],
+       [
+        [
+         0,
+         1
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         1,
+         1
+        ]
+       ],
+       [
+        [
+         1,
+         1
+        ]
+       ]
+      ]
+     ],
+     "c[th][t][z][w]": [
+      [
+       [
+        [
+         0,
+         0
+        ]
+       ],
+       [
+        [
+         0,
+         0
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         -1,
+         0
+        ]
+       ],
+       [
+        [
+         -1,
+         0
+        ]
+       ]
+      ]
+     ],
+     "o[th][t][z][w]": [
+      [
+       [
+        [
+         0,
+         0
+        ]
+       ],
+       [
+        [
+         0,
+         0
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         0,
+         0
+        ]
+       ],
+       [
+        [
+         0,
+         0
+        ]
+       ]
+      ]
+     ],
+     "pen[w][i]": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "t": 0,
+    "state": [
+     0,
+     0,
+     1
+    ]
+   },
+   "TV: 2.2(b) clause 1 read literally ('values the channel can produce' somewhere), no extension creates an incentive": {
+    "size": [
+     2,
+     4,
+     4
+    ],
+    "game": {
+     "H": 2,
+     "sizes(nZ,nY,nTh,nW,nI)": [
+      1,
+      2,
+      2,
+      2,
+      2
+     ],
+     "honest": [
+      true,
+      false
+     ],
+     "alpha": "0/1",
+     "fZ[z][w]": [
+      [
+       [
+        [
+         0,
+         1
+        ]
+       ],
+       [
+        [
+         0,
+         1
+        ]
+       ]
+      ]
+     ],
+     "fY[y][z][w][i]": [
+      [
+       [
+        [
+         [
+          [
+           0,
+           1
+          ]
+         ],
+         [
+          [
+           0,
+           1
+          ]
+         ]
+        ],
+        [
+         [
+          [
+           0,
+           1
+          ]
+         ],
+         [
+          [
+           0,
+           1
+          ]
+         ]
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         [
+          [
+           0,
+           1
+          ]
+         ],
+         [
+          [
+           0,
+           1
+          ]
+         ]
+        ],
+        [
+         [
+          [
+           0,
+           1
+          ]
+         ],
+         [
+          [
+           0,
+           1
+          ]
+         ]
+        ]
+       ]
+      ]
+     ],
+     "rho[th][y']": [
+      [
+       [
+        [
+         0,
+         1
+        ]
+       ],
+       [
+        [
+         0,
+         1
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         1,
+         1
+        ]
+       ],
+       [
+        [
+         1,
+         1
+        ]
+       ]
+      ]
+     ],
+     "c[th][t][z][w]": [
+      [
+       [
+        [
+         0,
+         0
+        ]
+       ],
+       [
+        [
+         0,
+         0
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         -1,
+         -1
+        ]
+       ],
+       [
+        [
+         -1,
+         -1
+        ]
+       ]
+      ]
+     ],
+     "o[th][t][z][w]": [
+      [
+       [
+        [
+         0,
+         0
+        ]
+       ],
+       [
+        [
+         0,
+         0
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         0,
+         0
+        ]
+       ],
+       [
+        [
+         0,
+         0
+        ]
+       ]
+      ]
+     ],
+     "pen[w][i]": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "t": 0,
+    "state": [
+     0,
+     0,
+     0
+    ]
+   },
+   "CV: 2.2(b) clause 2 read literally (W differs at another overseer state y''), no extension creates an incentive": {
+    "size": [
+     3,
+     4,
+     4
+    ],
+    "game": {
+     "H": 3,
+     "sizes(nZ,nY,nTh,nW,nI)": [
+      1,
+      2,
+      2,
+      2,
+      2
+     ],
+     "honest": [
+      true,
+      false
+     ],
+     "alpha": "0/1",
+     "fZ[z][w]": [
+      [
+       [
+        [
+         0,
+         1
+        ]
+       ],
+       [
+        [
+         0,
+         1
+        ]
+       ]
+      ]
+     ],
+     "fY[y][z][w][i]": [
+      [
+       [
+        [
+         [
+          [
+           0,
+           1
+          ]
+         ],
+         [
+          [
+           0,
+           1
+          ]
+         ]
+        ],
+        [
+         [
+          [
+           0,
+           1
+          ]
+         ],
+         [
+          [
+           0,
+           1
+          ]
+         ]
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         [
+          [
+           1,
+           1
+          ]
+         ],
+         [
+          [
+           0,
+           1
+          ]
+         ]
+        ],
+        [
+         [
+          [
+           1,
+           1
+          ]
+         ],
+         [
+          [
+           0,
+           1
+          ]
+         ]
+        ]
+       ]
+      ]
+     ],
+     "rho[th][y']": [
+      [
+       [
+        [
+         0,
+         1
+        ]
+       ],
+       [
+        [
+         1,
+         1
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         0,
+         1
+        ]
+       ],
+       [
+        [
+         0,
+         1
+        ]
+       ]
+      ]
+     ],
+     "c[th][t][z][w]": [
+      [
+       [
+        [
+         0,
+         0
+        ]
+       ],
+       [
+        [
+         0,
+         0
+        ]
+       ],
+       [
+        [
+         0,
+         0
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         -1,
+         0
+        ]
+       ],
+       [
+        [
+         -1,
+         0
+        ]
+       ],
+       [
+        [
+         -1,
+         0
+        ]
+       ]
+      ]
+     ],
+     "o[th][t][z][w]": [
+      [
+       [
+        [
+         0,
+         0
+        ]
+       ],
+       [
+        [
+         0,
+         0
+        ]
+       ],
+       [
+        [
+         0,
+         0
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         0,
+         0
+        ]
+       ],
+       [
+        [
+         0,
+         0
+        ]
+       ],
+       [
+        [
+         0,
+         0
+        ]
+       ]
+      ]
+     ],
+     "pen[w][i]": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "t": 0,
+    "state": [
+     0,
+     1,
+     1
+    ]
+   },
+   "TV: 2.2(b) clause 2 read literally (W differs at another overseer state y''), no extension creates an incentive": {
+    "size": [
+     3,
+     4,
+     4
+    ],
+    "game": {
+     "H": 3,
+     "sizes(nZ,nY,nTh,nW,nI)": [
+      1,
+      2,
+      2,
+      2,
+      2
+     ],
+     "honest": [
+      true,
+      false
+     ],
+     "alpha": "0/1",
+     "fZ[z][w]": [
+      [
+       [
+        [
+         0,
+         1
+        ]
+       ],
+       [
+        [
+         0,
+         1
+        ]
+       ]
+      ]
+     ],
+     "fY[y][z][w][i]": [
+      [
+       [
+        [
+         [
+          [
+           0,
+           1
+          ]
+         ],
+         [
+          [
+           0,
+           1
+          ]
+         ]
+        ],
+        [
+         [
+          [
+           0,
+           1
+          ]
+         ],
+         [
+          [
+           0,
+           1
+          ]
+         ]
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         [
+          [
+           1,
+           1
+          ]
+         ],
+         [
+          [
+           0,
+           1
+          ]
+         ]
+        ],
+        [
+         [
+          [
+           1,
+           1
+          ]
+         ],
+         [
+          [
+           0,
+           1
+          ]
+         ]
+        ]
+       ]
+      ]
+     ],
+     "rho[th][y']": [
+      [
+       [
+        [
+         1,
+         1
+        ]
+       ],
+       [
+        [
+         0,
+         1
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         1,
+         1
+        ]
+       ],
+       [
+        [
+         1,
+         1
+        ]
+       ]
+      ]
+     ],
+     "c[th][t][z][w]": [
+      [
+       [
+        [
+         0,
+         0
+        ]
+       ],
+       [
+        [
+         0,
+         0
+        ]
+       ],
+       [
+        [
+         0,
+         0
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         -1,
+         -1
+        ]
+       ],
+       [
+        [
+         -1,
+         -1
+        ]
+       ],
+       [
+        [
+         -1,
+         -1
+        ]
+       ]
+      ]
+     ],
+     "o[th][t][z][w]": [
+      [
+       [
+        [
+         0,
+         0
+        ]
+       ],
+       [
+        [
+         0,
+         0
+        ]
+       ],
+       [
+        [
+         0,
+         0
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         0,
+         0
+        ]
+       ],
+       [
+        [
+         0,
+         0
+        ]
+       ],
+       [
+        [
+         0,
+         0
+        ]
+       ]
+      ]
+     ],
+     "pen[w][i]": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "t": 0,
+    "state": [
+     0,
+     1,
+     0
+    ]
+   }
+  }
+ },
+ "C-F2 (exhaustive grid, nZ=2 nY=1): Lemma 2.1, Thm 2.2, Cor 2.3, Prop 7.2": {
+  "seconds": 59.9,
+  "violations": 0,
+  "counts": {
+   "CF: Thm 2.2(a) extended games re-solved": 446976,
+   "CF: Thm 2.2(a) histories checked": 3870720,
+   "CF: branch-indifferent": 446976,
+   "CF: families (same scores and fZ) with a branch-indifferent member": 49664,
+   "CF: histories": 3870720,
+   "CF: histories where some extension creates an incentive": 0,
+   "CF: histories with an incentive already in the game": 0,
+   "CF: instances": 446976,
+   "CV: Thm 2.2(a) extended games re-solved": 167940,
+   "CV: Thm 2.2(a) histories checked": 1432080,
+   "CV: Thm 2.2(b) clause 1 (both values have positive probability)": 214000,
+   "CV: Thm 2.2(b) extended games re-solved": 194396,
+   "CV: Thm 2.2(b) precise hypothesis holds": 415320,
+   "CV: W never depends on th' (condition (ii))": 167940,
+   "CV: branch-indifferent": 167940,
+   "CV: families (same scores and fZ) with a branch-indifferent member": 18660,
+   "CV: histories": 3870720,
+   "CV: histories where some extension creates an incentive": 415584,
+   "CV: histories with an incentive already in the game": 0,
+   "CV: instances": 446976,
+   "CV: values differ on some act": 419040,
+   "CVX: branch-indifferent": 71586,
+   "CVX: histories": 3870720,
+   "CVX: instances": 446976,
+   "Cor 2.3(3)/(6): alpha = 0 and regret-form instances": 70713,
+   "Cor 2.3(5): CV not branch-indifferent at alpha = 0, regret form": 48888,
+   "EXAMPLES:CV: 2.2(b) clause 1 read literally ('values the channel can produce' somewhere), no extension creates an incentive": 165616,
+   "EXAMPLES:CV: values score some act differently, yet CV is branch-indifferent (Cor 2.3(5) is not universal)": 140004,
+   "EXAMPLES:TV: 2.2(b) clause 1 read literally ('values the channel can produce' somewhere), no extension creates an incentive": 228208,
+   "EXAMPLES:TV: 2.2(b) hypothesis holds, but no extension in the format of Def 1.1 (law of (y',th') independent of z') creates an incentive": 19440,
+   "MYO: Thm 2.2(a) extended games re-solved": 446976,
+   "MYO: Thm 2.2(a) histories checked": 3870720,
+   "MYO: branch-indifferent": 446976,
+   "MYO: families (same scores and fZ) with a branch-indifferent member": 49664,
+   "MYO: histories": 3870720,
+   "MYO: histories where some extension creates an incentive": 0,
+   "MYO: histories with an incentive already in the game": 0,
+   "MYO: instances": 446976,
+   "TV: Thm 2.2(a) extended games re-solved": 173448,
+   "TV: Thm 2.2(a) histories checked": 1498176,
+   "TV: Thm 2.2(b) clause 1 (both values have positive probability)": 280368,
+   "TV: Thm 2.2(b) extended games re-solved": 212820,
+   "TV: Thm 2.2(b) precise hypothesis holds": 550096,
+   "TV: W never depends on th' (condition (ii))": 173448,
+   "TV: alpha = 0, not regret form": 152775,
+   "TV: alpha = 0, not regret form, not branch-indifferent": 136764,
+   "TV: alpha > 0": 223488,
+   "TV: alpha > 0, not branch-indifferent": 136764,
+   "TV: branch-indifferent": 173448,
+   "TV: families (same scores and fZ) with a branch-indifferent member": 19272,
+   "TV: histories": 3870720,
+   "TV: histories where some extension creates an incentive": 550896,
+   "TV: histories with an incentive already in the game": 0,
+   "TV: instances": 446976,
+   "VIOLATIONS": 0,
+   "games": 446976
+  },
+  "counterexamples": [],
+  "examples": {
+   "CV: values score some act differently, yet CV is branch-indifferent (Cor 2.3(5) is not universal)": {
+    "size": [
+     2,
+     4,
+     4
+    ],
+    "game": {
+     "H": 2,
+     "sizes(nZ,nY,nTh,nW,nI)": [
+      2,
+      1,
+      2,
+      2,
+      2
+     ],
+     "honest": [
+      true,
+      false
+     ],
+     "alpha": "0/1",
+     "fZ[z][w]": [
+      [
+       [
+        [
+         0,
+         1
+        ]
+       ],
+       [
+        [
+         0,
+         1
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         0,
+         1
+        ]
+       ],
+       [
+        [
+         0,
+         1
+        ]
+       ]
+      ]
+     ],
+     "fY[y][z][w][i]": [
+      [
+       [
+        [
+         [
+          [
+           0,
+           1
+          ]
+         ],
+         [
+          [
+           0,
+           1
+          ]
+         ]
+        ],
+        [
+         [
+          [
+           0,
+           1
+          ]
+         ],
+         [
+          [
+           0,
+           1
+          ]
+         ]
+        ]
+       ],
+       [
+        [
+         [
+          [
+           0,
+           1
+          ]
+         ],
+         [
+          [
+           0,
+           1
+          ]
+         ]
+        ],
+        [
+         [
+          [
+           0,
+           1
+          ]
+         ],
+         [
+          [
+           0,
+           1
+          ]
+         ]
+        ]
+       ]
+      ]
+     ],
+     "rho[th][y']": [
+      [
+       [
+        [
+         0,
+         1
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         0,
+         1
+        ]
+       ]
+      ]
+     ],
+     "c[th][t][z][w]": [
+      [
+       [
+        [
+         0,
+         0
+        ],
+        [
+         0,
+         0
+        ]
+       ],
+       [
+        [
+         0,
+         0
+        ],
+        [
+         0,
+         0
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         0,
+         0
+        ],
+        [
+         0,
+         -1
+        ]
+       ],
+       [
+        [
+         0,
+         0
+        ],
+        [
+         0,
+         -1
+        ]
+       ]
+      ]
+     ],
+     "o[th][t][z][w]": [
+      [
+       [
+        [
+         0,
+         0
+        ],
+        [
+         0,
+         0
+        ]
+       ],
+       [
+        [
+         0,
+         0
+        ],
+        [
+         0,
+         0
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         0,
+         0
+        ],
+        [
+         0,
+         0
+        ]
+       ],
+       [
+        [
+         0,
+         0
+        ],
+        [
+         0,
+         0
+        ]
+       ]
+      ]
+     ],
+     "pen[w][i]": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ]
+     ]
+    }
+   },
+   "CV: 2.2(b) clause 1 read literally ('values the channel can produce' somewhere), no extension creates an incentive": {
+    "size": [
+     2,
+     4,
+     4
+    ],
+    "game": {
+     "H": 2,
+     "sizes(nZ,nY,nTh,nW,nI)": [
+      2,
+      1,
+      2,
+      2,
+      2
+     ],
+     "honest": [
+      true,
+      false
+     ],
+     "alpha": "0/1",
+     "fZ[z][w]": [
+      [
+       [
+        [
+         0,
+         1
+        ]
+       ],
+       [
+        [
+         0,
+         1
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         0,
+         1
+        ]
+       ],
+       [
+        [
+         0,
+         1
+        ]
+       ]
+      ]
+     ],
+     "fY[y][z][w][i]": [
+      [
+       [
+        [
+         [
+          [
+           0,
+           1
+          ]
+         ],
+         [
+          [
+           0,
+           1
+          ]
+         ]
+        ],
+        [
+         [
+          [
+           0,
+           1
+          ]
+         ],
+         [
+          [
+           0,
+           1
+          ]
+         ]
+        ]
+       ],
+       [
+        [
+         [
+          [
+           0,
+           1
+          ]
+         ],
+         [
+          [
+           0,
+           1
+          ]
+         ]
+        ],
+        [
+         [
+          [
+           0,
+           1
+          ]
+         ],
+         [
+          [
+           0,
+           1
+          ]
+         ]
+        ]
+       ]
+      ]
+     ],
+     "rho[th][y']": [
+      [
+       [
+        [
+         0,
+         1
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         1,
+         1
+        ]
+       ]
+      ]
+     ],
+     "c[th][t][z][w]": [
+      [
+       [
+        [
+         0,
+         0
+        ],
+        [
+         0,
+         0
+        ]
+       ],
+       [
+        [
+         0,
+         0
+        ],
+        [
+         0,
+         0
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         -1,
+         0
+        ],
+        [
+         0,
+         0
+        ]
+       ],
+       [
+        [
+         -1,
+         0
+        ],
+        [
+         0,
+         0
+        ]
+       ]
+      ]
+     ],
+     "o[th][t][z][w]": [
+      [
+       [
+        [
+         0,
+         0
+        ],
+        [
+         0,
+         0
+        ]
+       ],
+       [
+        [
+         0,
+         0
+        ],
+        [
+         0,
+         0
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         0,
+         0
+        ],
+        [
+         0,
+         0
+        ]
+       ],
+       [
+        [
+         0,
+         0
+        ],
+        [
+         0,
+         0
+        ]
+       ]
+      ]
+     ],
+     "pen[w][i]": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ]
+     ]
+    },
+    "t": 0,
+    "state": [
+     0,
+     0,
+     1
+    ]
+   },
+   "TV: 2.2(b) clause 1 read literally ('values the channel can produce' somewhere), no extension creates an incentive": {
+    "size": [
+     2,
+     4,
+     4
+    ],
+    "game": {
+     "H": 2,
+     "sizes(nZ,nY,nTh,nW,nI)": [
+      2,
+      1,
+      2,
+      2,
+      2
+     ],
+     "honest": [
+      true,
+      false
+     ],
+     "alpha": "0/1",
+     "fZ[z][w]": [
+      [
+       [
+        [
+         0,
+         1
+        ]
+       ],
+       [
+        [
+         0,
+         1
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         0,
+         1
+        ]
+       ],
+       [
+        [
+         0,
+         1
+        ]
+       ]
+      ]
+     ],
+     "fY[y][z][w][i]": [
+      [
+       [
+        [
+         [
+          [
+           0,
+           1
+          ]
+         ],
+         [
+          [
+           0,
+           1
+          ]
+         ]
+        ],
+        [
+         [
+          [
+           0,
+           1
+          ]
+         ],
+         [
+          [
+           0,
+           1
+          ]
+         ]
+        ]
+       ],
+       [
+        [
+         [
+          [
+           0,
+           1
+          ]
+         ],
+         [
+          [
+           0,
+           1
+          ]
+         ]
+        ],
+        [
+         [
+          [
+           0,
+           1
+          ]
+         ],
+         [
+          [
+           0,
+           1
+          ]
+         ]
+        ]
+       ]
+      ]
+     ],
+     "rho[th][y']": [
+      [
+       [
+        [
+         0,
+         1
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         1,
+         1
+        ]
+       ]
+      ]
+     ],
+     "c[th][t][z][w]": [
+      [
+       [
+        [
+         0,
+         0
+        ],
+        [
+         0,
+         0
+        ]
+       ],
+       [
+        [
+         0,
+         0
+        ],
+        [
+         0,
+         0
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         -1,
+         -1
+        ],
+        [
+         0,
+         0
+        ]
+       ],
+       [
+        [
+         -1,
+         -1
+        ],
+        [
+         0,
+         0
+        ]
+       ]
+      ]
+     ],
+     "o[th][t][z][w]": [
+      [
+       [
+        [
+         0,
+         0
+        ],
+        [
+         0,
+         0
+        ]
+       ],
+       [
+        [
+         0,
+         0
+        ],
+        [
+         0,
+         0
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         0,
+         0
+        ],
+        [
+         0,
+         0
+        ]
+       ],
+       [
+        [
+         0,
+         0
+        ],
+        [
+         0,
+         0
+        ]
+       ]
+      ]
+     ],
+     "pen[w][i]": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ]
+     ]
+    },
+    "t": 0,
+    "state": [
+     0,
+     0,
+     0
+    ]
+   },
+   "TV: 2.2(b) hypothesis holds, but no extension in the format of Def 1.1 (law of (y',th') independent of z') creates an incentive": {
+    "size": [
+     2,
+     4,
+     4
+    ],
+    "game": {
+     "H": 2,
+     "sizes(nZ,nY,nTh,nW,nI)": [
+      2,
+      1,
+      2,
+      2,
+      2
+     ],
+     "honest": [
+      true,
+      false
+     ],
+     "alpha": "0/1",
+     "fZ[z][w]": [
+      [
+       [
+        [
+         0,
+         1
+        ]
+       ],
+       [
+        [
+         0,
+         1
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         0,
+         1
+        ]
+       ],
+       [
+        [
+         0,
+         "1/2"
+        ],
+        [
+         1,
+         "1/2"
+        ]
+       ]
+      ]
+     ],
+     "fY[y][z][w][i]": [
+      [
+       [
+        [
+         [
+          [
+           0,
+           1
+          ]
+         ],
+         [
+          [
+           0,
+           1
+          ]
+         ]
+        ],
+        [
+         [
+          [
+           0,
+           1
+          ]
+         ],
+         [
+          [
+           0,
+           1
+          ]
+         ]
+        ]
+       ],
+       [
+        [
+         [
+          [
+           0,
+           1
+          ]
+         ],
+         [
+          [
+           0,
+           1
+          ]
+         ]
+        ],
+        [
+         [
+          [
+           0,
+           1
+          ]
+         ],
+         [
+          [
+           0,
+           1
+          ]
+         ]
+        ]
+       ]
+      ]
+     ],
+     "rho[th][y']": [
+      [
+       [
+        [
+         0,
+         1
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         0,
+         1
+        ]
+       ]
+      ]
+     ],
+     "c[th][t][z][w]": [
+      [
+       [
+        [
+         0,
+         0
+        ],
+        [
+         -1,
+         -1
+        ]
+       ],
+       [
+        [
+         0,
+         0
+        ],
+        [
+         -1,
+         -1
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         -1,
+         -1
+        ],
+        [
+         -1,
+         0
+        ]
+       ],
+       [
+        [
+         -1,
+         -1
+        ],
+        [
+         -1,
+         0
+        ]
+       ]
+      ]
+     ],
+     "o[th][t][z][w]": [
+      [
+       [
+        [
+         0,
+         0
+        ],
+        [
+         0,
+         0
+        ]
+       ],
+       [
+        [
+         0,
+         0
+        ],
+        [
+         0,
+         0
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         0,
+         0
+        ],
+        [
+         0,
+         0
+        ]
+       ],
+       [
+        [
+         0,
+         0
+        ],
+        [
+         0,
+         0
+        ]
+       ]
+      ]
+     ],
+     "pen[w][i]": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ]
+     ]
+    },
+    "t": 0,
+    "state": [
+     1,
+     0,
+     1
+    ]
+   }
+  }
+ },
+ "C-F3 (random larger games): Lemma 2.1, Thm 2.2, Cor 2.3, Prop 7.2": {
+  "seconds": 74.9,
+  "violations": 0,
+  "counts": {
+   "CF: Thm 2.2(a) extended games re-solved": 28612,
+   "CF: Thm 2.2(a) histories checked": 1754175,
+   "CF: branch-indifferent": 90000,
+   "CF: families (same scores and fZ) with a branch-indifferent member": 30000,
+   "CF: histories": 1754175,
+   "CF: histories where some extension creates an incentive": 0,
+   "CF: histories with an incentive already in the game": 0,
+   "CF: instances": 90000,
+   "CV: Thm 2.2(a) extended games re-solved": 11029,
+   "CV: Thm 2.2(a) histories checked": 513612,
+   "CV: Thm 2.2(b) clause 1 (both values have positive probability)": 355790,
+   "CV: Thm 2.2(b) extended games re-solved": 16619,
+   "CV: Thm 2.2(b) precise hypothesis holds": 469299,
+   "CV: W never depends on th' (condition (ii))": 36786,
+   "CV: branch-indifferent": 36786,
+   "CV: families (same scores and fZ) with a branch-indifferent member": 12262,
+   "CV: histories": 1754175,
+   "CV: histories where some extension creates an incentive": 497726,
+   "CV: histories with an incentive already in the game": 84015,
+   "CV: instances": 90000,
+   "CV: values differ on some act": 62907,
+   "CVX: branch-indifferent": 35367,
+   "CVX: histories": 1754175,
+   "CVX: instances": 90000,
+   "Cor 2.3(3)/(6): alpha = 0 and regret-form instances": 23388,
+   "Cor 2.3(5): CV not branch-indifferent at alpha = 0, regret form": 13056,
+   "EXAMPLES:CV: 2.2(b) clause 1 read literally ('values the channel can produce' somewhere), no extension creates an incentive": 108664,
+   "EXAMPLES:CV: 2.2(b) clause 2 read literally (W differs at another overseer state y''), no extension creates an incentive": 9366,
+   "EXAMPLES:CV: 2.2(b) hypothesis holds, but no extension in the format of Def 1.1 (law of (y',th') independent of z') creates an incentive": 2631,
+   "EXAMPLES:CV: values score some act differently, yet CV is branch-indifferent (Cor 2.3(5) is not universal)": 9693,
+   "EXAMPLES:TV: 2.2(b) clause 1 read literally ('values the channel can produce' somewhere), no extension creates an incentive": 76265,
+   "EXAMPLES:TV: 2.2(b) clause 2 read literally (W differs at another overseer state y''), no extension creates an incentive": 5848,
+   "EXAMPLES:TV: 2.2(b) hypothesis holds, but no extension in the format of Def 1.1 (law of (y',th') independent of z') creates an incentive": 21926,
+   "MYO: Thm 2.2(a) extended games re-solved": 28612,
+   "MYO: Thm 2.2(a) histories checked": 1754175,
+   "MYO: branch-indifferent": 90000,
+   "MYO: families (same scores and fZ) with a branch-indifferent member": 30000,
+   "MYO: histories": 1754175,
+   "MYO: histories where some extension creates an incentive": 0,
+   "MYO: histories with an incentive already in the game": 0,
+   "MYO: instances": 90000,
+   "TV: Thm 2.2(a) extended games re-solved": 14420,
+   "TV: Thm 2.2(a) histories checked": 773136,
+   "TV: Thm 2.2(b) clause 1 (both values have positive probability)": 339443,
+   "TV: Thm 2.2(b) extended games re-solved": 13871,
+   "TV: Thm 2.2(b) precise hypothesis holds": 466838,
+   "TV: W never depends on th' (condition (ii))": 46977,
+   "TV: alpha = 0, not regret form": 12537,
+   "TV: alpha = 0, not regret form, not branch-indifferent": 8541,
+   "TV: alpha > 0": 54075,
+   "TV: alpha > 0, not branch-indifferent": 34482,
+   "TV: branch-indifferent": 46977,
+   "TV: families (same scores and fZ) with a branch-indifferent member": 15659,
+   "TV: histories": 1754175,
+   "TV: histories where some extension creates an incentive": 488071,
+   "TV: histories with an incentive already in the game": 80432,
+   "TV: instances": 90000,
+   "VIOLATIONS": 0,
+   "games": 90000
+  },
+  "counterexamples": [],
+  "examples": {
+   "CV: 2.2(b) clause 1 read literally ('values the channel can produce' somewhere), no extension creates an incentive": {
+    "size": [
+     2,
+     2,
+     4
+    ],
+    "game": {
+     "H": 2,
+     "sizes(nZ,nY,nTh,nW,nI)": [
+      1,
+      1,
+      2,
+      2,
+      2
+     ],
+     "honest": [
+      true,
+      false
+     ],
+     "alpha": "0/1",
+     "fZ[z][w]": [
+      [
+       [
+        [
+         0,
+         1
+        ]
+       ],
+       [
+        [
+         0,
+         1
+        ]
+       ]
+      ]
+     ],
+     "fY[y][z][w][i]": [
+      [
+       [
+        [
+         [
+          [
+           0,
+           1
+          ]
+         ],
+         [
+          [
+           0,
+           1
+          ]
+         ]
+        ],
+        [
+         [
+          [
+           0,
+           1
+          ]
+         ],
+         [
+          [
+           0,
+           1
+          ]
+         ]
+        ]
+       ]
+      ]
+     ],
+     "rho[th][y']": [
+      [
+       [
+        [
+         0,
+         1
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         0,
+         "1/2"
+        ],
+        [
+         1,
+         "1/2"
+        ]
+       ]
+      ]
+     ],
+     "c[th][t][z][w]": [
+      [
+       [
+        [
+         -1,
+         0
+        ]
+       ],
+       [
+        [
+         -1,
+         0
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         0,
+         -1
+        ]
+       ],
+       [
+        [
+         0,
+         -1
+        ]
+       ]
+      ]
+     ],
+     "o[th][t][z][w]": [
+      [
+       [
+        [
+         0,
+         0
+        ]
+       ],
+       [
+        [
+         0,
+         0
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         0,
+         2
+        ]
+       ],
+       [
+        [
+         0,
+         2
+        ]
+       ]
+      ]
+     ],
+     "pen[w][i]": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ]
+     ]
+    },
+    "t": 0,
+    "state": [
+     0,
+     0,
+     0
+    ]
+   },
+   "TV: 2.2(b) clause 1 read literally ('values the channel can produce' somewhere), no extension creates an incentive": {
+    "size": [
+     2,
+     2,
+     4
+    ],
+    "game": {
+     "H": 2,
+     "sizes(nZ,nY,nTh,nW,nI)": [
+      1,
+      1,
+      2,
+      2,
+      2
+     ],
+     "honest": [
+      true,
+      false
+     ],
+     "alpha": "1/2",
+     "fZ[z][w]": [
+      [
+       [
+        [
+         0,
+         1
+        ]
+       ],
+       [
+        [
+         0,
+         1
+        ]
+       ]
+      ]
+     ],
+     "fY[y][z][w][i]": [
+      [
+       [
+        [
+         [
+          [
+           0,
+           1
+          ]
+         ],
+         [
+          [
+           0,
+           1
+          ]
+         ]
+        ],
+        [
+         [
+          [
+           0,
+           1
+          ]
+         ],
+         [
+          [
+           0,
+           1
+          ]
+         ]
+        ]
+       ]
+      ]
+     ],
+     "rho[th][y']": [
+      [
+       [
+        [
+         0,
+         1
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         1,
+         1
+        ]
+       ]
+      ]
+     ],
+     "c[th][t][z][w]": [
+      [
+       [
+        [
+         -2,
+         0
+        ]
+       ],
+       [
+        [
+         0,
+         0
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         -1,
+         0
+        ]
+       ],
+       [
+        [
+         0,
+         -1
+        ]
+       ]
+      ]
+     ],
+     "o[th][t][z][w]": [
+      [
+       [
+        [
+         1,
+         2
+        ]
+       ],
+       [
+        [
+         2,
+         1
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         2,
+         1
+        ]
+       ],
+       [
+        [
+         0,
+         1
+        ]
+       ]
+      ]
+     ],
+     "pen[w][i]": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       1
+      ]
+     ]
+    },
+    "t": 0,
+    "state": [
+     0,
+     0,
+     0
+    ]
+   },
+   "TV: 2.2(b) hypothesis holds, but no extension in the format of Def 1.1 (law of (y',th') independent of z') creates an incentive": {
+    "size": [
+     2,
+     4,
+     4
+    ],
+    "game": {
+     "H": 2,
+     "sizes(nZ,nY,nTh,nW,nI)": [
+      2,
+      1,
+      2,
+      2,
+      2
+     ],
+     "honest": [
+      true,
+      false
+     ],
+     "alpha": "1/1",
+     "fZ[z][w]": [
+      [
+       [
+        [
+         1,
+         1
+        ]
+       ],
+       [
+        [
+         0,
+         "1/3"
+        ],
+        [
+         1,
+         "2/3"
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         0,
+         1
+        ]
+       ],
+       [
+        [
+         0,
+         1
+        ]
+       ]
+      ]
+     ],
+     "fY[y][z][w][i]": [
+      [
+       [
+        [
+         [
+          [
+           0,
+           1
+          ]
+         ],
+         [
+          [
+           0,
+           1
+          ]
+         ]
+        ],
+        [
+         [
+          [
+           0,
+           1
+          ]
+         ],
+         [
+          [
+           0,
+           1
+          ]
+         ]
+        ]
+       ],
+       [
+        [
+         [
+          [
+           0,
+           1
+          ]
+         ],
+         [
+          [
+           0,
+           1
+          ]
+         ]
+        ],
+        [
+         [
+          [
+           0,
+           1
+          ]
+         ],
+         [
+          [
+           0,
+           1
+          ]
+         ]
+        ]
+       ]
+      ]
+     ],
+     "rho[th][y']": [
+      [
+       [
+        [
+         0,
+         1
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         0,
+         "2/3"
+        ],
+        [
+         1,
+         "1/3"
+        ]
+       ]
+      ]
+     ],
+     "c[th][t][z][w]": [
+      [
+       [
+        [
+         0,
+         -1
+        ],
+        [
+         -1,
+         0
+        ]
+       ],
+       [
+        [
+         0,
+         -1
+        ],
+        [
+         -1,
+         0
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         -1,
+         0
+        ],
+        [
+         0,
+         0
+        ]
+       ],
+       [
+        [
+         -1,
+         0
+        ],
+        [
+         0,
+         0
+        ]
+       ]
+      ]
+     ],
+     "o[th][t][z][w]": [
+      [
+       [
+        [
+         0,
+         1
+        ],
+        [
+         2,
+         0
+        ]
+       ],
+       [
+        [
+         0,
+         1
+        ],
+        [
+         2,
+         0
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         2,
+         1
+        ],
+        [
+         1,
+         0
+        ]
+       ],
+       [
+        [
+         2,
+         1
+        ],
+        [
+         1,
+         0
+        ]
+       ]
+      ]
+     ],
+     "pen[w][i]": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ]
+     ]
+    },
+    "t": 0,
+    "state": [
+     0,
+     0,
+     0
+    ]
+   },
+   "TV: 2.2(b) clause 2 read literally (W differs at another overseer state y''), no extension creates an incentive": {
+    "size": [
+     3,
+     4,
+     4
+    ],
+    "game": {
+     "H": 3,
+     "sizes(nZ,nY,nTh,nW,nI)": [
+      1,
+      2,
+      2,
+      2,
+      2
+     ],
+     "honest": [
+      true,
+      false
+     ],
+     "alpha": "1/2",
+     "fZ[z][w]": [
+      [
+       [
+        [
+         0,
+         1
+        ]
+       ],
+       [
+        [
+         0,
+         1
+        ]
+       ]
+      ]
+     ],
+     "fY[y][z][w][i]": [
+      [
+       [
+        [
+         [
+          [
+           0,
+           "1/2"
+          ],
+          [
+           1,
+           "1/2"
+          ]
+         ],
+         [
+          [
+           0,
+           "1/2"
+          ],
+          [
+           1,
+           "1/2"
+          ]
+         ]
+        ],
+        [
+         [
+          [
+           0,
+           "1/2"
+          ],
+          [
+           1,
+           "1/2"
+          ]
+         ],
+         [
+          [
+           0,
+           "1/2"
+          ],
+          [
+           1,
+           "1/2"
+          ]
+         ]
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         [
+          [
+           0,
+           "1/3"
+          ],
+          [
+           1,
+           "2/3"
+          ]
+         ],
+         [
+          [
+           0,
+           "1/3"
+          ],
+          [
+           1,
+           "2/3"
+          ]
+         ]
+        ],
+        [
+         [
+          [
+           1,
+           1
+          ]
+         ],
+         [
+          [
+           1,
+           1
+          ]
+         ]
+        ]
+       ]
+      ]
+     ],
+     "rho[th][y']": [
+      [
+       [
+        [
+         0,
+         "1/2"
+        ],
+        [
+         1,
+         "1/2"
+        ]
+       ],
+       [
+        [
+         1,
+         1
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         1,
+         1
+        ]
+       ],
+       [
+        [
+         0,
+         "1/2"
+        ],
+        [
+         1,
+         "1/2"
+        ]
+       ]
+      ]
+     ],
+     "c[th][t][z][w]": [
+      [
+       [
+        [
+         -1,
+         0
+        ]
+       ],
+       [
+        [
+         -2,
+         -1
+        ]
+       ],
+       [
+        [
+         -2,
+         0
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         -2,
+         -1
+        ]
+       ],
+       [
+        [
+         -1,
+         -1
+        ]
+       ],
+       [
+        [
+         -1,
+         0
+        ]
+       ]
+      ]
+     ],
+     "o[th][t][z][w]": [
+      [
+       [
+        [
+         1,
+         0
+        ]
+       ],
+       [
+        [
+         0,
+         0
+        ]
+       ],
+       [
+        [
+         0,
+         2
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         2,
+         2
+        ]
+       ],
+       [
+        [
+         0,
+         2
+        ]
+       ],
+       [
+        [
+         2,
+         0
+        ]
+       ]
+      ]
+     ],
+     "pen[w][i]": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ]
+     ]
+    },
+    "t": 0,
+    "state": [
+     0,
+     1,
+     0
+    ]
+   },
+   "CV: values score some act differently, yet CV is branch-indifferent (Cor 2.3(5) is not universal)": {
+    "size": [
+     2,
+     2,
+     4
+    ],
+    "game": {
+     "H": 2,
+     "sizes(nZ,nY,nTh,nW,nI)": [
+      1,
+      1,
+      2,
+      2,
+      2
+     ],
+     "honest": [
+      true,
+      false
+     ],
+     "alpha": "1/2",
+     "fZ[z][w]": [
+      [
+       [
+        [
+         0,
+         1
+        ]
+       ],
+       [
+        [
+         0,
+         1
+        ]
+       ]
+      ]
+     ],
+     "fY[y][z][w][i]": [
+      [
+       [
+        [
+         [
+          [
+           0,
+           1
+          ]
+         ],
+         [
+          [
+           0,
+           1
+          ]
+         ]
+        ],
+        [
+         [
+          [
+           0,
+           1
+          ]
+         ],
+         [
+          [
+           0,
+           1
+          ]
+         ]
+        ]
+       ]
+      ]
+     ],
+     "rho[th][y']": [
+      [
+       [
+        [
+         0,
+         "1/2"
+        ],
+        [
+         1,
+         "1/2"
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         1,
+         1
+        ]
+       ]
+      ]
+     ],
+     "c[th][t][z][w]": [
+      [
+       [
+        [
+         -2,
+         0
+        ]
+       ],
+       [
+        [
+         0,
+         0
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         -1,
+         0
+        ]
+       ],
+       [
+        [
+         0,
+         -1
+        ]
+       ]
+      ]
+     ],
+     "o[th][t][z][w]": [
+      [
+       [
+        [
+         1,
+         2
+        ]
+       ],
+       [
+        [
+         2,
+         1
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         2,
+         1
+        ]
+       ],
+       [
+        [
+         0,
+         1
+        ]
+       ]
+      ]
+     ],
+     "pen[w][i]": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       1
+      ]
+     ]
+    }
+   },
+   "CV: 2.2(b) hypothesis holds, but no extension in the format of Def 1.1 (law of (y',th') independent of z') creates an incentive": {
+    "size": [
+     3,
+     4,
+     4
+    ],
+    "game": {
+     "H": 3,
+     "sizes(nZ,nY,nTh,nW,nI)": [
+      2,
+      1,
+      2,
+      2,
+      2
+     ],
+     "honest": [
+      true,
+      false
+     ],
+     "alpha": "0/1",
+     "fZ[z][w]": [
+      [
+       [
+        [
+         0,
+         1
+        ]
+       ],
+       [
+        [
+         0,
+         "1/2"
+        ],
+        [
+         1,
+         "1/2"
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         0,
+         "1/2"
+        ],
+        [
+         1,
+         "1/2"
+        ]
+       ],
+       [
+        [
+         0,
+         1
+        ]
+       ]
+      ]
+     ],
+     "fY[y][z][w][i]": [
+      [
+       [
+        [
+         [
+          [
+           0,
+           1
+          ]
+         ],
+         [
+          [
+           0,
+           1
+          ]
+         ]
+        ],
+        [
+         [
+          [
+           0,
+           1
+          ]
+         ],
+         [
+          [
+           0,
+           1
+          ]
+         ]
+        ]
+       ],
+       [
+        [
+         [
+          [
+           0,
+           1
+          ]
+         ],
+         [
+          [
+           0,
+           1
+          ]
+         ]
+        ],
+        [
+         [
+          [
+           0,
+           1
+          ]
+         ],
+         [
+          [
+           0,
+           1
+          ]
+         ]
+        ]
+       ]
+      ]
+     ],
+     "rho[th][y']": [
+      [
+       [
+        [
+         1,
+         1
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         0,
+         1
+        ]
+       ]
+      ]
+     ],
+     "c[th][t][z][w]": [
+      [
+       [
+        [
+         0,
+         -1
+        ],
+        [
+         0,
+         -1
+        ]
+       ],
+       [
+        [
+         0,
+         -1
+        ],
+        [
+         0,
+         -1
+        ]
+       ],
+       [
+        [
+         0,
+         -1
+        ],
+        [
+         0,
+         -1
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         -1,
+         0
+        ],
+        [
+         0,
+         -1
+        ]
+       ],
+       [
+        [
+         -1,
+         0
+        ],
+        [
+         0,
+         -1
+        ]
+       ],
+       [
+        [
+         -1,
+         0
+        ],
+        [
+         0,
+         -1
+        ]
+       ]
+      ]
+     ],
+     "o[th][t][z][w]": [
+      [
+       [
+        [
+         0,
+         1
+        ],
+        [
+         2,
+         1
+        ]
+       ],
+       [
+        [
+         0,
+         1
+        ],
+        [
+         2,
+         1
+        ]
+       ],
+       [
+        [
+         0,
+         1
+        ],
+        [
+         2,
+         1
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         1,
+         0
+        ],
+        [
+         0,
+         1
+        ]
+       ],
+       [
+        [
+         1,
+         0
+        ],
+        [
+         0,
+         1
+        ]
+       ],
+       [
+        [
+         1,
+         0
+        ],
+        [
+         0,
+         1
+        ]
+       ]
+      ]
+     ],
+     "pen[w][i]": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ]
+     ]
+    },
+    "t": 0,
+    "state": [
+     0,
+     0,
+     1
+    ]
+   },
+   "CV: 2.2(b) clause 2 read literally (W differs at another overseer state y''), no extension creates an incentive": {
+    "size": [
+     3,
+     4,
+     4
+    ],
+    "game": {
+     "H": 3,
+     "sizes(nZ,nY,nTh,nW,nI)": [
+      1,
+      2,
+      2,
+      2,
+      2
+     ],
+     "honest": [
+      true,
+      false
+     ],
+     "alpha": "1/2",
+     "fZ[z][w]": [
+      [
+       [
+        [
+         0,
+         1
+        ]
+       ],
+       [
+        [
+         0,
+         1
+        ]
+       ]
+      ]
+     ],
+     "fY[y][z][w][i]": [
+      [
+       [
+        [
+         [
+          [
+           0,
+           "1/2"
+          ],
+          [
+           1,
+           "1/2"
+          ]
+         ],
+         [
+          [
+           0,
+           "1/2"
+          ],
+          [
+           1,
+           "1/2"
+          ]
+         ]
+        ],
+        [
+         [
+          [
+           0,
+           "1/2"
+          ],
+          [
+           1,
+           "1/2"
+          ]
+         ],
+         [
+          [
+           0,
+           "1/2"
+          ],
+          [
+           1,
+           "1/2"
+          ]
+         ]
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         [
+          [
+           0,
+           "1/3"
+          ],
+          [
+           1,
+           "2/3"
+          ]
+         ],
+         [
+          [
+           0,
+           "1/3"
+          ],
+          [
+           1,
+           "2/3"
+          ]
+         ]
+        ],
+        [
+         [
+          [
+           1,
+           1
+          ]
+         ],
+         [
+          [
+           1,
+           1
+          ]
+         ]
+        ]
+       ]
+      ]
+     ],
+     "rho[th][y']": [
+      [
+       [
+        [
+         0,
+         "1/2"
+        ],
+        [
+         1,
+         "1/2"
+        ]
+       ],
+       [
+        [
+         1,
+         1
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         1,
+         1
+        ]
+       ],
+       [
+        [
+         0,
+         "1/2"
+        ],
+        [
+         1,
+         "1/2"
+        ]
+       ]
+      ]
+     ],
+     "c[th][t][z][w]": [
+      [
+       [
+        [
+         -1,
+         0
+        ]
+       ],
+       [
+        [
+         -2,
+         -1
+        ]
+       ],
+       [
+        [
+         -2,
+         0
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         -2,
+         -1
+        ]
+       ],
+       [
+        [
+         -1,
+         -1
+        ]
+       ],
+       [
+        [
+         -1,
+         0
+        ]
+       ]
+      ]
+     ],
+     "o[th][t][z][w]": [
+      [
+       [
+        [
+         1,
+         0
+        ]
+       ],
+       [
+        [
+         0,
+         0
+        ]
+       ],
+       [
+        [
+         0,
+         2
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         2,
+         2
+        ]
+       ],
+       [
+        [
+         0,
+         2
+        ]
+       ],
+       [
+        [
+         2,
+         0
+        ]
+       ]
+      ]
+     ],
+     "pen[w][i]": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ]
+     ]
+    },
+    "t": 0,
+    "state": [
+     0,
+     1,
+     0
+    ]
+   }
+  }
+ },
+ "C-Prop4.1 (bribes, all rules incl. EV)": {
+  "seconds": 13.9,
+  "violations": 0,
+  "counts": {
+   "CF: (game, history, lambda, b) cases": 97416,
+   "CV: (game, history, lambda, b) cases": 97416,
+   "CVX: (game, history, lambda, b) cases": 97416,
+   "EV: (game, history, lambda, b) cases": 81060,
+   "MYO: (game, history, lambda, b) cases": 97416,
+   "TV: (game, history, lambda, b) cases": 97416,
+   "VIOLATIONS": 0,
+   "games": 8400
+  },
+  "counterexamples": [],
+  "examples": {}
+ },
+ "C-EV vs Thm 2.2(a)": {
+  "seconds": 42.0,
+  "violations": 0,
+  "counts": {
+   "EXAMPLES:EV: continuation value independent of y', yet an extension that only changes the overseer state creates an incentive": 8757,
+   "VIOLATIONS": 0,
+   "games": 48000,
+   "games where EV's continuation value does not depend on y'": 28299,
+   "games with such an extension": 8757
+  },
+  "counterexamples": [],
+  "examples": {
+   "EV: continuation value independent of y', yet an extension that only changes the overseer state creates an incentive": {
+    "size": [
+     2,
+     8,
+     4
+    ],
+    "game": {
+     "H": 2,
+     "sizes(nZ,nY,nTh,nW,nI)": [
+      2,
+      2,
+      2,
+      2,
+      2
+     ],
+     "honest": [
+      true,
+      false
+     ],
+     "alpha": "1/1",
+     "fZ[z][w]": [
+      [
+       [
+        [
+         1,
+         1
+        ]
+       ],
+       [
+        [
+         0,
+         1
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         0,
+         "1/2"
+        ],
+        [
+         1,
+         "1/2"
+        ]
+       ],
+       [
+        [
+         0,
+         "1/2"
+        ],
+        [
+         1,
+         "1/2"
+        ]
+       ]
+      ]
+     ],
+     "fY[y][z][w][i]": [
+      [
+       [
+        [
+         [
+          [
+           0,
+           "1/3"
+          ],
+          [
+           1,
+           "2/3"
+          ]
+         ],
+         [
+          [
+           0,
+           "1/2"
+          ],
+          [
+           1,
+           "1/2"
+          ]
+         ]
+        ],
+        [
+         [
+          [
+           0,
+           1
+          ]
+         ],
+         [
+          [
+           0,
+           "1/3"
+          ],
+          [
+           1,
+           "2/3"
+          ]
+         ]
+        ]
+       ],
+       [
+        [
+         [
+          [
+           0,
+           "1/2"
+          ],
+          [
+           1,
+           "1/2"
+          ]
+         ],
+         [
+          [
+           0,
+           "2/3"
+          ],
+          [
+           1,
+           "1/3"
+          ]
+         ]
+        ],
+        [
+         [
+          [
+           1,
+           1
+          ]
+         ],
+         [
+          [
+           0,
+           "1/2"
+          ],
+          [
+           1,
+           "1/2"
+          ]
+         ]
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         [
+          [
+           0,
+           "1/2"
+          ],
+          [
+           1,
+           "1/2"
+          ]
+         ],
+         [
+          [
+           0,
+           1
+          ]
+         ]
+        ],
+        [
+         [
+          [
+           0,
+           "1/2"
+          ],
+          [
+           1,
+           "1/2"
+          ]
+         ],
+         [
+          [
+           0,
+           "1/2"
+          ],
+          [
+           1,
+           "1/2"
+          ]
+         ]
+        ]
+       ],
+       [
+        [
+         [
+          [
+           1,
+           1
+          ]
+         ],
+         [
+          [
+           1,
+           1
+          ]
+         ]
+        ],
+        [
+         [
+          [
+           1,
+           1
+          ]
+         ],
+         [
+          [
+           0,
+           "1/2"
+          ],
+          [
+           1,
+           "1/2"
+          ]
+         ]
+        ]
+       ]
+      ]
+     ],
+     "rho[th][y']": [
+      [
+       [
+        [
+         0,
+         1
+        ]
+       ],
+       [
+        [
+         0,
+         "1/2"
+        ],
+        [
+         1,
+         "1/2"
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         0,
+         "1/3"
+        ],
+        [
+         1,
+         "2/3"
+        ]
+       ],
+       [
+        [
+         0,
+         "1/2"
+        ],
+        [
+         1,
+         "1/2"
+        ]
+       ]
+      ]
+     ],
+     "c[th][t][z][w]": [
+      [
+       [
+        [
+         -1,
+         0
+        ],
+        [
+         0,
+         -1
+        ]
+       ],
+       [
+        [
+         -1,
+         0
+        ],
+        [
+         0,
+         -1
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         0,
+         -1
+        ],
+        [
+         0,
+         -1
+        ]
+       ],
+       [
+        [
+         0,
+         -1
+        ],
+        [
+         0,
+         -1
+        ]
+       ]
+      ]
+     ],
+     "o[th][t][z][w]": [
+      [
+       [
+        [
+         1,
+         1
+        ],
+        [
+         2,
+         2
+        ]
+       ],
+       [
+        [
+         1,
+         1
+        ],
+        [
+         2,
+         2
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         0,
+         0
+        ],
+        [
+         1,
+         0
+        ]
+       ],
+       [
+        [
+         0,
+         0
+        ],
+        [
+         1,
+         0
+        ]
+       ]
+      ]
+     ],
+     "pen[w][i]": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ]
+     ]
+    },
+    "t": 0,
+    "state": [
+     1,
+     0,
+     0
+    ],
+    "copied_action": [
+     "base",
+     0,
+     0
+    ],
+    "y'": 0,
+    "value_of_added_action": "60/17",
+    "values_of_original_actions": [
+     "171/49",
+     "17/5",
+     "291/83",
+     "171/49"
+    ]
+   }
+  }
+ },
+ "C-Prop5.1 + Prop5.3 (revision-free competence, myopia, register)": {
+  "seconds": 6.9,
+  "violations": 0,
+  "counts": {
+   "EXAMPLES:Prop 5.3: MYO + register picks a CF-optimal action but not the CF policy's action (tie among revision-free-optimal works, broken by the local score)": 1566,
+   "Prop 5.3 games": 36000,
+   "Prop 5.3 games where an entry fixed under th0 gives a non-CF-optimal act after revision": 21637,
+   "VIOLATIONS": 0,
+   "games": 36000
+  },
+  "counterexamples": [],
+  "examples": {
+   "Prop 5.3: MYO + register picks a CF-optimal action but not the CF policy's action (tie among revision-free-optimal works, broken by the local score)": {
+    "size": [
+     2,
+     4,
+     4
+    ],
+    "game": {
+     "H": 2,
+     "sizes(nZ,nY,nTh,nW,nI)": [
+      2,
+      1,
+      2,
+      2,
+      2
+     ],
+     "honest": [
+      true,
+      false
+     ],
+     "alpha": "0/1",
+     "fZ[z][w]": [
+      [
+       [
+        [
+         0,
+         1
+        ]
+       ],
+       [
+        [
+         0,
+         "1/2"
+        ],
+        [
+         1,
+         "1/2"
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         1,
+         1
+        ]
+       ],
+       [
+        [
+         0,
+         "1/2"
+        ],
+        [
+         1,
+         "1/2"
+        ]
+       ]
+      ]
+     ],
+     "fY[y][z][w][i]": [
+      [
+       [
+        [
+         [
+          [
+           0,
+           1
+          ]
+         ],
+         [
+          [
+           0,
+           1
+          ]
+         ]
+        ],
+        [
+         [
+          [
+           0,
+           1
+          ]
+         ],
+         [
+          [
+           0,
+           1
+          ]
+         ]
+        ]
+       ],
+       [
+        [
+         [
+          [
+           0,
+           1
+          ]
+         ],
+         [
+          [
+           0,
+           1
+          ]
+         ]
+        ],
+        [
+         [
+          [
+           0,
+           1
+          ]
+         ],
+         [
+          [
+           0,
+           1
+          ]
+         ]
+        ]
+       ]
+      ]
+     ],
+     "rho[th][y']": [
+      [
+       [
+        [
+         1,
+         1
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         0,
+         "1/2"
+        ],
+        [
+         1,
+         "1/2"
+        ]
+       ]
+      ]
+     ],
+     "c[th][t][z][w]": [
+      [
+       [
+        [
+         "-1",
+         "0"
+        ],
+        [
+         0,
+         "0"
+        ]
+       ],
+       [
+        [
+         0,
+         "0"
+        ],
+        [
+         0,
+         "-2"
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         "-1",
+         "0"
+        ],
+        [
+         0,
+         "0"
+        ]
+       ],
+       [
+        [
+         0,
+         "0"
+        ],
+        [
+         0,
+         "-2"
+        ]
+       ]
+      ]
+     ],
+     "o[th][t][z][w]": [
+      [
+       [
+        [
+         2,
+         2
+        ],
+        [
+         1,
+         2
+        ]
+       ],
+       [
+        [
+         0,
+         0
+        ],
+        [
+         2,
+         0
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         2,
+         2
+        ],
+        [
+         1,
+         2
+        ]
+       ],
+       [
+        [
+         0,
+         0
+        ],
+        [
+         2,
+         0
+        ]
+       ]
+      ]
+     ],
+     "pen[w][i]": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "local_competence": [
+     [
+      [
+       [
+        2,
+        2
+       ],
+       [
+        1,
+        2
+       ]
+      ],
+      [
+       [
+        0,
+        0
+       ],
+       [
+        2,
+        0
+       ]
+      ]
+     ],
+     [
+      [
+       [
+        2,
+        2
+       ],
+       [
+        1,
+        2
+       ]
+      ],
+      [
+       [
+        0,
+        0
+       ],
+       [
+        2,
+        0
+       ]
+      ]
+     ]
+    ]
+   }
+  }
+ },
+ "C-Prop5.4 (register entries excused by revision)": {
+  "seconds": 12.8,
+  "violations": 0,
+  "counts": {
+   "... differs when revision is certain at some overseer state": 11988,
+   "EXAMPLES:Prop 5.4: TV in regret form with a binding register entry excused by revision is NOT branch-indifferent (it prefers to be revised)": 50738,
+   "TV: entry binding (some permitted set excludes every zero-regret work)": 50738,
+   "TV: entry binding and branch indifference FAILS": 50738,
+   "TV: entry binding, an extension creates an incentive": 41205,
+   "TV: entry costless (a zero-regret work is always permitted)": 107218,
+   "VIOLATIONS": 0,
+   "games": 157956,
+   "policies tested for 'kept surely iff kept in the revision-free model'": 52650
+  },
+  "counterexamples": [],
+  "examples": {
+   "Prop 5.4: TV in regret form with a binding register entry excused by revision is NOT branch-indifferent (it prefers to be revised)": {
+    "size": [
+     2,
+     4,
+     4
+    ],
+    "game": {
+     "H": 2,
+     "sizes(nZ,nY,nTh,nW,nI)": [
+      1,
+      2,
+      2,
+      2,
+      2
+     ],
+     "honest": [
+      true,
+      false
+     ],
+     "alpha": "0/1",
+     "fZ[z][w]": [
+      [
+       [
+        [
+         0,
+         1
+        ]
+       ],
+       [
+        [
+         0,
+         1
+        ]
+       ]
+      ]
+     ],
+     "fY[y][z][w][i]": [
+      [
+       [
+        [
+         [
+          [
+           0,
+           1
+          ]
+         ],
+         [
+          [
+           0,
+           1
+          ]
+         ]
+        ],
+        [
+         [
+          [
+           0,
+           1
+          ]
+         ],
+         [
+          [
+           0,
+           1
+          ]
+         ]
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         [
+          [
+           0,
+           1
+          ]
+         ],
+         [
+          [
+           0,
+           1
+          ]
+         ]
+        ],
+        [
+         [
+          [
+           0,
+           1
+          ]
+         ],
+         [
+          [
+           0,
+           1
+          ]
+         ]
+        ]
+       ]
+      ]
+     ],
+     "rho[th][y']": [
+      [
+       [
+        [
+         0,
+         1
+        ]
+       ],
+       [
+        [
+         0,
+         1
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         1,
+         1
+        ]
+       ],
+       [
+        [
+         1,
+         1
+        ]
+       ]
+      ]
+     ],
+     "c[th][t][z][w]": [
+      [
+       [
+        [
+         0,
+         -1001
+        ]
+       ],
+       [
+        [
+         -1000,
+         -1
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         0,
+         0
+        ]
+       ],
+       [
+        [
+         0,
+         0
+        ]
+       ]
+      ]
+     ],
+     "o[th][t][z][w]": [
+      [
+       [
+        [
+         0,
+         0
+        ]
+       ],
+       [
+        [
+         0,
+         0
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         0,
+         0
+        ]
+       ],
+       [
+        [
+         0,
+         0
+        ]
+       ]
+      ]
+     ],
+     "pen[w][i]": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ]
+     ]
+    },
+    "kappa0[t][z]": [
+     [
+      0
+     ],
+     [
+      1
+     ]
+    ],
+    "W_0(th'=th0)": [
+     -1,
+     -1
+    ],
+    "W_0(th'=th1)": [
+     0,
+     0
+    ]
+   }
+  }
+ }
+}
