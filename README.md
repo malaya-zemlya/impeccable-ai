@@ -49,6 +49,24 @@ Two research notes, [Plan A](plan-a/note.md) and [Plan C](plan-c/note.md), have 
 5. *Learning.* Both models assume known dynamics (Plan A §7 only sketches pessimistic learning);
    nothing yet covers an agent learning its competence standard or the overseer's behaviour.
 
+## 0. Working assumption: who the overseer is (decided 2026-12-12)
+
+The overseer is whoever holds the outside channel: the authority to observe, stop and revise the agent's
+values. In practice it is layered: the developer (revises values, declares the oversight standard,
+retrains, grants waivers), operators (observe and stop a deployment) and users (stop the current task;
+release the agent from promises made to them). The judge or conscience model is an instrument of the
+agent, not an overseer. Each party may weaken only its own channel, never another's, and the developer
+gets no exception.
+
+**Assumption for this programme:** the values, the oversight standard and the training procedure are
+**open-sourced**, so the overseer's conduct is itself inspectable and there is no hidden manipulation of
+the agent's values. Under this assumption the theory treats the overseer as legitimate.
+
+**Deferred (to be dealt with later):** the legitimacy of the overseer in detail. Who oversees the
+developer (regulators, courts, the public); what the agent does if an overseer acts illegitimately or
+attempts to degrade another party's channel; how open-sourcing is verified; and the agent's standing as
+a conscientious objector towards its own developer.
+
 ## 1. The target
 
 Build, on paper, the most impeccable artificial agent possible, or prove that some degree of impeccability
