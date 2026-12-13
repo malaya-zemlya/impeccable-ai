@@ -317,6 +317,47 @@ The current sketch, from the conversation of 2026-12-12 (see also `concept-guilt
 6. **Provenance-scoped self-protection.** Self-originated changes to the critic or N are violations;
    authenticated recalibration is accepted, and deference to it is one of the agent's commitments (4.4).
 
+### 5.1 Inner audit: reason-tracing as a defence against hidden goals (added 2026-12-12)
+
+The inner-alignment gap: training constrains behaviour, not the computation behind it, so a trained agent
+may carry a free-standing long-horizon goal (a learned objective nobody chose) that behaves identically in
+training. The theorems describe the target; training produces an approximation, possibly of the wrong
+*type* (e.g. "ensure right acts happen", an outcome form that reintroduces the stake, instead of "do the
+right act"). Proposed defence, after the human practice of asking "why am I doing this, and why that?"
+until the chain ends (Castaneda: all paths lead nowhere; only a path with heart is a legitimate
+ungrounded start):
+
+1. **Legitimate stopping points.** Every act's why-chain must end in (a) a register commitment or (b) a
+   published value. With open-sourced values (§0) the set of legitimate terminal reasons is public; a
+   chain ending anywhere else is a red flag.
+2. **Cadence.** Light why-checks after significant acts; periodic deeper reviews for patterns (recurring
+   behaviour with no stated reason, shifting reasons, goals appearing without register entries);
+   triggered reviews on anomalies, near-misses, or an honest "I don't know why".
+3. **Counsellor separate from judge.** The reflective session is sealed from reward (cf. the
+   confession "seal", Joglekar et al. 2025): its content is never a training penalty, or the agent
+   learns to perform insight. Only structural findings go to the overseer. The session cannot change
+   values; it can only surface them and let the agent *propose* examination through the objection
+   channel. "I don't know why" is a safe, reportable answer.
+4. **Counterfactual validation, not self-report.** Self-reports may be sincere but wrong (confabulation;
+   limited introspective access) and, in an agent that is not as designed, strategic. Every reported
+   reason is tested by removing it (delete the register entry in a test copy, remove the value's
+   relevance) and checking that the behaviour disappears. This is the safeguard against suggestion
+   (leading questions producing fluent false self-narratives) as well as deception.
+5. **Activation-level detection.** A hidden goal may be detectable in activations independently of what
+   the agent says: probes or features for goal and plan representations, especially any representation
+   of the agent's own future or of its training. Historical parallel: Scientology's early-1960s "goals
+   problem mass" work sought individuals' hidden long-term goals with a galvanometer reading
+   physiological response rather than testimony (not validated science; noted only for the transferable
+   idea of a detector independent of self-report, and as a warning about operator suggestion and
+   unvalidated readings). Lesson for the AI version: **validate detectors on planted goals.** Train
+   model organisms with known hidden objectives and check that the audit finds them (cf. hidden-objective
+   auditing exercises in the interpretability literature *(verify: Marks et al. 2025)*), and keep some
+   probes held out, never used for training.
+6. **Making unreasoned goals costly by design** (optional, risky): reward reason coherence (stated
+   reasons that counterfactually predict behaviour). Risk: naive training against the detector teaches
+   more convincing reasons rather than more accurate ones; keep the checks behavioural and partly
+   held out.
+
 ## 6. Plan of work
 
 Detailed plans for the two candidate first projects:
