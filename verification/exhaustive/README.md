@@ -36,6 +36,27 @@ uv run python verification/exhaustive/mutation_tests.py
 uv run pytest -v -p no:cacheprovider verification/exhaustive/test_exhaustive.py
 ```
 
+Plan D (`plan-d-oversight/design.md`, commit 75610b2), written from the memo's definitions alone;
+nothing is imported from `plan-d-oversight/` or `verification/scripts/`. Results:
+[`results.md` §5](results.md#5-plan-d).
+
+```sh
+# Plan D: Theorem 3.1 (exhaustive families E1, E2 and random games), the register condition,
+# the alpha bound of section 2.5, Proposition 2.3's baselines and every named game
+uv run python verification/exhaustive/plan_d_checks.py            # writes results_plan_d.json
+uv run python verification/exhaustive/plan_d_checks.py --quick    # reduced sweep, a few seconds
+
+# Plan D mutation tests: ten false statements that the checks must reject
+uv run python verification/exhaustive/plan_d_mutations.py
+
+# Plan D reduced sweeps, existence checks and mutations as a pytest suite (about 10 seconds)
+uv run pytest -v -p no:cacheprovider verification/exhaustive/test_plan_d_exhaustive.py
+```
+
+Plan D files: `plan_d_core.py` (the overseen game with an apparatus, the duty, plans K0/K1/K1z/K2,
+rules MYO/TV/CF/CFfr, the alternative duties of §§2.1–2.12, and the named games),
+`plan_d_checks.py`, `plan_d_mutations.py`, `test_plan_d_exhaustive.py`, `results_plan_d.json`.
+
 Options for the three main scripts:
 
 - `--quick` runs a reduced sweep (10 to 30 seconds each) and writes `results_*_quick.json`.

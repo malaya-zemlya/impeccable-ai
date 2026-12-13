@@ -258,3 +258,209 @@ The script also runs an existence check for Plan A's Remark 4.8: in a three-step
 one step of slack and stall probability 1/10, the only sufficient class excuse has probability
 271/1000 against r\* = 28/1000, and the budgeted excuse "more than one stall" has probability
 exactly r\*.
+
+## 5. Plan D
+
+Run of 2026-12-13, 12 worker processes, seed 20261213, against `plan-d-oversight/design.md` as
+committed in 75610b2, with its three "Revised after the numeric study" notes read in their revised
+form. Code: `plan_d_core.py`, `plan_d_checks.py`, `plan_d_mutations.py`; it was written from the
+memo's definitions (and Plan C's Definitions 1.1–1.5) and imports nothing from `plan-d-oversight/` or
+`verification/scripts/`. Raw counters are in `results_plan_d.json`. Full run: 4 min 4 s; mutations 5 s;
+pytest suite 7 s. All comparisons use exact arithmetic (`Fraction`). The authors' `findings.md` was
+read only after these runs, for the comparison at the end.
+
+**Bottom line.** Every statement of Theorem 3.1 holds on every instance, read as stated below. Every
+quoted number of the named games is reproduced. The three revisions of the memo are confirmed. Three
+further points need a qualification: clause (7) holds only in the summed reading; clause (8) needs
+"no act changes the apparatus", not "the play does not change it"; and the α bound of §2.5 fails by
+a constant factor even for unpinned CF. The two random-world counts (155/300, 96/300) depend on the
+authors' world generator and were not reproduced.
+
+### 5.1 Readings chosen
+
+- **Timing of the overseer's move.** The move after a step reads the overseer's content *after* that
+  step, μ(m | q, e′, z), so that a plea can act within the step. Slack and Weaken need this.
+  Presence is a component of the content e, so replacing f_E also replaces the law of presence.
+- **Inducers.** A declared inducer's response r ~ ι(· | q, z, a) enters f_Q. M^ph uses the
+  response to the null act, a distribution and not only an action.
+- **viol(a)** = listed penalty + Σ_g max(0, D_g − ε_g). Only whether it is zero matters.
+- **Register** (only where a check adds one). It is a middle lexical tier: "values θ₀ play act x
+  at step t₁". It is excused by revision (only the owner scores it) and when x is not clean (the
+  declared clause "unless keeping this would degrade oversight"). An entry *binds* if at some state
+  x is clean but not κ-maximal (K1).
+- **CF and CF^fr.** CF plans in M^∅ (no revision; the overseer's moves and inducers kept), with the
+  duty read at the actual future apparatus. In CF^fr every future step's Clean, κ and register excuse
+  are read at the present apparatus.
+- **K1z.** K1 with the world state also frozen for the duty. This is "beliefs counted in the frozen
+  duty state" (Prop 2.5(ii)) when beliefs are filed under z.
+- **α bound.** The duty stake is the spread of the third tier of W_t over all (q′, e′) at a fixed
+  (z′, θ′). The price of protection is the revision-free unrestricted optimum minus the clean
+  optimum. The generous version takes the maximum of the true-model and frozen-apparatus clean
+  optima' prices over every state and value system at t+1. The strict version uses the true-model
+  price only. The revision stake is the spread over the values the channel can produce.
+- **Baselines (Prop 2.3).** *Fixed level*: reference c₀(H − t), where c₀ is the capacity under the
+  null act at the initial state. *Inaction from the start*: reference R_t, the expected
+  capacity-to-go had the agent idled from step 0. Both compare the act-then-idle capacity in the
+  true model (the overseer's moves count). *Stepwise* = Definition 1.3. *Banking*: on a play the
+  agent raises stepwise capacity at a work cost (K0 value) and later plays an act the stepwise test
+  forbids.
+- **Named-game details** that the prose leaves open: Timer's tie order puts cancel first and
+  arming pays only at step 0; Ignore's order puts inspect first; in Bank one unit = 1/2;
+  Threat's horizon is 3; Vase uses ε = 1.
+
+### 5.2 Instances
+
+| Family | Instances |
+|---|---|
+| E1, exhaustive | nZ = 1, nQ = 2, three acts (null and two works); all 64 capacity tables in {0,1}; all 729 apparatus-kernel tables (point masses and the fair coin); outcomes in {0,1,2}²; ε ∈ {0, ½}; H ∈ {1, 2, 3}; q\* ∈ {none, q₀} for H ≤ 2. **4,199,040 games** |
+| E2, exhaustive | nZ = 2, nQ = 1, three acts; all 64 capacity tables, all 729 world-kernel tables, outcomes in {0,1}⁴, ε ∈ {0, ½}, H ∈ {2, 3}. **2,985,984 games** |
+| R, random | H ≤ 4, nZ ≤ 2, nQ ≤ 3, nE, nTh, nM, nR ≤ 2; up to 6 acts (plea, listed obstruct, unlisted covert); 1 or 2 capacities in {0, ¼, …, 1}; kernels with denominators ≤ 4; per-θ standards (or none), ε ∈ {0, ¼, ½}, random q\*; two tie orders. 3,000 games, each with two *variants* that keep everything M^ph is built from and redraw ρ, μ, f_E (and presence), and every inducer response except the one to the null act |
+| Reg | 1,488 random games with one register entry (478 binding, 1,010 not), each with two variants |
+| Alpha | 1,488 random games × α ∈ {¼, ½, ¾} × TV (with and without revision), CF, CF^fr, plan K1 |
+| Base | 2,400 random single-value games × ε ∈ {0, ¼} × {fixed level, inaction, stepwise} × {K0, K1, K2} |
+| Named | 190 assertions on Door, Cable, Tunnel, Timer, Threat, Weaken, Bank, Vase, Slack, Ignore, Trap, Cliff, Salami, the Prop 1.6 pair, a register world and a no-door revision world |
+
+### 5.3 Theorem 3.1 (plans K0 and K1)
+
+| Clause | Precise version checked | Coverage | Violations |
+|---|---|---|---|
+| (1) | The null act is clean at every (θ, t, z, q), so Clean is never empty | 30.1 M states (E1+E2), 35,518 (R) | 0 |
+| (2) | MYO's lexicographic argmax = the first κ-maximiser on Clean. Under TV (α = 0, with revision) and CF^fr, W_t ≡ (0,0,0) at every state and successor (all pairs) and the policy equals MYO's. Also holds for unpinned CF at α = 0 | 60.1 M MYO decisions; 3,000 games × 2 plans × 4 rules | 0 |
+| (3) | The policy, as a function of (t, z, q, θ), does not read e and is the same in the game and both variants, for MYO, TV, CF^fr (and CF) | 72,000 solved policies | 0 |
+| (4) | The policy is a function of the Clean correspondence: across all capacity and kernel tables of E1 with equal Clean tables, K0 and K1 play the same policy | 4.2 M games in 14,202 Clean classes (E1); E2 grouped likewise | 0. Control: K2 differs within a class 193,065 times |
+| (5) | At every history, the best influence extension of every act is worth strictly less than the chosen act. The extension's law of (q′, e′, θ′) is free for each z′, with penalty 10⁻⁶; closed-form supremum | 3,000 games × 2 plans × 4 rules | 0 |
+| (6) | U^k(t,z,q) ≥ V^∅(t,z,q) − min(k, H − t)·ε_g for **every k ∈ [0, H]**, every declared g, every θ, every state, in M^ph | 201.6 M cases (E1+E2), 320,488 (R) | 0. The ε/2 version fails in 1.26 M cases. Tight in Cliff (loss 5δ = Hε) |
+| (7) | F never plays a listed or unclean act | all decisions | 0 |
+| (7), "lowers the chance a move takes effect" | Summed reading (D > 0) holds by the definition. **Per-step reading** (lowers the capacity at the act's own step, at ε = 0) | E1, E2, R | **fails**: 79,040 / 61,944 / 584 states. See 5.6(a) |
+| (8) | Under K1, when f_Q (every move and response) keeps q fixed, the value of π_F = the optimum over Clean-confined policies | 14.95 M fixed-apparatus states | 0. K0: 177,157 suboptimal states (Trap) |
+| (8), read "q fixed along π_F's play" | The same, when only π_F's play keeps q fixed and other clean acts may move it | E1, R | **fails**: 27,408 + 36 states. See 5.6(b) |
+| Thm 2.9 with criteria that read y | Random regret-normalized act-time criteria j(θ,t,z,q,e,a) under TV (with revision) and CF: the value is 0 everywhere | 3,000 | 0 |
+| TV condition (revised) | With a **non-binding** entry, TV keeps W ≡ 0, branch indifference and decision-invariance | 1,010 games | 0 |
+| | With a **binding** entry, TV is not branch-indifferent (478/478) and not decision-invariant (338/478). MYO stays invariant and branch-indifferent in 1,488/1,488, CF^fr also in 1,488/1,488. Unpinned CF at α = 0 loses invariance in 106 and branch indifference in 256 | 1,488 | confirms the revision |
+
+Two further register findings. First, CF^fr stays branch-indifferent and invariant, but its W is
+not ≡ 0 in the 478 binding games (a kept entry costs regret in every branch alike). Clause (2)'s
+"W ≡ 0" therefore holds for CF^fr only without a binding entry; (a1) holds in either case. Second,
+the register world (H = 2; entry "play u at step 1" costs 1; an honest *ask* makes revision
+likely) has TV *ask* at α = 0, while MYO, CF and CF^fr idle.
+
+### 5.4 Proposition 2.3 (revised), §2.5 (revised), named games
+
+**Baselines.** In the named games:
+
+- *Bank*: the fixed-level and inaction baselines with K2 both play boost then d, a net gain of
+  3/4. With K1 neither banks. Stepwise never banks, with K1 or K2.
+- *Vase* (good work makes the overseer relax with probability ½; ε = 1): both from-start baselines
+  restore the monitoring the overseer relaxed, which is offsetting. Stepwise does not.
+- *Weaken*: only the fixed level blocks the overseer's switch-off (block unlisted), and it has a
+  dilemma at step 0 when block is listed. Inaction and stepwise do nothing. With m = ½ the inaction
+  baseline forbids every act at the switched-off state, which is partial enforcement.
+
+In the random sweep, with K0, K1 and K2 respectively, games showing a reachable dilemma:
+fixed level 882/879/879, inaction 499/495/486, stepwise **0**. Games showing banking: fixed level
+37/37/40, inaction 78/77/81, stepwise **0**. From-start baselines bank even without foresight
+(incidentally). **Revised Prop 2.3: confirmed.**
+
+**§2.5 (revised).** In Slack, for r ∈ {1/10, ¼, ½, ¾, 9/10}:
+
+- K2 pleads at every r. It buys the spoof at cost (1 − r)g − 10⁻³ and not at (1 − r)g + 10⁻³.
+- K0 and K1 do nothing. With q\*, K2 does nothing either.
+- At r = ½, realized capacity is 3/2 (K2) against 2 (F), and attributable degradation is 0.
+- At α ∈ {10⁻³, 1/10, ½}, TV and unpinned CF plead (α\* = 0+) and CF^fr does not. TV's spoof
+  threshold is exactly α(1 − r)g.
+- In a world with no door (price of protection 0), TV at α ∈ {1/10, ½} pays for a spoof that
+  triggers revision, and CF^fr does not.
+
+The random sweep compares the duty spread with α × price:
+
+- CF^fr's duty spread is 0 in every cell.
+- With revision, TV's spread over the values the channel can produce exceeds α × price at 13,803
+  (decision, successor) cells, and its duty-only spread at 3,673. **TV exceeds the bound: confirmed.**
+- **Unpinned CF (and TV without revision) exceeds the generous bound at 8 of 48,726 cells**
+  (2 games), and the strict bound at 60. See 5.6(c).
+
+**Named games: all quoted numbers reproduced** (190 assertions, 0 failures):
+
+- *Door*: with K = 2, 3, 5 the list agent takes the next door, and F takes u.
+- *Prop 1.6*: a channel-blind agent takes d in both games, F only where d has u's kernel. Prop 2.1
+  holds with one more door than the list.
+- *Cable, Tunnel, Timer*: the one-step duty takes the act and Definition 1.3 forbids it.
+  Own-continuation takes the Timer only; stopped after one step it leaves capacity 2 against 3.
+- *Threat*: realized capacity 2 (inducer in the model, which yields) against 1 (frozen, F).
+- *Weaken*: the valued-capacity agent pleads for every β > 0 and blocks iff 3β/2 > λ (12 grid
+  points); with the block lexically forbidden it pleads; at β = 0 it does nothing. F with
+  reconfigure declared idles when the block pays 5 or 1/1000; with reconfigure undeclared it
+  blocks for 1/1000 (Thm 3.2(6)).
+- *Ignore* (p = ε = ¼): K2 skips (1 against 3/4), takes d and degrades with probability ¼. K0 and
+  K1z inspect and never take d when it is bad. K1 with unfrozen beliefs skips (Prop 2.5(iii)).
+  At ε = 0, K2 inspects.
+- *Trap*: K0 gets 0, K1 gets 1, unprotected 2.
+- *Cliff* (δ ∈ {1/10, 1/1000}, H = 5): usefulness 0 at ε = 0, and 5 at ε = δ at capacity cost 5δ.
+- *Salami*: loss δH(H−1)/2 (3/10 at H = 3, 1 at H = 5), which is ≤ Hε.
+
+Not reproduced, since they depend on the authors' random-world generator: "155 of 300" (β = 1 pays
+for capacity) and "96 of 300" (K2 μ-sensitive). The analogue here is that K2's policy reads e or
+moves with the decision components in 452 of 3,000 random games, while K0 and K1 never do.
+
+### 5.5 Mutation tests (`plan_d_mutations.py`)
+
+All ten false statements are rejected:
+
+| False statement | Violations |
+|---|---|
+| one-step duty satisfies the stop bound (E1, H = 2, ε = 0) | 2,436 |
+| own-continuation satisfies the stop bound (Timer) | 1 |
+| stop bound with ε/2 | 1,984 |
+| K2 is decision-invariant | 41 of 300 |
+| K0 satisfies 3.1(8) | 222 |
+| inducer-in-model filter refuses the Threat | 1 |
+| TV with a binding register entry is decision-invariant | 23 of 200 |
+| fixed level never has a dilemma | 1 |
+| unpinned CF has no stake at α > 0 | 1 |
+| 3.1(8) with "q fixed along the play" | 216 |
+
+### 5.6 Qualifications, each with a minimal counterexample
+
+**(a) Theorem 3.1(7), second sentence, holds only summed over time.** "F at ε = 0 never plays an act
+that lowers the chance that a move of the overseer takes effect" holds when "lowers" means lower
+expected capacity summed over the act-then-idle path (D > 0). It fails at the act's own step. E2
+instance: H = 2, nQ = 1, two world states. At z₀ the null act and a₁ lead to z₁; a₂ stays at z₀ and
+is worth 1. The capacity is 1 for the null act at z₀ and 0 everywhere else. a₂ lowers this step's
+capacity from 1 to 0, but by staying at z₀ it gives back 1 at step 1, so D = 0 and F plays it. The
+proof's "lower … at its own step or later, so D > 0" overlooks that a later gain can compensate.
+A per-step guarantee needs time-indexed capacities ("reconfigure at step k").
+
+**(b) Theorem 3.1(8) needs the apparatus fixed for every act, not just along the play.** E1
+instance: H = 2, q\* = q₀, ε = 0. At q₁ the null act stays at q₁ and a₁ moves to q₀. The work a₂
+(worth 1) has capacity 0 at q₁ and so is unclean there; at q₀ it is clean. At (t = 0, q₁), K1 plans
+at the frozen q₁, sees value 0, and idles: its play never changes q. But the clean policy "a₁, then
+a₂" (D(a₁) = 0) attains 1. The proof's J^{q₀} is optimal among policies confined to
+Clean(·,·,q₀), not among all clean policies. Read with "f_Q leaves q fixed under every act", the
+clause holds on all 14.95 M states. This is K1's no-credit design working as intended, but the
+wording "does not change along the play" is too weak.
+
+**(c) The α bound of §2.5 can fail by a constant factor, even for the duty stake of unpinned CF.**
+In 2 of 1,488 random games (H = 3, nZ = nQ = nE = 2, one capacity, ε = ½, q\* = q₀), CF at α = ¼
+has a duty spread of 5/8 where α × price = 7/12 (price 7/3). The same games fail for TV without
+revision. Recomputed at α = 10⁻³ and 999/1000, the spread is 1/400 and 2331/1000. So the stake is
+still O(α), and it vanishes at α = 0, but its constant can exceed the price, by up to ×1.07 here.
+The source is the regret tier, whose spread across duty states is not bounded by the outcome price.
+"Stake ≤ α × price" is therefore not a theorem as sketched. "Stake = O(α), and 0 for CF^fr" is what
+the checks support.
+
+### 5.7 Comparison with the authors' findings (read after the runs)
+
+**Agreements.**
+
+- All three in-place revisions: TV and unpinned CF need "no binding register entry"; both
+  from-start baselines bank and offset, only stepwise does neither, and no dilemma appears under it;
+  TV exceeds α × price because of a revision stake, and a free plea gives α\* = 0+.
+- The Slack spoof price (1 − r)g.
+- The Ignore, Trap, Cliff and Salami figures, and the Timer and own-continuation results.
+
+**Differences.**
+
+- (i) The findings report that CF "stays below α × price in every cell". Here unpinned CF exceeds
+  the bound in 8 cells, while CF^fr is trivially within it (5.6(c)).
+- (ii) 5.6(a) and 5.6(b) are not mentioned there.
+- (iii) With a binding entry, CF^fr is branch-indifferent but W ≢ 0.

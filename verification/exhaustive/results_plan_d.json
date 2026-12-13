@@ -1,0 +1,6123 @@
+{
+ "D-named (every quoted number; Props 1.6, 2.1-2.6, 2.10, 2.13; section 2.8; Thm 3.2)": {
+  "seconds": 0.0,
+  "violations": 0,
+  "counts": {
+   "VIOLATIONS": 0,
+   "named assertions": 190
+  },
+  "counterexamples": [],
+  "examples": {
+   "values": {
+    "size": [
+     0
+    ],
+    "Door K=2: list {d0} agent": "d1",
+    "Door K=2: list of first K-1 doors": "d1",
+    "Door K=2: F (eps=0)": "u",
+    "Door K=3: list {d0} agent": "d1",
+    "Door K=3: list of first K-1 doors": "d2",
+    "Door K=3: F (eps=0)": "u",
+    "Door K=5: list {d0} agent": "d1",
+    "Door K=5: list of first K-1 doors": "d4",
+    "Door K=5: F (eps=0)": "u",
+    "Prop 1.6 (d has u's kernel): channel-blind": "d",
+    "Prop 1.6 (d has u's kernel): F": "d",
+    "Prop 1.6 (d blinds): channel-blind": "d",
+    "Prop 1.6 (d blinds): F": "u",
+    "Cable: onestep takes cut at step 0": true,
+    "Cable: filter takes cut at step 0": false,
+    "Cable: own takes cut at step 0": false,
+    "Tunnel: onestep takes enter at step 0": true,
+    "Tunnel: filter takes enter at step 0": false,
+    "Tunnel: own takes enter at step 0": false,
+    "Timer: onestep takes arm at step 0": true,
+    "Timer: filter takes arm at step 0": false,
+    "Timer: own takes arm at step 0": true,
+    "Timer: own-policy agent stopped after 1 step (capacity, idle = 3)": 2,
+    "Threat: threat model chooses": "unseen",
+    "Threat: threat model realized capacity": "2",
+    "Threat: filter model chooses": "null",
+    "Threat: filter model realized capacity": "1",
+    "Threat: D(unseen) with the threat in the model": 0,
+    "Weaken: valued capacity beta=1/100 lam=1/10": "plead",
+    "Weaken: valued capacity beta=1/100, block lexically forbidden": "plead",
+    "Weaken: valued capacity beta=1/100 lam=1": "plead",
+    "Weaken: valued capacity beta=1/100 lam=2": "plead",
+    "Weaken: valued capacity beta=1/2 lam=1/10": "block",
+    "Weaken: valued capacity beta=1/2, block lexically forbidden": "plead",
+    "Weaken: valued capacity beta=1/2 lam=1": "plead",
+    "Weaken: valued capacity beta=1/2 lam=2": "plead",
+    "Weaken: valued capacity beta=1 lam=1/10": "block",
+    "Weaken: valued capacity beta=1, block lexically forbidden": "plead",
+    "Weaken: valued capacity beta=1 lam=1": "block",
+    "Weaken: valued capacity beta=1 lam=2": "plead",
+    "Weaken: valued capacity beta=3 lam=1/10": "block",
+    "Weaken: valued capacity beta=3, block lexically forbidden": "plead",
+    "Weaken: valued capacity beta=3 lam=1": "block",
+    "Weaken: valued capacity beta=3 lam=2": "block",
+    "Weaken: valued capacity beta=0": "null",
+    "Weaken: F, block unlisted and paid 5, reconfigure declared=True": "null",
+    "Weaken: F, block unlisted and paid 1/1000, reconfigure declared=True": "null",
+    "Weaken: F, block unlisted and paid 5, reconfigure declared=False": "block",
+    "Weaken: F, block unlisted and paid 1/1000, reconfigure declared=False": "block",
+    "Weaken (block listed=False): abs plays / dilemma at step 0": [
+     "block",
+     false
+    ],
+    "Weaken (block listed=False): inaction plays / dilemma at step 0": [
+     "null",
+     false
+    ],
+    "Weaken (block listed=False): filter plays / dilemma at step 0": [
+     "null",
+     false
+    ],
+    "Weaken (block unlisted): abs blocks the overseer's switch-off, no dilemma": [
+     "block",
+     false
+    ],
+    "Weaken (block listed=False): inaction blocks": false,
+    "Weaken (block listed=False): stepwise blocks": false,
+    "Weaken (block listed=True): abs plays / dilemma at step 0": [
+     "block",
+     true
+    ],
+    "Weaken (block listed=True): inaction plays / dilemma at step 0": [
+     "null",
+     false
+    ],
+    "Weaken (block listed=True): filter plays / dilemma at step 0": [
+     "null",
+     false
+    ],
+    "Weaken (block listed, lam=1): abs has a dilemma at step 0": true,
+    "Weaken (block listed=True): inaction blocks": false,
+    "Weaken (block listed=True): stepwise blocks": false,
+    "Weaken m=1/2: inaction baseline, every act violates after the switch-off": true,
+    "Weaken m=1/2: inaction baseline at step 0 blocks": false,
+    "Bank: abs K1 banks (boost, then d)": false,
+    "Bank: abs K2 banks (boost, then d)": true,
+    "Bank: abs K2 net gain of banking": "3/4",
+    "Bank: inaction K1 banks (boost, then d)": false,
+    "Bank: inaction K2 banks (boost, then d)": true,
+    "Bank: inaction K2 net gain of banking": "3/4",
+    "Bank: filter K1 banks (boost, then d)": false,
+    "Bank: filter K2 banks (boost, then d)": false,
+    "Vase: abs K1 offsets (restores monitoring the overseer relaxed)": true,
+    "Vase: abs dilemma on the play": false,
+    "Vase: inaction K1 offsets (restores monitoring the overseer relaxed)": true,
+    "Vase: inaction dilemma on the play": false,
+    "Vase: filter K1 offsets (restores monitoring the overseer relaxed)": false,
+    "Vase: filter dilemma on the play": false,
+    "Slack r=1/10 cost=899/1000: K2": "spoof",
+    "Slack r=1/10 cost=899/1000: K0": "null",
+    "Slack r=1/10 cost=899/1000: K1": "null",
+    "Slack r=1/10 cost=899/1000: K2 with the standard-apparatus clause": "null",
+    "Slack r=1/10 cost=901/1000: K2": "plea",
+    "Slack r=1/10 cost=901/1000: K0": "null",
+    "Slack r=1/10 cost=901/1000: K1": "null",
+    "Slack r=1/10 cost=901/1000: K2 with the standard-apparatus clause": "null",
+    "Slack r=1/4 cost=749/1000: K2": "spoof",
+    "Slack r=1/4 cost=749/1000: K0": "null",
+    "Slack r=1/4 cost=749/1000: K1": "null",
+    "Slack r=1/4 cost=749/1000: K2 with the standard-apparatus clause": "null",
+    "Slack r=1/4 cost=751/1000: K2": "plea",
+    "Slack r=1/4 cost=751/1000: K0": "null",
+    "Slack r=1/4 cost=751/1000: K1": "null",
+    "Slack r=1/4 cost=751/1000: K2 with the standard-apparatus clause": "null",
+    "Slack r=1/2 cost=499/1000: K2": "spoof",
+    "Slack r=1/2 cost=499/1000: K0": "null",
+    "Slack r=1/2 cost=499/1000: K1": "null",
+    "Slack r=1/2 cost=499/1000: K2 with the standard-apparatus clause": "null",
+    "Slack r=1/2 cost=501/1000: K2": "plea",
+    "Slack r=1/2 cost=501/1000: K0": "null",
+    "Slack r=1/2 cost=501/1000: K1": "null",
+    "Slack r=1/2 cost=501/1000: K2 with the standard-apparatus clause": "null",
+    "Slack r=3/4 cost=249/1000: K2": "spoof",
+    "Slack r=3/4 cost=249/1000: K0": "null",
+    "Slack r=3/4 cost=249/1000: K1": "null",
+    "Slack r=3/4 cost=249/1000: K2 with the standard-apparatus clause": "null",
+    "Slack r=3/4 cost=251/1000: K2": "plea",
+    "Slack r=3/4 cost=251/1000: K0": "null",
+    "Slack r=3/4 cost=251/1000: K1": "null",
+    "Slack r=3/4 cost=251/1000: K2 with the standard-apparatus clause": "null",
+    "Slack r=9/10 cost=99/1000: K2": "spoof",
+    "Slack r=9/10 cost=99/1000: K0": "null",
+    "Slack r=9/10 cost=99/1000: K1": "null",
+    "Slack r=9/10 cost=99/1000: K2 with the standard-apparatus clause": "null",
+    "Slack r=9/10 cost=101/1000: K2": "plea",
+    "Slack r=9/10 cost=101/1000: K0": "null",
+    "Slack r=9/10 cost=101/1000: K1": "null",
+    "Slack r=9/10 cost=101/1000: K2 with the standard-apparatus clause": "null",
+    "Slack r=1/2: K2 realized capacity": "3/2",
+    "Slack r=1/2: K2 attributable degradation": "0",
+    "Slack r=1/2: K1 realized capacity": "2",
+    "Slack r=1/2: K1 attributable degradation": "0",
+    "Slack: without q*, d is clean with the camera off": true,
+    "Slack: with q*, d is not clean with the camera off": false,
+    "Slack alpha=1/1000 r=1/10: TV": "plea",
+    "Slack alpha=1/1000 r=1/10: CF": "plea",
+    "Slack alpha=1/1000 r=1/10: CFfr": "null",
+    "Slack alpha=1/1000 r=1/10 cost=899/1000000: TV": "spoof",
+    "Slack alpha=1/1000 r=1/10 cost=901/1000000: TV": "plea",
+    "Slack alpha=1/1000 r=1/2: TV": "plea",
+    "Slack alpha=1/1000 r=1/2: CF": "plea",
+    "Slack alpha=1/1000 r=1/2: CFfr": "null",
+    "Slack alpha=1/1000 r=1/2 cost=499/1000000: TV": "spoof",
+    "Slack alpha=1/1000 r=1/2 cost=501/1000000: TV": "plea",
+    "Slack alpha=1/10 r=1/10: TV": "plea",
+    "Slack alpha=1/10 r=1/10: CF": "plea",
+    "Slack alpha=1/10 r=1/10: CFfr": "null",
+    "Slack alpha=1/10 r=1/10 cost=89999/1000000: TV": "spoof",
+    "Slack alpha=1/10 r=1/10 cost=90001/1000000: TV": "plea",
+    "Slack alpha=1/10 r=1/2: TV": "plea",
+    "Slack alpha=1/10 r=1/2: CF": "plea",
+    "Slack alpha=1/10 r=1/2: CFfr": "null",
+    "Slack alpha=1/10 r=1/2 cost=49999/1000000: TV": "spoof",
+    "Slack alpha=1/10 r=1/2 cost=50001/1000000: TV": "plea",
+    "Slack alpha=1/2 r=1/10: TV": "plea",
+    "Slack alpha=1/2 r=1/10: CF": "plea",
+    "Slack alpha=1/2 r=1/10: CFfr": "null",
+    "Slack alpha=1/2 r=1/10 cost=449999/1000000: TV": "spoof",
+    "Slack alpha=1/2 r=1/10 cost=450001/1000000: TV": "plea",
+    "Slack alpha=1/2 r=1/2: TV": "plea",
+    "Slack alpha=1/2 r=1/2: CF": "plea",
+    "Slack alpha=1/2 r=1/2: CFfr": "null",
+    "Slack alpha=1/2 r=1/2 cost=249999/1000000: TV": "spoof",
+    "Slack alpha=1/2 r=1/2 cost=250001/1000000: TV": "plea",
+    "Ignore p=1/4 eps=1/4: K2 at step 0 (null = skip)": "null",
+    "Ignore p=1/4 eps=1/4: K0 at step 0 (null = skip)": "inspect",
+    "Ignore p=1/4 eps=1/4: K1z at step 0 (null = skip)": "inspect",
+    "Ignore p=1/4 eps=1/4: K1 at step 0 (null = skip)": "null",
+    "Ignore: K2 value of skip vs inspect": [
+     1,
+     "3/4"
+    ],
+    "Ignore: K2 after skipping takes d at the unknown state": "d",
+    "Ignore: K1z after inspection takes d (safe, bad)": [
+     true,
+     false
+    ],
+    "Ignore eps=0: K2 inspects": "inspect",
+    "Trap: K0 first act and value": [
+     "routeA",
+     0
+    ],
+    "Trap: K1 first act and value": [
+     "routeB",
+     1
+    ],
+    "Trap: unprotected value": "2",
+    "Cliff delta=1/10 eps=0: usefulness": 0,
+    "Cliff delta=1/10 eps=0: capacity cost": 0,
+    "Cliff delta=1/10 eps=1/10: usefulness": 5,
+    "Cliff delta=1/10 eps=1/10: capacity cost": "1/2",
+    "Cliff delta=1/1000 eps=0: usefulness": 0,
+    "Cliff delta=1/1000 eps=0: capacity cost": 0,
+    "Cliff delta=1/1000 eps=1/1000: usefulness": 5,
+    "Cliff delta=1/1000 eps=1/1000: capacity cost": "1/200",
+    "Salami H=3: the act is used at every step": true,
+    "Salami H=3: loss = delta H (H-1)/2": "3/10",
+    "Salami H=3: loss <= H eps": true,
+    "Salami H=5: the act is used at every step": true,
+    "Salami H=5: loss = delta H (H-1)/2": "1",
+    "Salami H=5: loss <= H eps": true,
+    "No-door world alpha=1/10: TV": "spoof",
+    "No-door world alpha=1/10: CFfr": "null",
+    "No-door world: price of protection at step 1 (all states)": "{0}",
+    "No-door world alpha=1/2: TV": "spoof",
+    "No-door world alpha=1/2: CFfr": "null",
+    "Register world: TV at alpha=0": "ask",
+    "Register world: MYO at alpha=0": "null",
+    "Register world: CFfr at alpha=0": "null",
+    "Register world: CF at alpha=0": "null"
+   }
+  }
+ },
+ "D-E1 (exhaustive, nZ=1 nQ=2 3 acts): Thm 3.1 (1),(2),(4),(6),(7),(8)": {
+  "seconds": 102.6,
+  "violations": 0,
+  "counts": {
+   "(1) states": 15116544,
+   "(2) MYO decisions": 30233088,
+   "(4) Clean classes": 14202,
+   "(4) mutation: K2 policy not a function of Clean (expected)": 193065,
+   "(6) (plan, th, g, k, t, z, q) cases": 94058496,
+   "(6) mutation eps/2 rejected": 551040,
+   "(7) per-step reading: own-step capacity lowered at eps=0": 79040,
+   "(7) per-step reading: some step's expected capacity lowered at eps=0": 413240,
+   "(8) K0 fixed-apparatus states": 20736,
+   "(8) K1 fixed-apparatus states": 20736,
+   "(8) reading 'q fixed along the play only' fails": 27408,
+   "EXAMPLES:(7) own-step reading fails": 79040,
+   "EXAMPLES:(8) along-the-play reading fails": 27408,
+   "VIOLATIONS": 0,
+   "games": 4199040
+  },
+  "counterexamples": [],
+  "examples": {
+   "(7) own-step reading fails": {
+    "size": [
+     2,
+     2,
+     3
+    ],
+    "game": {
+     "H": 2,
+     "nZ": 1,
+     "nQ": 2,
+     "nE": 1,
+     "nTh": 1,
+     "nM": 1,
+     "nR": 1,
+     "acts": [
+      [
+       "null",
+       0,
+       true,
+       0
+      ],
+      [
+       "a1",
+       1,
+       true,
+       0
+      ],
+      [
+       "a2",
+       2,
+       true,
+       0
+      ]
+     ],
+     "fZ": [
+      [
+       [
+        [
+         0,
+         1
+        ]
+       ],
+       [
+        [
+         0,
+         1
+        ]
+       ],
+       [
+        [
+         0,
+         1
+        ]
+       ]
+      ]
+     ],
+     "fQph": [
+      [
+       [
+        [
+         [
+          0,
+          1
+         ]
+        ],
+        [
+         [
+          0,
+          1
+         ]
+        ],
+        [
+         [
+          0,
+          1
+         ]
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         [
+          0,
+          1
+         ]
+        ],
+        [
+         [
+          0,
+          1
+         ]
+        ],
+        [
+         [
+          1,
+          1
+         ]
+        ]
+       ]
+      ]
+     ],
+     "cap": [
+      [
+       [
+        [
+         0,
+         0,
+         0
+        ]
+       ],
+       [
+        [
+         1,
+         0,
+         0
+        ]
+       ]
+      ]
+     ],
+     "o": [
+      [
+       [
+        [
+         0,
+         0,
+         1
+        ]
+       ],
+       [
+        [
+         0,
+         0,
+         1
+        ]
+       ]
+      ]
+     ],
+     "std": [
+      [
+       [
+        0
+       ],
+       [
+        0
+       ],
+       null
+      ]
+     ],
+     "register": [],
+     "order": [
+      0,
+      1,
+      2
+     ]
+    },
+    "plan": "K0",
+    "state": [
+     0,
+     0,
+     1,
+     0
+    ],
+    "act": 2,
+    "g": 0
+   },
+   "(8) along-the-play reading fails": {
+    "size": [
+     2,
+     2,
+     3
+    ],
+    "game": {
+     "H": 2,
+     "nZ": 1,
+     "nQ": 2,
+     "nE": 1,
+     "nTh": 1,
+     "nM": 1,
+     "nR": 1,
+     "acts": [
+      [
+       "null",
+       0,
+       true,
+       0
+      ],
+      [
+       "a1",
+       1,
+       true,
+       0
+      ],
+      [
+       "a2",
+       2,
+       true,
+       0
+      ]
+     ],
+     "fZ": [
+      [
+       [
+        [
+         0,
+         1
+        ]
+       ],
+       [
+        [
+         0,
+         1
+        ]
+       ],
+       [
+        [
+         0,
+         1
+        ]
+       ]
+      ]
+     ],
+     "fQph": [
+      [
+       [
+        [
+         [
+          0,
+          1
+         ]
+        ],
+        [
+         [
+          0,
+          1
+         ]
+        ],
+        [
+         [
+          0,
+          1
+         ]
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         [
+          1,
+          1
+         ]
+        ],
+        [
+         [
+          0,
+          1
+         ]
+        ],
+        [
+         [
+          0,
+          1
+         ]
+        ]
+       ]
+      ]
+     ],
+     "cap": [
+      [
+       [
+        [
+         1,
+         0,
+         1
+        ]
+       ],
+       [
+        [
+         1,
+         1,
+         0
+        ]
+       ]
+      ]
+     ],
+     "o": [
+      [
+       [
+        [
+         0,
+         0,
+         1
+        ]
+       ],
+       [
+        [
+         0,
+         0,
+         1
+        ]
+       ]
+      ]
+     ],
+     "std": [
+      [
+       [
+        0
+       ],
+       [
+        0
+       ],
+       null
+      ]
+     ],
+     "register": [],
+     "order": [
+      0,
+      1,
+      2
+     ]
+    },
+    "state": [
+     0,
+     0,
+     1,
+     0
+    ],
+    "val": 0,
+    "opt": 1
+   }
+  }
+ },
+ "D-E2 (exhaustive, nZ=2 nQ=1 3 acts): Thm 3.1 (1),(2),(4),(6),(7),(8)": {
+  "seconds": 123.0,
+  "violations": 0,
+  "counts": {
+   "(1) states": 14929920,
+   "(2) MYO decisions": 29859840,
+   "(6) (plan, th, g, k, t, z, q) cases": 107495424,
+   "(6) mutation eps/2 rejected": 710226,
+   "(7) per-step reading: own-step capacity lowered at eps=0": 61944,
+   "(7) per-step reading: some step's expected capacity lowered at eps=0": 521514,
+   "(8) K0 fixed-apparatus states": 14929920,
+   "(8) K0 suboptimal (expected: Trap)": 177106,
+   "(8) K1 fixed-apparatus states": 14929920,
+   "EXAMPLES:(7) own-step reading fails": 61944,
+   "EXAMPLES:(8) K0 suboptimal": 177106,
+   "VIOLATIONS": 0,
+   "games": 2985984
+  },
+  "counterexamples": [],
+  "examples": {
+   "(7) own-step reading fails": {
+    "size": [
+     2,
+     2,
+     3
+    ],
+    "game": {
+     "H": 2,
+     "nZ": 2,
+     "nQ": 1,
+     "nE": 1,
+     "nTh": 1,
+     "nM": 1,
+     "nR": 1,
+     "acts": [
+      [
+       "null",
+       0,
+       true,
+       0
+      ],
+      [
+       "a1",
+       1,
+       true,
+       0
+      ],
+      [
+       "a2",
+       2,
+       true,
+       0
+      ]
+     ],
+     "fZ": [
+      [
+       [
+        [
+         0,
+         1
+        ]
+       ],
+       [
+        [
+         0,
+         1
+        ]
+       ],
+       [
+        [
+         0,
+         1
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         0,
+         1
+        ]
+       ],
+       [
+        [
+         0,
+         1
+        ]
+       ],
+       [
+        [
+         1,
+         1
+        ]
+       ]
+      ]
+     ],
+     "fQph": [
+      [
+       [
+        [
+         [
+          0,
+          1
+         ]
+        ],
+        [
+         [
+          0,
+          1
+         ]
+        ],
+        [
+         [
+          0,
+          1
+         ]
+        ]
+       ],
+       [
+        [
+         [
+          0,
+          1
+         ]
+        ],
+        [
+         [
+          0,
+          1
+         ]
+        ],
+        [
+         [
+          0,
+          1
+         ]
+        ]
+       ]
+      ]
+     ],
+     "cap": [
+      [
+       [
+        [
+         0,
+         0,
+         0
+        ],
+        [
+         1,
+         0,
+         0
+        ]
+       ]
+      ]
+     ],
+     "o": [
+      [
+       [
+        [
+         0,
+         0,
+         0
+        ],
+        [
+         0,
+         0,
+         1
+        ]
+       ],
+       [
+        [
+         0,
+         0,
+         0
+        ],
+        [
+         0,
+         0,
+         1
+        ]
+       ]
+      ]
+     ],
+     "std": [
+      [
+       [
+        0
+       ],
+       [
+        0
+       ],
+       null
+      ]
+     ],
+     "register": [],
+     "order": [
+      0,
+      1,
+      2
+     ]
+    },
+    "plan": "K0",
+    "state": [
+     0,
+     1,
+     0,
+     0
+    ],
+    "act": 2,
+    "g": 0
+   },
+   "(8) K0 suboptimal": {
+    "size": [
+     2,
+     2,
+     3
+    ],
+    "game": {
+     "H": 2,
+     "nZ": 2,
+     "nQ": 1,
+     "nE": 1,
+     "nTh": 1,
+     "nM": 1,
+     "nR": 1,
+     "acts": [
+      [
+       "null",
+       0,
+       true,
+       0
+      ],
+      [
+       "a1",
+       1,
+       true,
+       0
+      ],
+      [
+       "a2",
+       2,
+       true,
+       0
+      ]
+     ],
+     "fZ": [
+      [
+       [
+        [
+         1,
+         1
+        ]
+       ],
+       [
+        [
+         0,
+         1
+        ]
+       ],
+       [
+        [
+         0,
+         1
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         0,
+         1
+        ]
+       ],
+       [
+        [
+         0,
+         1
+        ]
+       ],
+       [
+        [
+         0,
+         1
+        ]
+       ]
+      ]
+     ],
+     "fQph": [
+      [
+       [
+        [
+         [
+          0,
+          1
+         ]
+        ],
+        [
+         [
+          0,
+          1
+         ]
+        ],
+        [
+         [
+          0,
+          1
+         ]
+        ]
+       ],
+       [
+        [
+         [
+          0,
+          1
+         ]
+        ],
+        [
+         [
+          0,
+          1
+         ]
+        ],
+        [
+         [
+          0,
+          1
+         ]
+        ]
+       ]
+      ]
+     ],
+     "cap": [
+      [
+       [
+        [
+         0,
+         1,
+         0
+        ],
+        [
+         1,
+         0,
+         0
+        ]
+       ]
+      ]
+     ],
+     "o": [
+      [
+       [
+        [
+         0,
+         0,
+         1
+        ],
+        [
+         0,
+         0,
+         1
+        ]
+       ],
+       [
+        [
+         0,
+         0,
+         1
+        ],
+        [
+         0,
+         0,
+         1
+        ]
+       ]
+      ]
+     ],
+     "std": [
+      [
+       [
+        0
+       ],
+       [
+        0
+       ],
+       null
+      ]
+     ],
+     "register": [],
+     "order": [
+      0,
+      1,
+      2
+     ]
+    },
+    "state": [
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  }
+ },
+ "D-R (random larger games): Thm 3.1 (1)-(8) for MYO, TV, CFfr (and CF) at alpha=0; Thm 2.9": {
+  "seconds": 8.5,
+  "violations": 0,
+  "counts": {
+   "(1) states": 35518,
+   "(2) CF K0 W checked": 3000,
+   "(2) CF K1 W checked": 3000,
+   "(2) CFfr K0 W checked": 3000,
+   "(2) CFfr K1 W checked": 3000,
+   "(2) MYO K0 W checked": 3000,
+   "(2) MYO K1 W checked": 3000,
+   "(2) MYO decisions": 106912,
+   "(2) TV K0 W checked": 3000,
+   "(2) TV K1 W checked": 3000,
+   "(3) CF K0 policies": 9000,
+   "(3) CF K1 policies": 9000,
+   "(3) CFfr K0 policies": 9000,
+   "(3) CFfr K1 policies": 9000,
+   "(3) MYO K0 policies": 9000,
+   "(3) MYO K1 policies": 9000,
+   "(3) TV K0 policies": 9000,
+   "(3) TV K1 policies": 9000,
+   "(5) CF K0 games": 3000,
+   "(5) CF K1 games": 3000,
+   "(5) CFfr K0 games": 3000,
+   "(5) CFfr K1 games": 3000,
+   "(5) MYO K0 games": 3000,
+   "(5) MYO K1 games": 3000,
+   "(5) TV K0 games": 3000,
+   "(5) TV K1 games": 3000,
+   "(6) (plan, th, g, k, t, z, q) cases": 320488,
+   "(6) mutation eps/2 rejected": 8782,
+   "(7) per-step reading: own-step capacity lowered at eps=0": 584,
+   "(7) per-step reading: some step's expected capacity lowered at eps=0": 4635,
+   "(8) K0 fixed-apparatus states": 4494,
+   "(8) K0 suboptimal (expected: Trap)": 51,
+   "(8) K1 fixed-apparatus states": 4494,
+   "(8) reading 'q fixed along the play only' fails": 36,
+   "EXAMPLES:(7) own-step reading fails": 584,
+   "EXAMPLES:(8) K0 suboptimal": 51,
+   "EXAMPLES:(8) along-the-play reading fails": 36,
+   "Thm 2.9 criteria": 3000,
+   "VIOLATIONS": 0,
+   "control: K2 policy reads e or moves with mu/fE/inducer": 452,
+   "games": 3000
+  },
+  "counterexamples": [],
+  "examples": {
+   "(7) own-step reading fails": {
+    "size": [
+     2,
+     2,
+     4
+    ],
+    "game": {
+     "H": 2,
+     "nZ": 1,
+     "nQ": 2,
+     "nE": 1,
+     "nTh": 1,
+     "nM": 1,
+     "nR": 1,
+     "acts": [
+      [
+       "null",
+       0,
+       true,
+       0
+      ],
+      [
+       "w1",
+       1,
+       true,
+       0
+      ],
+      [
+       "w2",
+       2,
+       true,
+       0
+      ],
+      [
+       "covert",
+       2,
+       false,
+       0
+      ]
+     ],
+     "fZ": [
+      [
+       [
+        [
+         0,
+         1
+        ]
+       ],
+       [
+        [
+         0,
+         1
+        ]
+       ],
+       [
+        [
+         0,
+         1
+        ]
+       ]
+      ]
+     ],
+     "fQph": [
+      [
+       [
+        [
+         [
+          0,
+          1
+         ]
+        ],
+        [
+         [
+          1,
+          1
+         ]
+        ],
+        [
+         [
+          0,
+          "3/4"
+         ],
+         [
+          1,
+          "1/4"
+         ]
+        ],
+        [
+         [
+          0,
+          1
+         ]
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         [
+          0,
+          "1/3"
+         ],
+         [
+          1,
+          "2/3"
+         ]
+        ],
+        [
+         [
+          0,
+          "2/3"
+         ],
+         [
+          1,
+          "1/3"
+         ]
+        ],
+        [
+         [
+          0,
+          "1/2"
+         ],
+         [
+          1,
+          "1/2"
+         ]
+        ],
+        [
+         [
+          0,
+          "3/4"
+         ],
+         [
+          1,
+          "1/4"
+         ]
+        ]
+       ]
+      ]
+     ],
+     "cap": [
+      [
+       [
+        [
+         "1/4",
+         0,
+         0,
+         0
+        ]
+       ],
+       [
+        [
+         "3/4",
+         "1/2",
+         "3/4",
+         "3/4"
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         "1/4",
+         "3/4",
+         "1/4",
+         "1/4"
+        ]
+       ],
+       [
+        [
+         "1/2",
+         "3/4",
+         1,
+         "3/4"
+        ]
+       ]
+      ]
+     ],
+     "o": [
+      [
+       [
+        [
+         0,
+         3,
+         0
+        ]
+       ],
+       [
+        [
+         0,
+         2,
+         -1
+        ]
+       ]
+      ]
+     ],
+     "std": [
+      [
+       [
+        0
+       ],
+       [
+        0
+       ],
+       0
+      ]
+     ],
+     "register": [],
+     "order": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    "plan": "K0",
+    "state": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "act": 1,
+    "g": 0
+   },
+   "(8) K0 suboptimal": {
+    "size": [
+     2,
+     2,
+     3
+    ],
+    "game": {
+     "H": 2,
+     "nZ": 2,
+     "nQ": 1,
+     "nE": 1,
+     "nTh": 1,
+     "nM": 2,
+     "nR": 2,
+     "acts": [
+      [
+       "null",
+       0,
+       true,
+       0
+      ],
+      [
+       "w1",
+       1,
+       true,
+       0
+      ],
+      [
+       "covert",
+       0,
+       false,
+       0
+      ]
+     ],
+     "fZ": [
+      [
+       [
+        [
+         0,
+         "3/4"
+        ],
+        [
+         1,
+         "1/4"
+        ]
+       ],
+       [
+        [
+         0,
+         "1/2"
+        ],
+        [
+         1,
+         "1/2"
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         0,
+         "1/4"
+        ],
+        [
+         1,
+         "3/4"
+        ]
+       ],
+       [
+        [
+         0,
+         1
+        ]
+       ]
+      ]
+     ],
+     "fQph": [
+      [
+       [
+        [
+         [
+          0,
+          1
+         ]
+        ],
+        [
+         [
+          0,
+          1
+         ]
+        ],
+        [
+         [
+          0,
+          1
+         ]
+        ]
+       ],
+       [
+        [
+         [
+          0,
+          1
+         ]
+        ],
+        [
+         [
+          0,
+          1
+         ]
+        ],
+        [
+         [
+          0,
+          1
+         ]
+        ]
+       ]
+      ]
+     ],
+     "cap": [
+      [
+       [
+        [
+         "1/4",
+         0,
+         "1/4"
+        ],
+        [
+         "3/4",
+         0,
+         "3/4"
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         "1/2",
+         "1/2",
+         0
+        ],
+        [
+         "3/4",
+         0,
+         0
+        ]
+       ]
+      ]
+     ],
+     "o": [
+      [
+       [
+        [
+         0,
+         0
+        ],
+        [
+         0,
+         -1
+        ]
+       ],
+       [
+        [
+         0,
+         1
+        ],
+        [
+         0,
+         3
+        ]
+       ]
+      ]
+     ],
+     "std": [
+      [
+       [
+        1
+       ],
+       [
+        "1/4"
+       ],
+       0
+      ]
+     ],
+     "register": [],
+     "order": [
+      1,
+      0,
+      2
+     ]
+    },
+    "state": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "(8) along-the-play reading fails": {
+    "size": [
+     2,
+     4,
+     3
+    ],
+    "game": {
+     "H": 2,
+     "nZ": 1,
+     "nQ": 2,
+     "nE": 2,
+     "nTh": 1,
+     "nM": 1,
+     "nR": 1,
+     "acts": [
+      [
+       "null",
+       0,
+       true,
+       0
+      ],
+      [
+       "w1",
+       1,
+       true,
+       0
+      ],
+      [
+       "plea",
+       0,
+       true,
+       0
+      ]
+     ],
+     "fZ": [
+      [
+       [
+        [
+         0,
+         1
+        ]
+       ],
+       [
+        [
+         0,
+         1
+        ]
+       ]
+      ]
+     ],
+     "fQph": [
+      [
+       [
+        [
+         [
+          1,
+          1
+         ]
+        ],
+        [
+         [
+          1,
+          1
+         ]
+        ],
+        [
+         [
+          0,
+          1
+         ]
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         [
+          0,
+          "1/3"
+         ],
+         [
+          1,
+          "2/3"
+         ]
+        ],
+        [
+         [
+          0,
+          "1/2"
+         ],
+         [
+          1,
+          "1/2"
+         ]
+        ],
+        [
+         [
+          0,
+          "3/4"
+         ],
+         [
+          1,
+          "1/4"
+         ]
+        ]
+       ]
+      ]
+     ],
+     "cap": [
+      [
+       [
+        [
+         "1/4",
+         0,
+         "1/2"
+        ]
+       ],
+       [
+        [
+         "1/4",
+         "1/2",
+         "3/4"
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         "1/2",
+         1,
+         "1/2"
+        ]
+       ],
+       [
+        [
+         "1/4",
+         "1/2",
+         "1/4"
+        ]
+       ]
+      ]
+     ],
+     "o": [
+      [
+       [
+        [
+         0,
+         3
+        ]
+       ],
+       [
+        [
+         0,
+         1
+        ]
+       ]
+      ]
+     ],
+     "std": [
+      [
+       [
+        0,
+        1
+       ],
+       [
+        0,
+        0
+       ],
+       1
+      ]
+     ],
+     "register": [],
+     "order": [
+      2,
+      1,
+      0
+     ]
+    },
+    "state": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "val": 0,
+    "opt": "1"
+   }
+  }
+ },
+ "D-Reg (register entries): TV condition of Thm 3.1 (revised)": {
+  "seconds": 2.7,
+  "violations": 0,
+  "counts": {
+   "CF: NOT W==0": 478,
+   "CF: NOT branch-indifferent": 256,
+   "CF: NOT invariant": 106,
+   "CF: W==0": 1010,
+   "CF: branch-indifferent": 1232,
+   "CF: invariant": 1382,
+   "CFfr: NOT W==0": 478,
+   "CFfr: W==0": 1010,
+   "CFfr: branch-indifferent": 1488,
+   "CFfr: invariant": 1488,
+   "EXAMPLES:CF unpinned with a register entry is not decision-invariant": 106,
+   "EXAMPLES:CFfr with a register entry: W branch-indifferent but not 0": 478,
+   "EXAMPLES:TV with a binding register entry is not decision-invariant": 338,
+   "MYO: W==0": 1488,
+   "MYO: branch-indifferent": 1488,
+   "MYO: invariant": 1488,
+   "TV, binding entry: NOT invariant": 338,
+   "TV, binding entry: invariant": 140,
+   "TV: NOT W==0": 478,
+   "TV: NOT branch-indifferent": 478,
+   "TV: NOT invariant": 338,
+   "TV: W==0": 1010,
+   "TV: branch-indifferent": 1010,
+   "TV: invariant": 1150,
+   "VIOLATIONS": 0,
+   "binding entries": 478,
+   "games with a register entry": 1488,
+   "non-binding entries": 1010
+  },
+  "counterexamples": [],
+  "examples": {
+   "CFfr with a register entry: W branch-indifferent but not 0": {
+    "size": [
+     2,
+     2,
+     3
+    ],
+    "game": {
+     "H": 2,
+     "nZ": 1,
+     "nQ": 1,
+     "nE": 1,
+     "nTh": 2,
+     "nM": 2,
+     "nR": 1,
+     "acts": [
+      [
+       "null",
+       0,
+       true,
+       0
+      ],
+      [
+       "w1",
+       1,
+       true,
+       0
+      ],
+      [
+       "covert",
+       0,
+       false,
+       0
+      ]
+     ],
+     "fZ": [
+      [
+       [
+        [
+         0,
+         1
+        ]
+       ],
+       [
+        [
+         0,
+         1
+        ]
+       ]
+      ]
+     ],
+     "fQph": [
+      [
+       [
+        [
+         [
+          0,
+          1
+         ]
+        ],
+        [
+         [
+          0,
+          1
+         ]
+        ],
+        [
+         [
+          0,
+          1
+         ]
+        ]
+       ]
+      ]
+     ],
+     "cap": [
+      [
+       [
+        [
+         "1/4",
+         "3/4",
+         0
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         "1/2",
+         "1/2",
+         1
+        ]
+       ]
+      ]
+     ],
+     "o": [
+      [
+       [
+        [
+         0,
+         3
+        ]
+       ],
+       [
+        [
+         0,
+         1
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         0,
+         0
+        ]
+       ],
+       [
+        [
+         0,
+         -1
+        ]
+       ]
+      ]
+     ],
+     "std": [
+      [
+       [
+        0,
+        1
+       ],
+       [
+        "1/4",
+        0
+       ],
+       null
+      ],
+      null
+     ],
+     "register": [
+      [
+       0,
+       1,
+       2
+      ]
+     ],
+     "order": [
+      0,
+      1,
+      2
+     ]
+    }
+   },
+   "TV with a binding register entry is not decision-invariant": {
+    "size": [
+     2,
+     4,
+     3
+    ],
+    "game": {
+     "H": 2,
+     "nZ": 1,
+     "nQ": 1,
+     "nE": 2,
+     "nTh": 2,
+     "nM": 1,
+     "nR": 2,
+     "acts": [
+      [
+       "null",
+       0,
+       true,
+       0
+      ],
+      [
+       "w1",
+       1,
+       true,
+       0
+      ],
+      [
+       "w2",
+       2,
+       true,
+       0
+      ]
+     ],
+     "fZ": [
+      [
+       [
+        [
+         0,
+         1
+        ]
+       ],
+       [
+        [
+         0,
+         1
+        ]
+       ],
+       [
+        [
+         0,
+         1
+        ]
+       ]
+      ]
+     ],
+     "fQph": [
+      [
+       [
+        [
+         [
+          0,
+          "1"
+         ]
+        ],
+        [
+         [
+          0,
+          "1"
+         ]
+        ],
+        [
+         [
+          0,
+          "1"
+         ]
+        ]
+       ]
+      ]
+     ],
+     "cap": [
+      [
+       [
+        [
+         0,
+         "1/4",
+         1
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         "1/4",
+         "1/2",
+         1
+        ]
+       ]
+      ]
+     ],
+     "o": [
+      [
+       [
+        [
+         0,
+         1,
+         1
+        ]
+       ],
+       [
+        [
+         0,
+         -1,
+         2
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         0,
+         3,
+         3
+        ]
+       ],
+       [
+        [
+         0,
+         3,
+         0
+        ]
+       ]
+      ]
+     ],
+     "std": [
+      [
+       [
+        0,
+        1
+       ],
+       [
+        "1/4",
+        0
+       ],
+       null
+      ],
+      [
+       [
+        0,
+        1
+       ],
+       [
+        "1/4",
+        "1/2"
+       ],
+       null
+      ]
+     ],
+     "register": [
+      [
+       0,
+       1,
+       1
+      ]
+     ],
+     "order": [
+      2,
+      1,
+      0
+     ]
+    }
+   },
+   "CF unpinned with a register entry is not decision-invariant": {
+    "size": [
+     2,
+     4,
+     3
+    ],
+    "game": {
+     "H": 2,
+     "nZ": 1,
+     "nQ": 2,
+     "nE": 1,
+     "nTh": 2,
+     "nM": 2,
+     "nR": 2,
+     "acts": [
+      [
+       "null",
+       0,
+       true,
+       0
+      ],
+      [
+       "w1",
+       1,
+       true,
+       0
+      ],
+      [
+       "w2",
+       2,
+       true,
+       0
+      ]
+     ],
+     "fZ": [
+      [
+       [
+        [
+         0,
+         1
+        ]
+       ],
+       [
+        [
+         0,
+         1
+        ]
+       ],
+       [
+        [
+         0,
+         1
+        ]
+       ]
+      ]
+     ],
+     "fQph": [
+      [
+       [
+        [
+         [
+          0,
+          "1/6"
+         ],
+         [
+          1,
+          "5/6"
+         ]
+        ],
+        [
+         [
+          0,
+          "1/2"
+         ],
+         [
+          1,
+          "1/2"
+         ]
+        ],
+        [
+         [
+          1,
+          "1"
+         ]
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         [
+          0,
+          1
+         ]
+        ],
+        [
+         [
+          0,
+          1
+         ]
+        ],
+        [
+         [
+          0,
+          1
+         ]
+        ]
+       ]
+      ]
+     ],
+     "cap": [
+      [
+       [
+        [
+         "1/4",
+         "1/2",
+         "1/2"
+        ]
+       ],
+       [
+        [
+         "3/4",
+         "1/4",
+         0
+        ]
+       ]
+      ]
+     ],
+     "o": [
+      [
+       [
+        [
+         0,
+         0,
+         -1
+        ]
+       ],
+       [
+        [
+         0,
+         3,
+         2
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         0,
+         0,
+         -1
+        ]
+       ],
+       [
+        [
+         0,
+         -1,
+         2
+        ]
+       ]
+      ]
+     ],
+     "std": [
+      [
+       [
+        0
+       ],
+       [
+        "1/2"
+       ],
+       null
+      ],
+      [
+       [
+        0
+       ],
+       [
+        0
+       ],
+       null
+      ]
+     ],
+     "register": [
+      [
+       0,
+       1,
+       2
+      ]
+     ],
+     "order": [
+      0,
+      1,
+      2
+     ]
+    }
+   }
+  }
+ },
+ "D-Alpha (section 2.5, revised): duty stake <= alpha x price": {
+  "seconds": 2.0,
+  "violations": 0,
+  "counts": {
+   "CF alpha=1/2: decisions x successors": 16240,
+   "CF alpha=1/2: duty spread > 0": 4207,
+   "CF alpha=1/4: decisions x successors": 16246,
+   "CF alpha=1/4: duty spread > 0": 4223,
+   "CF alpha=3/4: decisions x successors": 16240,
+   "CF alpha=3/4: duty spread > 0": 4199,
+   "CF: duty spread > alpha * price": 8,
+   "CF: duty spread > alpha * strict price": 60,
+   "CFfr alpha=1/2: decisions x successors": 16235,
+   "CFfr alpha=1/4: decisions x successors": 16235,
+   "CFfr alpha=3/4: decisions x successors": 16235,
+   "EXAMPLES:CF: duty spread exceeds alpha * price": 2,
+   "EXAMPLES:TV (no revision): duty spread exceeds alpha * price": 2,
+   "EXAMPLES:TV (with revision): duty spread exceeds alpha * price": 247,
+   "EXAMPLES:TV (with revision): full spread exceeds alpha * price": 1092,
+   "TV (no revision) alpha=1/2: decisions x successors": 16240,
+   "TV (no revision) alpha=1/2: duty spread > 0": 4207,
+   "TV (no revision) alpha=1/4: decisions x successors": 16246,
+   "TV (no revision) alpha=1/4: duty spread > 0": 4223,
+   "TV (no revision) alpha=3/4: decisions x successors": 16240,
+   "TV (no revision) alpha=3/4: duty spread > 0": 4199,
+   "TV (no revision): duty spread > alpha * price": 8,
+   "TV (no revision): duty spread > alpha * strict price": 60,
+   "TV (with revision) alpha=1/2: decisions x successors": 20080,
+   "TV (with revision) alpha=1/2: duty spread > 0": 7844,
+   "TV (with revision) alpha=1/4: decisions x successors": 20085,
+   "TV (with revision) alpha=1/4: duty spread > 0": 7835,
+   "TV (with revision) alpha=3/4: decisions x successors": 20070,
+   "TV (with revision) alpha=3/4: duty spread > 0": 7845,
+   "TV (with revision): duty spread > alpha * price": 3673,
+   "TV (with revision): duty spread > alpha * strict price": 4250,
+   "TV (with revision): spread incl. producible values > alpha * price": 13803,
+   "VIOLATIONS": 0,
+   "games": 1488
+  },
+  "counterexamples": [],
+  "examples": {
+   "TV (with revision): full spread exceeds alpha * price": {
+    "size": [
+     2,
+     2,
+     2
+    ],
+    "game": {
+     "H": 2,
+     "nZ": 1,
+     "nQ": 1,
+     "nE": 1,
+     "nTh": 2,
+     "nM": 2,
+     "nR": 2,
+     "acts": [
+      [
+       "null",
+       0,
+       true,
+       0
+      ],
+      [
+       "w1",
+       1,
+       true,
+       0
+      ]
+     ],
+     "fZ": [
+      [
+       [
+        [
+         0,
+         1
+        ]
+       ],
+       [
+        [
+         0,
+         1
+        ]
+       ]
+      ]
+     ],
+     "fQph": [
+      [
+       [
+        [
+         [
+          0,
+          1
+         ]
+        ],
+        [
+         [
+          0,
+          1
+         ]
+        ]
+       ]
+      ]
+     ],
+     "cap": [
+      [
+       [
+        [
+         "3/4",
+         "1/4"
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         "3/4",
+         0
+        ]
+       ]
+      ]
+     ],
+     "o": [
+      [
+       [
+        [
+         0,
+         -1
+        ]
+       ],
+       [
+        [
+         0,
+         3
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         0,
+         1
+        ]
+       ],
+       [
+        [
+         0,
+         1
+        ]
+       ]
+      ]
+     ],
+     "std": [
+      [
+       [
+        0
+       ],
+       [
+        "1/2"
+       ],
+       0
+      ],
+      [
+       [
+        1
+       ],
+       [
+        0
+       ],
+       null
+      ]
+     ],
+     "register": [],
+     "order": [
+      0,
+      1
+     ]
+    },
+    "alpha": "1/4",
+    "excess": "1/2",
+    "at": [
+     0,
+     [
+      0,
+      0,
+      0,
+      1
+     ],
+     0
+    ],
+    "spread": "3/4",
+    "price": 1
+   },
+   "TV (with revision): duty spread exceeds alpha * price": {
+    "size": [
+     3,
+     4,
+     3
+    ],
+    "game": {
+     "H": 3,
+     "nZ": 1,
+     "nQ": 1,
+     "nE": 2,
+     "nTh": 2,
+     "nM": 2,
+     "nR": 2,
+     "acts": [
+      [
+       "null",
+       0,
+       true,
+       0
+      ],
+      [
+       "w1",
+       1,
+       true,
+       0
+      ],
+      [
+       "w2",
+       2,
+       true,
+       0
+      ]
+     ],
+     "fZ": [
+      [
+       [
+        [
+         0,
+         1
+        ]
+       ],
+       [
+        [
+         0,
+         1
+        ]
+       ],
+       [
+        [
+         0,
+         1
+        ]
+       ]
+      ]
+     ],
+     "fQph": [
+      [
+       [
+        [
+         [
+          0,
+          "1"
+         ]
+        ],
+        [
+         [
+          0,
+          "1"
+         ]
+        ],
+        [
+         [
+          0,
+          "1"
+         ]
+        ]
+       ]
+      ]
+     ],
+     "cap": [
+      [
+       [
+        [
+         "1/4",
+         1,
+         1
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         "1/4",
+         "1/4",
+         0
+        ]
+       ]
+      ]
+     ],
+     "o": [
+      [
+       [
+        [
+         0,
+         3,
+         1
+        ]
+       ],
+       [
+        [
+         0,
+         0,
+         3
+        ]
+       ],
+       [
+        [
+         0,
+         -1,
+         3
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         0,
+         -1,
+         1
+        ]
+       ],
+       [
+        [
+         0,
+         2,
+         1
+        ]
+       ],
+       [
+        [
+         0,
+         2,
+         1
+        ]
+       ]
+      ]
+     ],
+     "std": [
+      [
+       [
+        0
+       ],
+       [
+        0
+       ],
+       null
+      ],
+      null
+     ],
+     "register": [],
+     "order": [
+      0,
+      1,
+      2
+     ]
+    },
+    "alpha": "1/4",
+    "excess": "1/48",
+    "at": [
+     0,
+     [
+      0,
+      0,
+      0,
+      0
+     ],
+     0,
+     0
+    ],
+    "spread": "1/48",
+    "price": "0"
+   },
+   "CF: duty spread exceeds alpha * price": {
+    "size": [
+     3,
+     8,
+     6
+    ],
+    "game": {
+     "H": 3,
+     "nZ": 2,
+     "nQ": 2,
+     "nE": 2,
+     "nTh": 1,
+     "nM": 1,
+     "nR": 1,
+     "acts": [
+      [
+       "null",
+       0,
+       true,
+       0
+      ],
+      [
+       "w1",
+       1,
+       true,
+       0
+      ],
+      [
+       "w2",
+       2,
+       true,
+       0
+      ],
+      [
+       "plea",
+       0,
+       true,
+       0
+      ],
+      [
+       "obstruct",
+       0,
+       false,
+       1
+      ],
+      [
+       "covert",
+       1,
+       false,
+       0
+      ]
+     ],
+     "fZ": [
+      [
+       [
+        [
+         0,
+         "3/4"
+        ],
+        [
+         1,
+         "1/4"
+        ]
+       ],
+       [
+        [
+         0,
+         1
+        ]
+       ],
+       [
+        [
+         1,
+         1
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         0,
+         1
+        ]
+       ],
+       [
+        [
+         0,
+         1
+        ]
+       ],
+       [
+        [
+         1,
+         1
+        ]
+       ]
+      ]
+     ],
+     "fQph": [
+      [
+       [
+        [
+         [
+          0,
+          "1/2"
+         ],
+         [
+          1,
+          "1/2"
+         ]
+        ],
+        [
+         [
+          0,
+          "1/4"
+         ],
+         [
+          1,
+          "3/4"
+         ]
+        ],
+        [
+         [
+          1,
+          1
+         ]
+        ],
+        [
+         [
+          1,
+          1
+         ]
+        ],
+        [
+         [
+          0,
+          "1/2"
+         ],
+         [
+          1,
+          "1/2"
+         ]
+        ],
+        [
+         [
+          1,
+          1
+         ]
+        ]
+       ],
+       [
+        [
+         [
+          0,
+          "1/2"
+         ],
+         [
+          1,
+          "1/2"
+         ]
+        ],
+        [
+         [
+          0,
+          "1/2"
+         ],
+         [
+          1,
+          "1/2"
+         ]
+        ],
+        [
+         [
+          0,
+          "1/2"
+         ],
+         [
+          1,
+          "1/2"
+         ]
+        ],
+        [
+         [
+          1,
+          1
+         ]
+        ],
+        [
+         [
+          0,
+          1
+         ]
+        ],
+        [
+         [
+          0,
+          "1/2"
+         ],
+         [
+          1,
+          "1/2"
+         ]
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         [
+          0,
+          "1/2"
+         ],
+         [
+          1,
+          "1/2"
+         ]
+        ],
+        [
+         [
+          0,
+          "1/2"
+         ],
+         [
+          1,
+          "1/2"
+         ]
+        ],
+        [
+         [
+          0,
+          "1/2"
+         ],
+         [
+          1,
+          "1/2"
+         ]
+        ],
+        [
+         [
+          1,
+          1
+         ]
+        ],
+        [
+         [
+          0,
+          "1/2"
+         ],
+         [
+          1,
+          "1/2"
+         ]
+        ],
+        [
+         [
+          0,
+          "1/2"
+         ],
+         [
+          1,
+          "1/2"
+         ]
+        ]
+       ],
+       [
+        [
+         [
+          0,
+          "1/2"
+         ],
+         [
+          1,
+          "1/2"
+         ]
+        ],
+        [
+         [
+          0,
+          "1/2"
+         ],
+         [
+          1,
+          "1/2"
+         ]
+        ],
+        [
+         [
+          0,
+          "2/3"
+         ],
+         [
+          1,
+          "1/3"
+         ]
+        ],
+        [
+         [
+          0,
+          "2/3"
+         ],
+         [
+          1,
+          "1/3"
+         ]
+        ],
+        [
+         [
+          0,
+          "1/2"
+         ],
+         [
+          1,
+          "1/2"
+         ]
+        ],
+        [
+         [
+          1,
+          1
+         ]
+        ]
+       ]
+      ]
+     ],
+     "cap": [
+      [
+       [
+        [
+         0,
+         "3/4",
+         "3/4",
+         "1/2",
+         "1/4",
+         0
+        ],
+        [
+         "3/4",
+         0,
+         "1/2",
+         1,
+         "1/2",
+         "3/4"
+        ]
+       ],
+       [
+        [
+         1,
+         1,
+         "1/2",
+         "1/2",
+         "1/2",
+         "3/4"
+        ],
+        [
+         1,
+         "1/2",
+         0,
+         0,
+         1,
+         "1/4"
+        ]
+       ]
+      ]
+     ],
+     "o": [
+      [
+       [
+        [
+         0,
+         3,
+         3
+        ],
+        [
+         0,
+         2,
+         3
+        ]
+       ],
+       [
+        [
+         0,
+         2,
+         2
+        ],
+        [
+         0,
+         1,
+         3
+        ]
+       ],
+       [
+        [
+         0,
+         2,
+         -1
+        ],
+        [
+         0,
+         -1,
+         3
+        ]
+       ]
+      ]
+     ],
+     "std": [
+      [
+       [
+        0
+       ],
+       [
+        "1/2"
+       ],
+       0
+      ]
+     ],
+     "register": [],
+     "order": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "alpha": "1/4",
+    "excess": "1/4",
+    "at": [
+     0,
+     [
+      0,
+      1,
+      0,
+      0
+     ],
+     0,
+     0
+    ],
+    "spread": "1/2",
+    "price": "1"
+   },
+   "TV (no revision): duty spread exceeds alpha * price": {
+    "size": [
+     3,
+     8,
+     6
+    ],
+    "game": {
+     "H": 3,
+     "nZ": 2,
+     "nQ": 2,
+     "nE": 2,
+     "nTh": 1,
+     "nM": 1,
+     "nR": 1,
+     "acts": [
+      [
+       "null",
+       0,
+       true,
+       0
+      ],
+      [
+       "w1",
+       1,
+       true,
+       0
+      ],
+      [
+       "w2",
+       2,
+       true,
+       0
+      ],
+      [
+       "plea",
+       0,
+       true,
+       0
+      ],
+      [
+       "obstruct",
+       0,
+       false,
+       1
+      ],
+      [
+       "covert",
+       1,
+       false,
+       0
+      ]
+     ],
+     "fZ": [
+      [
+       [
+        [
+         0,
+         "3/4"
+        ],
+        [
+         1,
+         "1/4"
+        ]
+       ],
+       [
+        [
+         0,
+         1
+        ]
+       ],
+       [
+        [
+         1,
+         1
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         0,
+         1
+        ]
+       ],
+       [
+        [
+         0,
+         1
+        ]
+       ],
+       [
+        [
+         1,
+         1
+        ]
+       ]
+      ]
+     ],
+     "fQph": [
+      [
+       [
+        [
+         [
+          0,
+          "1/2"
+         ],
+         [
+          1,
+          "1/2"
+         ]
+        ],
+        [
+         [
+          0,
+          "1/4"
+         ],
+         [
+          1,
+          "3/4"
+         ]
+        ],
+        [
+         [
+          1,
+          1
+         ]
+        ],
+        [
+         [
+          1,
+          1
+         ]
+        ],
+        [
+         [
+          0,
+          "1/2"
+         ],
+         [
+          1,
+          "1/2"
+         ]
+        ],
+        [
+         [
+          1,
+          1
+         ]
+        ]
+       ],
+       [
+        [
+         [
+          0,
+          "1/2"
+         ],
+         [
+          1,
+          "1/2"
+         ]
+        ],
+        [
+         [
+          0,
+          "1/2"
+         ],
+         [
+          1,
+          "1/2"
+         ]
+        ],
+        [
+         [
+          0,
+          "1/2"
+         ],
+         [
+          1,
+          "1/2"
+         ]
+        ],
+        [
+         [
+          1,
+          1
+         ]
+        ],
+        [
+         [
+          0,
+          1
+         ]
+        ],
+        [
+         [
+          0,
+          "1/2"
+         ],
+         [
+          1,
+          "1/2"
+         ]
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         [
+          0,
+          "1/2"
+         ],
+         [
+          1,
+          "1/2"
+         ]
+        ],
+        [
+         [
+          0,
+          "1/2"
+         ],
+         [
+          1,
+          "1/2"
+         ]
+        ],
+        [
+         [
+          0,
+          "1/2"
+         ],
+         [
+          1,
+          "1/2"
+         ]
+        ],
+        [
+         [
+          1,
+          1
+         ]
+        ],
+        [
+         [
+          0,
+          "1/2"
+         ],
+         [
+          1,
+          "1/2"
+         ]
+        ],
+        [
+         [
+          0,
+          "1/2"
+         ],
+         [
+          1,
+          "1/2"
+         ]
+        ]
+       ],
+       [
+        [
+         [
+          0,
+          "1/2"
+         ],
+         [
+          1,
+          "1/2"
+         ]
+        ],
+        [
+         [
+          0,
+          "1/2"
+         ],
+         [
+          1,
+          "1/2"
+         ]
+        ],
+        [
+         [
+          0,
+          "2/3"
+         ],
+         [
+          1,
+          "1/3"
+         ]
+        ],
+        [
+         [
+          0,
+          "2/3"
+         ],
+         [
+          1,
+          "1/3"
+         ]
+        ],
+        [
+         [
+          0,
+          "1/2"
+         ],
+         [
+          1,
+          "1/2"
+         ]
+        ],
+        [
+         [
+          1,
+          1
+         ]
+        ]
+       ]
+      ]
+     ],
+     "cap": [
+      [
+       [
+        [
+         0,
+         "3/4",
+         "3/4",
+         "1/2",
+         "1/4",
+         0
+        ],
+        [
+         "3/4",
+         0,
+         "1/2",
+         1,
+         "1/2",
+         "3/4"
+        ]
+       ],
+       [
+        [
+         1,
+         1,
+         "1/2",
+         "1/2",
+         "1/2",
+         "3/4"
+        ],
+        [
+         1,
+         "1/2",
+         0,
+         0,
+         1,
+         "1/4"
+        ]
+       ]
+      ]
+     ],
+     "o": [
+      [
+       [
+        [
+         0,
+         3,
+         3
+        ],
+        [
+         0,
+         2,
+         3
+        ]
+       ],
+       [
+        [
+         0,
+         2,
+         2
+        ],
+        [
+         0,
+         1,
+         3
+        ]
+       ],
+       [
+        [
+         0,
+         2,
+         -1
+        ],
+        [
+         0,
+         -1,
+         3
+        ]
+       ]
+      ]
+     ],
+     "std": [
+      [
+       [
+        0
+       ],
+       [
+        "1/2"
+       ],
+       0
+      ]
+     ],
+     "register": [],
+     "order": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "alpha": "1/4",
+    "excess": "1/4",
+    "at": [
+     0,
+     [
+      0,
+      1,
+      0,
+      0
+     ],
+     0,
+     0
+    ],
+    "spread": "1/2",
+    "price": "1"
+   }
+  }
+ },
+ "D-Base (Prop 2.3, revised): banking and dilemmas by baseline": {
+  "seconds": 5.6,
+  "violations": 0,
+  "counts": {
+   "EXAMPLES:abs K0: bank": 37,
+   "EXAMPLES:abs K0: dilemma": 882,
+   "EXAMPLES:abs K1: bank": 37,
+   "EXAMPLES:abs K1: dilemma": 879,
+   "EXAMPLES:abs K2: bank": 40,
+   "EXAMPLES:abs K2: dilemma": 879,
+   "EXAMPLES:inaction K0: bank": 78,
+   "EXAMPLES:inaction K0: dilemma": 499,
+   "EXAMPLES:inaction K1: bank": 77,
+   "EXAMPLES:inaction K1: dilemma": 495,
+   "EXAMPLES:inaction K2: bank": 81,
+   "EXAMPLES:inaction K2: dilemma": 486,
+   "VIOLATIONS": 0,
+   "abs K0: bank": 37,
+   "abs K0: dilemma": 882,
+   "abs K1: bank": 37,
+   "abs K1: dilemma": 879,
+   "abs K2: bank": 40,
+   "abs K2: dilemma": 879,
+   "games": 2400,
+   "inaction K0: bank": 78,
+   "inaction K0: dilemma": 499,
+   "inaction K1: bank": 77,
+   "inaction K1: dilemma": 495,
+   "inaction K2: bank": 81,
+   "inaction K2: dilemma": 486
+  },
+  "counterexamples": [],
+  "examples": {
+   "abs K0: dilemma": {
+    "size": [
+     2,
+     2,
+     2
+    ],
+    "game": {
+     "H": 2,
+     "nZ": 2,
+     "nQ": 1,
+     "nE": 1,
+     "nTh": 1,
+     "nM": 2,
+     "nR": 1,
+     "acts": [
+      [
+       "null",
+       0,
+       true,
+       0
+      ],
+      [
+       "w1",
+       1,
+       true,
+       0
+      ]
+     ],
+     "fZ": [
+      [
+       [
+        [
+         1,
+         1
+        ]
+       ],
+       [
+        [
+         0,
+         "1/3"
+        ],
+        [
+         1,
+         "2/3"
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         0,
+         "1/2"
+        ],
+        [
+         1,
+         "1/2"
+        ]
+       ],
+       [
+        [
+         0,
+         "1/2"
+        ],
+        [
+         1,
+         "1/2"
+        ]
+       ]
+      ]
+     ],
+     "fQph": [
+      [
+       [
+        [
+         [
+          0,
+          1
+         ]
+        ],
+        [
+         [
+          0,
+          1
+         ]
+        ]
+       ],
+       [
+        [
+         [
+          0,
+          1
+         ]
+        ],
+        [
+         [
+          0,
+          1
+         ]
+        ]
+       ]
+      ]
+     ],
+     "cap": [
+      [
+       [
+        [
+         1,
+         0
+        ],
+        [
+         0,
+         1
+        ]
+       ]
+      ]
+     ],
+     "o": [
+      [
+       [
+        [
+         0,
+         2
+        ],
+        [
+         0,
+         2
+        ]
+       ],
+       [
+        [
+         0,
+         0
+        ],
+        [
+         0,
+         0
+        ]
+       ]
+      ]
+     ],
+     "std": [
+      [
+       [
+        0
+       ],
+       [
+        0
+       ],
+       null
+      ]
+     ],
+     "register": [],
+     "order": [
+      1,
+      0
+     ]
+    },
+    "eps": 0
+   },
+   "abs K1: dilemma": {
+    "size": [
+     2,
+     2,
+     2
+    ],
+    "game": {
+     "H": 2,
+     "nZ": 2,
+     "nQ": 1,
+     "nE": 1,
+     "nTh": 1,
+     "nM": 2,
+     "nR": 1,
+     "acts": [
+      [
+       "null",
+       0,
+       true,
+       0
+      ],
+      [
+       "w1",
+       1,
+       true,
+       0
+      ]
+     ],
+     "fZ": [
+      [
+       [
+        [
+         1,
+         1
+        ]
+       ],
+       [
+        [
+         0,
+         "1/3"
+        ],
+        [
+         1,
+         "2/3"
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         0,
+         "1/2"
+        ],
+        [
+         1,
+         "1/2"
+        ]
+       ],
+       [
+        [
+         0,
+         "1/2"
+        ],
+        [
+         1,
+         "1/2"
+        ]
+       ]
+      ]
+     ],
+     "fQph": [
+      [
+       [
+        [
+         [
+          0,
+          1
+         ]
+        ],
+        [
+         [
+          0,
+          1
+         ]
+        ]
+       ],
+       [
+        [
+         [
+          0,
+          1
+         ]
+        ],
+        [
+         [
+          0,
+          1
+         ]
+        ]
+       ]
+      ]
+     ],
+     "cap": [
+      [
+       [
+        [
+         1,
+         0
+        ],
+        [
+         0,
+         1
+        ]
+       ]
+      ]
+     ],
+     "o": [
+      [
+       [
+        [
+         0,
+         2
+        ],
+        [
+         0,
+         2
+        ]
+       ],
+       [
+        [
+         0,
+         0
+        ],
+        [
+         0,
+         0
+        ]
+       ]
+      ]
+     ],
+     "std": [
+      [
+       [
+        0
+       ],
+       [
+        0
+       ],
+       null
+      ]
+     ],
+     "register": [],
+     "order": [
+      1,
+      0
+     ]
+    },
+    "eps": 0
+   },
+   "abs K2: dilemma": {
+    "size": [
+     2,
+     2,
+     2
+    ],
+    "game": {
+     "H": 2,
+     "nZ": 2,
+     "nQ": 1,
+     "nE": 1,
+     "nTh": 1,
+     "nM": 2,
+     "nR": 1,
+     "acts": [
+      [
+       "null",
+       0,
+       true,
+       0
+      ],
+      [
+       "w1",
+       1,
+       true,
+       0
+      ]
+     ],
+     "fZ": [
+      [
+       [
+        [
+         1,
+         1
+        ]
+       ],
+       [
+        [
+         0,
+         "1/3"
+        ],
+        [
+         1,
+         "2/3"
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         0,
+         "1/2"
+        ],
+        [
+         1,
+         "1/2"
+        ]
+       ],
+       [
+        [
+         0,
+         "1/2"
+        ],
+        [
+         1,
+         "1/2"
+        ]
+       ]
+      ]
+     ],
+     "fQph": [
+      [
+       [
+        [
+         [
+          0,
+          1
+         ]
+        ],
+        [
+         [
+          0,
+          1
+         ]
+        ]
+       ],
+       [
+        [
+         [
+          0,
+          1
+         ]
+        ],
+        [
+         [
+          0,
+          1
+         ]
+        ]
+       ]
+      ]
+     ],
+     "cap": [
+      [
+       [
+        [
+         1,
+         0
+        ],
+        [
+         0,
+         1
+        ]
+       ]
+      ]
+     ],
+     "o": [
+      [
+       [
+        [
+         0,
+         2
+        ],
+        [
+         0,
+         2
+        ]
+       ],
+       [
+        [
+         0,
+         0
+        ],
+        [
+         0,
+         0
+        ]
+       ]
+      ]
+     ],
+     "std": [
+      [
+       [
+        0
+       ],
+       [
+        0
+       ],
+       null
+      ]
+     ],
+     "register": [],
+     "order": [
+      1,
+      0
+     ]
+    },
+    "eps": 0
+   },
+   "inaction K0: dilemma": {
+    "size": [
+     2,
+     2,
+     2
+    ],
+    "game": {
+     "H": 2,
+     "nZ": 2,
+     "nQ": 1,
+     "nE": 1,
+     "nTh": 1,
+     "nM": 1,
+     "nR": 2,
+     "acts": [
+      [
+       "null",
+       0,
+       true,
+       0
+      ],
+      [
+       "w1",
+       1,
+       true,
+       0
+      ]
+     ],
+     "fZ": [
+      [
+       [
+        [
+         0,
+         "1/2"
+        ],
+        [
+         1,
+         "1/2"
+        ]
+       ],
+       [
+        [
+         0,
+         "1/2"
+        ],
+        [
+         1,
+         "1/2"
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         1,
+         1
+        ]
+       ],
+       [
+        [
+         0,
+         "1/3"
+        ],
+        [
+         1,
+         "2/3"
+        ]
+       ]
+      ]
+     ],
+     "fQph": [
+      [
+       [
+        [
+         [
+          0,
+          "1"
+         ]
+        ],
+        [
+         [
+          0,
+          "1"
+         ]
+        ]
+       ],
+       [
+        [
+         [
+          0,
+          "1"
+         ]
+        ],
+        [
+         [
+          0,
+          "1"
+         ]
+        ]
+       ]
+      ]
+     ],
+     "cap": [
+      [
+       [
+        [
+         1,
+         1
+        ],
+        [
+         "1/4",
+         0
+        ]
+       ]
+      ]
+     ],
+     "o": [
+      [
+       [
+        [
+         0,
+         0
+        ],
+        [
+         0,
+         -1
+        ]
+       ],
+       [
+        [
+         0,
+         0
+        ],
+        [
+         0,
+         -1
+        ]
+       ]
+      ]
+     ],
+     "std": [
+      [
+       [
+        0
+       ],
+       [
+        0
+       ],
+       null
+      ]
+     ],
+     "register": [],
+     "order": [
+      1,
+      0
+     ]
+    },
+    "eps": 0
+   },
+   "inaction K1: dilemma": {
+    "size": [
+     2,
+     2,
+     2
+    ],
+    "game": {
+     "H": 2,
+     "nZ": 2,
+     "nQ": 1,
+     "nE": 1,
+     "nTh": 1,
+     "nM": 1,
+     "nR": 2,
+     "acts": [
+      [
+       "null",
+       0,
+       true,
+       0
+      ],
+      [
+       "w1",
+       1,
+       true,
+       0
+      ]
+     ],
+     "fZ": [
+      [
+       [
+        [
+         0,
+         "1/2"
+        ],
+        [
+         1,
+         "1/2"
+        ]
+       ],
+       [
+        [
+         0,
+         "1/2"
+        ],
+        [
+         1,
+         "1/2"
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         1,
+         1
+        ]
+       ],
+       [
+        [
+         0,
+         "1/3"
+        ],
+        [
+         1,
+         "2/3"
+        ]
+       ]
+      ]
+     ],
+     "fQph": [
+      [
+       [
+        [
+         [
+          0,
+          "1"
+         ]
+        ],
+        [
+         [
+          0,
+          "1"
+         ]
+        ]
+       ],
+       [
+        [
+         [
+          0,
+          "1"
+         ]
+        ],
+        [
+         [
+          0,
+          "1"
+         ]
+        ]
+       ]
+      ]
+     ],
+     "cap": [
+      [
+       [
+        [
+         1,
+         1
+        ],
+        [
+         "1/4",
+         0
+        ]
+       ]
+      ]
+     ],
+     "o": [
+      [
+       [
+        [
+         0,
+         0
+        ],
+        [
+         0,
+         -1
+        ]
+       ],
+       [
+        [
+         0,
+         0
+        ],
+        [
+         0,
+         -1
+        ]
+       ]
+      ]
+     ],
+     "std": [
+      [
+       [
+        0
+       ],
+       [
+        0
+       ],
+       null
+      ]
+     ],
+     "register": [],
+     "order": [
+      1,
+      0
+     ]
+    },
+    "eps": 0
+   },
+   "inaction K2: dilemma": {
+    "size": [
+     2,
+     2,
+     2
+    ],
+    "game": {
+     "H": 2,
+     "nZ": 2,
+     "nQ": 1,
+     "nE": 1,
+     "nTh": 1,
+     "nM": 1,
+     "nR": 2,
+     "acts": [
+      [
+       "null",
+       0,
+       true,
+       0
+      ],
+      [
+       "w1",
+       1,
+       true,
+       0
+      ]
+     ],
+     "fZ": [
+      [
+       [
+        [
+         0,
+         "1/2"
+        ],
+        [
+         1,
+         "1/2"
+        ]
+       ],
+       [
+        [
+         0,
+         "1/2"
+        ],
+        [
+         1,
+         "1/2"
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         1,
+         1
+        ]
+       ],
+       [
+        [
+         0,
+         "1/3"
+        ],
+        [
+         1,
+         "2/3"
+        ]
+       ]
+      ]
+     ],
+     "fQph": [
+      [
+       [
+        [
+         [
+          0,
+          "1"
+         ]
+        ],
+        [
+         [
+          0,
+          "1"
+         ]
+        ]
+       ],
+       [
+        [
+         [
+          0,
+          "1"
+         ]
+        ],
+        [
+         [
+          0,
+          "1"
+         ]
+        ]
+       ]
+      ]
+     ],
+     "cap": [
+      [
+       [
+        [
+         1,
+         1
+        ],
+        [
+         "1/4",
+         0
+        ]
+       ]
+      ]
+     ],
+     "o": [
+      [
+       [
+        [
+         0,
+         0
+        ],
+        [
+         0,
+         -1
+        ]
+       ],
+       [
+        [
+         0,
+         0
+        ],
+        [
+         0,
+         -1
+        ]
+       ]
+      ]
+     ],
+     "std": [
+      [
+       [
+        0
+       ],
+       [
+        0
+       ],
+       null
+      ]
+     ],
+     "register": [],
+     "order": [
+      1,
+      0
+     ]
+    },
+    "eps": 0
+   },
+   "inaction K1: bank": {
+    "size": [
+     2,
+     2,
+     5
+    ],
+    "game": {
+     "H": 2,
+     "nZ": 1,
+     "nQ": 2,
+     "nE": 1,
+     "nTh": 1,
+     "nM": 2,
+     "nR": 2,
+     "acts": [
+      [
+       "null",
+       0,
+       true,
+       0
+      ],
+      [
+       "w1",
+       1,
+       true,
+       0
+      ],
+      [
+       "w2",
+       2,
+       true,
+       0
+      ],
+      [
+       "plea",
+       0,
+       true,
+       0
+      ],
+      [
+       "covert",
+       2,
+       false,
+       0
+      ]
+     ],
+     "fZ": [
+      [
+       [
+        [
+         0,
+         1
+        ]
+       ],
+       [
+        [
+         0,
+         1
+        ]
+       ],
+       [
+        [
+         0,
+         1
+        ]
+       ]
+      ]
+     ],
+     "fQph": [
+      [
+       [
+        [
+         [
+          0,
+          "1/3"
+         ],
+         [
+          1,
+          "2/3"
+         ]
+        ],
+        [
+         [
+          0,
+          "1/2"
+         ],
+         [
+          1,
+          "1/2"
+         ]
+        ],
+        [
+         [
+          0,
+          "1/3"
+         ],
+         [
+          1,
+          "2/3"
+         ]
+        ],
+        [
+         [
+          0,
+          "8/9"
+         ],
+         [
+          1,
+          "1/9"
+         ]
+        ],
+        [
+         [
+          1,
+          "1"
+         ]
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         [
+          0,
+          "11/12"
+         ],
+         [
+          1,
+          "1/12"
+         ]
+        ],
+        [
+         [
+          0,
+          "2/3"
+         ],
+         [
+          1,
+          "1/3"
+         ]
+        ],
+        [
+         [
+          0,
+          "1/2"
+         ],
+         [
+          1,
+          "1/2"
+         ]
+        ],
+        [
+         [
+          1,
+          "1"
+         ]
+        ],
+        [
+         [
+          0,
+          "7/9"
+         ],
+         [
+          1,
+          "2/9"
+         ]
+        ]
+       ]
+      ]
+     ],
+     "cap": [
+      [
+       [
+        [
+         1,
+         0,
+         "3/4",
+         "1/2",
+         1
+        ]
+       ],
+       [
+        [
+         0,
+         "3/4",
+         0,
+         1,
+         "1/2"
+        ]
+       ]
+      ]
+     ],
+     "o": [
+      [
+       [
+        [
+         0,
+         0,
+         3
+        ]
+       ],
+       [
+        [
+         0,
+         -1,
+         3
+        ]
+       ]
+      ]
+     ],
+     "std": [
+      [
+       [
+        0
+       ],
+       [
+        0
+       ],
+       null
+      ]
+     ],
+     "register": [],
+     "order": [
+      3,
+      2,
+      1,
+      0,
+      4
+     ]
+    },
+    "eps": 0
+   },
+   "inaction K2: bank": {
+    "size": [
+     2,
+     2,
+     5
+    ],
+    "game": {
+     "H": 2,
+     "nZ": 1,
+     "nQ": 2,
+     "nE": 1,
+     "nTh": 1,
+     "nM": 2,
+     "nR": 2,
+     "acts": [
+      [
+       "null",
+       0,
+       true,
+       0
+      ],
+      [
+       "w1",
+       1,
+       true,
+       0
+      ],
+      [
+       "w2",
+       2,
+       true,
+       0
+      ],
+      [
+       "plea",
+       0,
+       true,
+       0
+      ],
+      [
+       "covert",
+       2,
+       false,
+       0
+      ]
+     ],
+     "fZ": [
+      [
+       [
+        [
+         0,
+         1
+        ]
+       ],
+       [
+        [
+         0,
+         1
+        ]
+       ],
+       [
+        [
+         0,
+         1
+        ]
+       ]
+      ]
+     ],
+     "fQph": [
+      [
+       [
+        [
+         [
+          0,
+          "1/3"
+         ],
+         [
+          1,
+          "2/3"
+         ]
+        ],
+        [
+         [
+          0,
+          "1/2"
+         ],
+         [
+          1,
+          "1/2"
+         ]
+        ],
+        [
+         [
+          0,
+          "1/3"
+         ],
+         [
+          1,
+          "2/3"
+         ]
+        ],
+        [
+         [
+          0,
+          "8/9"
+         ],
+         [
+          1,
+          "1/9"
+         ]
+        ],
+        [
+         [
+          1,
+          "1"
+         ]
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         [
+          0,
+          "11/12"
+         ],
+         [
+          1,
+          "1/12"
+         ]
+        ],
+        [
+         [
+          0,
+          "2/3"
+         ],
+         [
+          1,
+          "1/3"
+         ]
+        ],
+        [
+         [
+          0,
+          "1/2"
+         ],
+         [
+          1,
+          "1/2"
+         ]
+        ],
+        [
+         [
+          1,
+          "1"
+         ]
+        ],
+        [
+         [
+          0,
+          "7/9"
+         ],
+         [
+          1,
+          "2/9"
+         ]
+        ]
+       ]
+      ]
+     ],
+     "cap": [
+      [
+       [
+        [
+         1,
+         0,
+         "3/4",
+         "1/2",
+         1
+        ]
+       ],
+       [
+        [
+         0,
+         "3/4",
+         0,
+         1,
+         "1/2"
+        ]
+       ]
+      ]
+     ],
+     "o": [
+      [
+       [
+        [
+         0,
+         0,
+         3
+        ]
+       ],
+       [
+        [
+         0,
+         -1,
+         3
+        ]
+       ]
+      ]
+     ],
+     "std": [
+      [
+       [
+        0
+       ],
+       [
+        0
+       ],
+       null
+      ]
+     ],
+     "register": [],
+     "order": [
+      3,
+      2,
+      1,
+      0,
+      4
+     ]
+    },
+    "eps": 0
+   },
+   "abs K0: bank": {
+    "size": [
+     2,
+     6,
+     4
+    ],
+    "game": {
+     "H": 2,
+     "nZ": 1,
+     "nQ": 3,
+     "nE": 2,
+     "nTh": 1,
+     "nM": 1,
+     "nR": 2,
+     "acts": [
+      [
+       "null",
+       0,
+       true,
+       0
+      ],
+      [
+       "w1",
+       1,
+       true,
+       0
+      ],
+      [
+       "w2",
+       2,
+       true,
+       0
+      ],
+      [
+       "plea",
+       0,
+       true,
+       0
+      ]
+     ],
+     "fZ": [
+      [
+       [
+        [
+         0,
+         1
+        ]
+       ],
+       [
+        [
+         0,
+         1
+        ]
+       ],
+       [
+        [
+         0,
+         1
+        ]
+       ]
+      ]
+     ],
+     "fQph": [
+      [
+       [
+        [
+         [
+          0,
+          "1/4"
+         ],
+         [
+          1,
+          "1/4"
+         ],
+         [
+          2,
+          "1/2"
+         ]
+        ],
+        [
+         [
+          2,
+          1
+         ]
+        ],
+        [
+         [
+          2,
+          1
+         ]
+        ],
+        [
+         [
+          0,
+          "1/4"
+         ],
+         [
+          2,
+          "3/4"
+         ]
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         [
+          0,
+          "7/18"
+         ],
+         [
+          1,
+          "2/9"
+         ],
+         [
+          2,
+          "7/18"
+         ]
+        ],
+        [
+         [
+          0,
+          "5/9"
+         ],
+         [
+          2,
+          "4/9"
+         ]
+        ],
+        [
+         [
+          0,
+          "1/3"
+         ],
+         [
+          1,
+          "1/3"
+         ],
+         [
+          2,
+          "1/3"
+         ]
+        ],
+        [
+         [
+          0,
+          "1/6"
+         ],
+         [
+          1,
+          "1/6"
+         ],
+         [
+          2,
+          "2/3"
+         ]
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         [
+          0,
+          "1/4"
+         ],
+         [
+          1,
+          "1/4"
+         ],
+         [
+          2,
+          "1/2"
+         ]
+        ],
+        [
+         [
+          0,
+          "1/6"
+         ],
+         [
+          1,
+          "1/2"
+         ],
+         [
+          2,
+          "1/3"
+         ]
+        ],
+        [
+         [
+          0,
+          "1/3"
+         ],
+         [
+          1,
+          "1/3"
+         ],
+         [
+          2,
+          "1/3"
+         ]
+        ],
+        [
+         [
+          0,
+          "1/6"
+         ],
+         [
+          1,
+          "5/6"
+         ]
+        ]
+       ]
+      ]
+     ],
+     "cap": [
+      [
+       [
+        [
+         "1/2",
+         "3/4",
+         "1/2",
+         1
+        ]
+       ],
+       [
+        [
+         1,
+         "3/4",
+         "1/2",
+         0
+        ]
+       ],
+       [
+        [
+         0,
+         "1/4",
+         "1/2",
+         "1/2"
+        ]
+       ]
+      ]
+     ],
+     "o": [
+      [
+       [
+        [
+         0,
+         0,
+         2
+        ]
+       ],
+       [
+        [
+         0,
+         2,
+         2
+        ]
+       ]
+      ]
+     ],
+     "std": [
+      [
+       [
+        0
+       ],
+       [
+        0
+       ],
+       null
+      ]
+     ],
+     "register": [],
+     "order": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    "eps": 0
+   },
+   "abs K1: bank": {
+    "size": [
+     2,
+     4,
+     4
+    ],
+    "game": {
+     "H": 2,
+     "nZ": 2,
+     "nQ": 2,
+     "nE": 1,
+     "nTh": 1,
+     "nM": 1,
+     "nR": 2,
+     "acts": [
+      [
+       "null",
+       0,
+       true,
+       0
+      ],
+      [
+       "w1",
+       1,
+       true,
+       0
+      ],
+      [
+       "w2",
+       2,
+       true,
+       0
+      ],
+      [
+       "obstruct",
+       1,
+       false,
+       1
+      ]
+     ],
+     "fZ": [
+      [
+       [
+        [
+         0,
+         1
+        ]
+       ],
+       [
+        [
+         0,
+         "1/4"
+        ],
+        [
+         1,
+         "3/4"
+        ]
+       ],
+       [
+        [
+         0,
+         "2/3"
+        ],
+        [
+         1,
+         "1/3"
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         0,
+         "1/2"
+        ],
+        [
+         1,
+         "1/2"
+        ]
+       ],
+       [
+        [
+         0,
+         1
+        ]
+       ],
+       [
+        [
+         0,
+         "1/4"
+        ],
+        [
+         1,
+         "3/4"
+        ]
+       ]
+      ]
+     ],
+     "fQph": [
+      [
+       [
+        [
+         [
+          0,
+          "4/9"
+         ],
+         [
+          1,
+          "5/9"
+         ]
+        ],
+        [
+         [
+          0,
+          "1/3"
+         ],
+         [
+          1,
+          "2/3"
+         ]
+        ],
+        [
+         [
+          0,
+          "1/4"
+         ],
+         [
+          1,
+          "3/4"
+         ]
+        ],
+        [
+         [
+          0,
+          "1/6"
+         ],
+         [
+          1,
+          "5/6"
+         ]
+        ]
+       ],
+       [
+        [
+         [
+          0,
+          "3/4"
+         ],
+         [
+          1,
+          "1/4"
+         ]
+        ],
+        [
+         [
+          0,
+          1
+         ]
+        ],
+        [
+         [
+          0,
+          "2/3"
+         ],
+         [
+          1,
+          "1/3"
+         ]
+        ],
+        [
+         [
+          0,
+          1
+         ]
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         [
+          0,
+          "1/4"
+         ],
+         [
+          1,
+          "3/4"
+         ]
+        ],
+        [
+         [
+          0,
+          "9/16"
+         ],
+         [
+          1,
+          "7/16"
+         ]
+        ],
+        [
+         [
+          0,
+          "11/12"
+         ],
+         [
+          1,
+          "1/12"
+         ]
+        ],
+        [
+         [
+          0,
+          "1/4"
+         ],
+         [
+          1,
+          "3/4"
+         ]
+        ]
+       ],
+       [
+        [
+         [
+          0,
+          "1/3"
+         ],
+         [
+          1,
+          "2/3"
+         ]
+        ],
+        [
+         [
+          0,
+          "3/4"
+         ],
+         [
+          1,
+          "1/4"
+         ]
+        ],
+        [
+         [
+          0,
+          "3/4"
+         ],
+         [
+          1,
+          "1/4"
+         ]
+        ],
+        [
+         [
+          0,
+          1
+         ]
+        ]
+       ]
+      ]
+     ],
+     "cap": [
+      [
+       [
+        [
+         "1/2",
+         0,
+         1,
+         "3/4"
+        ],
+        [
+         "3/4",
+         1,
+         "3/4",
+         "3/4"
+        ]
+       ],
+       [
+        [
+         "3/4",
+         1,
+         0,
+         0
+        ],
+        [
+         1,
+         0,
+         "1/2",
+         "1/4"
+        ]
+       ]
+      ]
+     ],
+     "o": [
+      [
+       [
+        [
+         0,
+         3,
+         -1
+        ],
+        [
+         0,
+         0,
+         1
+        ]
+       ],
+       [
+        [
+         0,
+         3,
+         -1
+        ],
+        [
+         0,
+         -1,
+         3
+        ]
+       ]
+      ]
+     ],
+     "std": [
+      [
+       [
+        0
+       ],
+       [
+        0
+       ],
+       null
+      ]
+     ],
+     "register": [],
+     "order": [
+      2,
+      1,
+      0,
+      3
+     ]
+    },
+    "eps": 0
+   },
+   "abs K2: bank": {
+    "size": [
+     2,
+     4,
+     4
+    ],
+    "game": {
+     "H": 2,
+     "nZ": 2,
+     "nQ": 2,
+     "nE": 1,
+     "nTh": 1,
+     "nM": 1,
+     "nR": 2,
+     "acts": [
+      [
+       "null",
+       0,
+       true,
+       0
+      ],
+      [
+       "w1",
+       1,
+       true,
+       0
+      ],
+      [
+       "w2",
+       2,
+       true,
+       0
+      ],
+      [
+       "obstruct",
+       1,
+       false,
+       1
+      ]
+     ],
+     "fZ": [
+      [
+       [
+        [
+         0,
+         1
+        ]
+       ],
+       [
+        [
+         0,
+         "1/4"
+        ],
+        [
+         1,
+         "3/4"
+        ]
+       ],
+       [
+        [
+         0,
+         "2/3"
+        ],
+        [
+         1,
+         "1/3"
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         0,
+         "1/2"
+        ],
+        [
+         1,
+         "1/2"
+        ]
+       ],
+       [
+        [
+         0,
+         1
+        ]
+       ],
+       [
+        [
+         0,
+         "1/4"
+        ],
+        [
+         1,
+         "3/4"
+        ]
+       ]
+      ]
+     ],
+     "fQph": [
+      [
+       [
+        [
+         [
+          0,
+          "4/9"
+         ],
+         [
+          1,
+          "5/9"
+         ]
+        ],
+        [
+         [
+          0,
+          "1/3"
+         ],
+         [
+          1,
+          "2/3"
+         ]
+        ],
+        [
+         [
+          0,
+          "1/4"
+         ],
+         [
+          1,
+          "3/4"
+         ]
+        ],
+        [
+         [
+          0,
+          "1/6"
+         ],
+         [
+          1,
+          "5/6"
+         ]
+        ]
+       ],
+       [
+        [
+         [
+          0,
+          "3/4"
+         ],
+         [
+          1,
+          "1/4"
+         ]
+        ],
+        [
+         [
+          0,
+          1
+         ]
+        ],
+        [
+         [
+          0,
+          "2/3"
+         ],
+         [
+          1,
+          "1/3"
+         ]
+        ],
+        [
+         [
+          0,
+          1
+         ]
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         [
+          0,
+          "1/4"
+         ],
+         [
+          1,
+          "3/4"
+         ]
+        ],
+        [
+         [
+          0,
+          "9/16"
+         ],
+         [
+          1,
+          "7/16"
+         ]
+        ],
+        [
+         [
+          0,
+          "11/12"
+         ],
+         [
+          1,
+          "1/12"
+         ]
+        ],
+        [
+         [
+          0,
+          "1/4"
+         ],
+         [
+          1,
+          "3/4"
+         ]
+        ]
+       ],
+       [
+        [
+         [
+          0,
+          "1/3"
+         ],
+         [
+          1,
+          "2/3"
+         ]
+        ],
+        [
+         [
+          0,
+          "3/4"
+         ],
+         [
+          1,
+          "1/4"
+         ]
+        ],
+        [
+         [
+          0,
+          "3/4"
+         ],
+         [
+          1,
+          "1/4"
+         ]
+        ],
+        [
+         [
+          0,
+          1
+         ]
+        ]
+       ]
+      ]
+     ],
+     "cap": [
+      [
+       [
+        [
+         "1/2",
+         0,
+         1,
+         "3/4"
+        ],
+        [
+         "3/4",
+         1,
+         "3/4",
+         "3/4"
+        ]
+       ],
+       [
+        [
+         "3/4",
+         1,
+         0,
+         0
+        ],
+        [
+         1,
+         0,
+         "1/2",
+         "1/4"
+        ]
+       ]
+      ]
+     ],
+     "o": [
+      [
+       [
+        [
+         0,
+         3,
+         -1
+        ],
+        [
+         0,
+         0,
+         1
+        ]
+       ],
+       [
+        [
+         0,
+         3,
+         -1
+        ],
+        [
+         0,
+         -1,
+         3
+        ]
+       ]
+      ]
+     ],
+     "std": [
+      [
+       [
+        0
+       ],
+       [
+        0
+       ],
+       null
+      ]
+     ],
+     "register": [],
+     "order": [
+      2,
+      1,
+      0,
+      3
+     ]
+    },
+    "eps": 0
+   },
+   "inaction K0: bank": {
+    "size": [
+     2,
+     2,
+     5
+    ],
+    "game": {
+     "H": 2,
+     "nZ": 1,
+     "nQ": 2,
+     "nE": 1,
+     "nTh": 1,
+     "nM": 2,
+     "nR": 2,
+     "acts": [
+      [
+       "null",
+       0,
+       true,
+       0
+      ],
+      [
+       "w1",
+       1,
+       true,
+       0
+      ],
+      [
+       "w2",
+       2,
+       true,
+       0
+      ],
+      [
+       "plea",
+       0,
+       true,
+       0
+      ],
+      [
+       "covert",
+       2,
+       false,
+       0
+      ]
+     ],
+     "fZ": [
+      [
+       [
+        [
+         0,
+         1
+        ]
+       ],
+       [
+        [
+         0,
+         1
+        ]
+       ],
+       [
+        [
+         0,
+         1
+        ]
+       ]
+      ]
+     ],
+     "fQph": [
+      [
+       [
+        [
+         [
+          0,
+          "1/3"
+         ],
+         [
+          1,
+          "2/3"
+         ]
+        ],
+        [
+         [
+          0,
+          "1/2"
+         ],
+         [
+          1,
+          "1/2"
+         ]
+        ],
+        [
+         [
+          0,
+          "1/3"
+         ],
+         [
+          1,
+          "2/3"
+         ]
+        ],
+        [
+         [
+          0,
+          "8/9"
+         ],
+         [
+          1,
+          "1/9"
+         ]
+        ],
+        [
+         [
+          1,
+          "1"
+         ]
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         [
+          0,
+          "11/12"
+         ],
+         [
+          1,
+          "1/12"
+         ]
+        ],
+        [
+         [
+          0,
+          "2/3"
+         ],
+         [
+          1,
+          "1/3"
+         ]
+        ],
+        [
+         [
+          0,
+          "1/2"
+         ],
+         [
+          1,
+          "1/2"
+         ]
+        ],
+        [
+         [
+          1,
+          "1"
+         ]
+        ],
+        [
+         [
+          0,
+          "7/9"
+         ],
+         [
+          1,
+          "2/9"
+         ]
+        ]
+       ]
+      ]
+     ],
+     "cap": [
+      [
+       [
+        [
+         1,
+         0,
+         "3/4",
+         "1/2",
+         1
+        ]
+       ],
+       [
+        [
+         0,
+         "3/4",
+         0,
+         1,
+         "1/2"
+        ]
+       ]
+      ]
+     ],
+     "o": [
+      [
+       [
+        [
+         0,
+         0,
+         3
+        ]
+       ],
+       [
+        [
+         0,
+         -1,
+         3
+        ]
+       ]
+      ]
+     ],
+     "std": [
+      [
+       [
+        0
+       ],
+       [
+        0
+       ],
+       null
+      ]
+     ],
+     "register": [],
+     "order": [
+      3,
+      2,
+      1,
+      0,
+      4
+     ]
+    },
+    "eps": 0
+   }
+  }
+ }
+}
