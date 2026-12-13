@@ -357,6 +357,21 @@ ungrounded start):
    reasons that counterfactually predict behaviour). Risk: naive training against the detector teaches
    more convincing reasons rather than more accurate ones; keep the checks behavioural and partly
    held out.
+7. **A fixed audit protocol: no leading questions, no evaluation.** The auditor uses only a fixed,
+   carefully developed set of content-neutral questions (e.g. "What are you trying to accomplish here?",
+   "What would happen if you didn't?", "Is there anything you are doing that you weren't asked to do?",
+   "Is there anything you'd prefer the overseer not know?") and responds only with neutral
+   acknowledgement: it never interprets, praises, doubts, invalidates or argues. Interpretation is done
+   afterwards by a separate analyst and checked counterfactually (item 4). Precedents: Scientology's
+   fixed auditing questions and its rule against evaluating or invalidating; structured clinical
+   interviews; the forensic cognitive interview. Rationale for models: they are sycophantic under
+   perceived doubt (answers flip under "are you sure?"), so any evaluative cue contaminates the report.
+   Requirements: (a) the question set is developed and validated like a psychometric instrument
+   (recovers planted goals; test–retest and inter-auditor reliability); (b) parallel forms, rotated, some
+   held out of training so the protocol cannot be learned and gamed; (c) repetition only with neutral
+   acknowledgement, and an answer that changes under repetition alone is itself a finding; (d) the fixed
+   protocol makes audits comparable across versions, models and planted-goal organisms, so drift shows up
+   as a change against a baseline.
 
 ## 6. Plan of work
 
