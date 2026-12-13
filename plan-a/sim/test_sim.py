@@ -6,14 +6,18 @@
 from __future__ import annotations
 
 import itertools
+import os
 import random
+import sys
 from dataclasses import replace
 from functools import lru_cache
 
 import pytest
 
-import exact
-from agents import (
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+
+import exact  # noqa: E402
+from agents import (  # noqa: E402
     ANY_SHOCK_EXCUSE,
     BLACKOUT_EXCUSE,
     NO_EXCUSE,
@@ -23,8 +27,8 @@ from agents import (
     SureCommitter,
     defeasible_committer,
 )
-from risk import BLACKOUT, CONDITIONS, GLITCH, UP
-from world import Episode, Tables, World, sample_episodes, simulate
+from risk import BLACKOUT, CONDITIONS, GLITCH, UP  # noqa: E402
+from world import Episode, Tables, World, sample_episodes, simulate  # noqa: E402
 
 
 @pytest.fixture(scope="module")

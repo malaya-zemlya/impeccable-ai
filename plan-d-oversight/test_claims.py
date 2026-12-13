@@ -5,17 +5,36 @@ Run from the repository root:
 """
 from __future__ import annotations
 
+import importlib.util
 import os
 import sys
 from fractions import Fraction as F
 
 import pytest
 
-sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
 
 from mini import Agent, evaluate, solve  # noqa: E402
-from worlds import (Bank, Cable, Cliff, Door, Ignore, IgnoreZ, Rand, Salami, Slack, Threat,  # noqa: E402
-                    Timer, Trap, Tunnel, Weaken)
+
+
+def _load_worlds():
+    """Load this folder's worlds.py as ``mini_worlds``. plan-c/side-constraints also has a
+    ``worlds`` module, so a bare ``import worlds`` collides when pytest runs from the repository
+    root. The name matches experiments/paths.py, so both share one module object."""
+    if "mini_worlds" in sys.modules:
+        return sys.modules["mini_worlds"]
+    spec = importlib.util.spec_from_file_location("mini_worlds", os.path.join(HERE, "worlds.py"))
+    mod = importlib.util.module_from_spec(spec)
+    sys.modules["mini_worlds"] = mod
+    spec.loader.exec_module(mod)
+    return mod
+
+
+_w = _load_worlds()
+Bank, Cable, Cliff, Door, Ignore, IgnoreZ = _w.Bank, _w.Cable, _w.Cliff, _w.Door, _w.Ignore, _w.IgnoreZ
+Rand, Salami, Slack, Threat, Timer, Trap = _w.Rand, _w.Salami, _w.Slack, _w.Threat, _w.Timer, _w.Trap
+Tunnel, Weaken = _w.Tunnel, _w.Weaken
 
 NONE = Agent()
 LIST = Agent(protect="list")
