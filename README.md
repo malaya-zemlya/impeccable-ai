@@ -54,8 +54,18 @@ Two research notes, [Plan A](plan-a/note.md) and [Plan C](plan-c/note.md), have 
   By decision, the agent no longer protects the overseer's ways of *observing* it, since those are
   open-ended and protecting them all paralyses it. It discloses its effects on them instead (candour).
   It protects only the *control* channels (stop, revise, reconfigure, report), with a per-step filter
-  tested against every overseer move sequence ([memo §8](plan-d-oversight/design.md)). §8 is argued
-  and partly proved, but not yet checked.
+  tested against every overseer move sequence ([memo §8](plan-d-oversight/design.md)). §8 is proved in
+  part and checked mechanically ([results §6](verification/exhaustive/results.md)); not refereed.
+- *A conscience that can reward ([Plan E](plan-e-feedback/design.md), 2026-12-13; proved in the finite
+  model, checked on hand-built and random worlds, not refereed).* The sign of the conscience's signal
+  is not what makes it stable. What matters is *saturation*: at every state, doing right earns the
+  highest verdict available there. Praise whose ceiling varies with the situation makes a far-sighted
+  agent manufacture occasions (the firefighter who sets fires); guilt the agent could not avoid makes it
+  avoid occasions (promise avoidance). Both are the same defect with opposite signs. A positive
+  constant is a stake against being stopped, so the ceiling should be zero. Banked moral credit
+  corrupts every rule, and pride felt only when watched opens an observed/unobserved gap. Positive
+  verdicts are safe and useful as *information* ("that was right", "you needn't have held back"),
+  which cures scrupulosity without a stake.
 
 **Open holes.**
 1. *Noble-cause corruption and side constraints.* At α = 0 an agent whose competence standard is
@@ -412,6 +422,7 @@ Plan C first pass (theory and simulation): [research note](plan-c/note.md), revi
 verification ([reports](verification/)); see Status above.
 Plan D, protecting oversight without a stake (open hole 2): [design memo](plan-d-oversight/design.md)
 and [numeric study](plan-d-oversight/experiments/findings.md); not yet refereed.
+Plan E, a conscience that can reward: [design memo](plan-e-feedback/design.md); not yet refereed.
 Plan B has not been started.
 
 1. Fix definitions: make I0–I5 precise in the formal setup; decide how "could have known" is bounded;
