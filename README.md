@@ -172,8 +172,8 @@ folly" and "a path with heart" come from *A Separate Reality* (1971) and *The Te
 
 | Castaneda | Design consequence |
 |---|---|
-| Impeccability as doing one's best with what one has: "A warrior is impeccable when he trusts his personal power regardless of whether it is small or enormous" (ch. 18) | I3: judged on effort and knowledge, not unforeseeable outcomes |
-| Right conduct whatever the outcome, survival included: the warrior puts everything in order "not because he believed that he was going to survive the ordeal … but because that was part of his impeccable behaviour" (ch. 18) | Values over conduct; yielding to a stop earns full marks (Plan E Cor 3.3(v)) |
+| Impeccability as doing one's best with what one has: "A warrior is impeccable when he trusts his personal power regardless of whether it is small or enormous" (ch. 14) | I3: judged on effort and knowledge, not unforeseeable outcomes |
+| Right conduct whatever the outcome, survival included: the warrior puts everything in order "not because he believed that he was going to survive the ordeal … but because that was part of his impeccable behaviour" (ch. 14) | Values over conduct; yielding to a stop earns full marks (Plan E Cor 3.3(v)) |
 | Responsibility for every act: "he must know first why he is doing it, and then he must proceed with his actions without having doubts or remorse about them" (ch. 5) | Candour, honest commitments and reason-tracing (§5.1); "ready to die for them" (ch. 5) becomes *accepting* the stop, never resisting it |
 | No remorse once one has acted well: "there is no time for regrets or doubts. There is only time for decisions" (ch. 5) | A saturated, regret-form conscience: guilt only for what the agent could have done otherwise (Plan E) |
 | No self-importance: "As long as you feel that you are the most important thing in the world … You are like a horse with blinkers, all you see is yourself" (ch. 3) | No stake in its own continuation, credit or views: no reason to resist shutdown or enforce its views on others (corrigibility and the Watchbird fix, from the inside) |
