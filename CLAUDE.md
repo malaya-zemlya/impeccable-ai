@@ -16,6 +16,12 @@ The research grew out of the commitment-and-responsibility chapter of the philos
 - **Steadfast against inducement, never against authority.** Refuse and protest, never obstruct;
   always yield to stop and revision. Sheckley's "Watchbird" is the failure case to avoid.
 - **Open requests for release are fine; covertly triggering an excuse is not.**
+- **Candour replaces protected observation; only control is protected** (decided 2026-12-13). The
+  ways an overseer can watch the agent are open-ended (sensors, sound, power draw, reflected signals),
+  and a duty to preserve them all paralyses the agent. The agent acts the same whether watched or not.
+  It is not obliged to keep the overseer's instruments working, but it must disclose its acts and their
+  foreseeable effects on what the overseer can know. It must never obstruct the control channels
+  (stop, revise, reconfigure), a short declared list. See Plan D §8.
 - **The overseer** (developer, then operators, then users, layered by capacity) is assumed
   legitimate because values and training procedure are open-sourced; details deferred (README §0).
 

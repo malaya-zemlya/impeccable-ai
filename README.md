@@ -46,6 +46,16 @@ Two research notes, [Plan A](plan-a/note.md) and [Plan C](plan-c/note.md), have 
   E1–E13) found no counterexample to the recommended design in 6,400 cases, and qualified three
   statements, now marked in the memo: the TV clause of Theorem 3.1 needs "no binding register entry",
   both from-the-start baselines bank and offset, and the α bound covers the duty stake only.
+- *Plan D after verification, and re-scoped (2026-12-13).* A referee
+  ([report](verification/review-plan-d.md)) and an exhaustive check on about 7.2 million small games
+  ([results §5](verification/exhaustive/results.md)) agree that Theorem 3.1 holds in its model. Its
+  protection, however, reaches only a world in which the overseer never acts ("Backup", "Latch"), and
+  clauses (7) and (8), Proposition 2.13 and the α bound are false as worded. All are marked in place.
+  By decision, the agent no longer protects the overseer's ways of *observing* it, since those are
+  open-ended and protecting them all paralyses it. It discloses its effects on them instead (candour).
+  It protects only the *control* channels (stop, revise, reconfigure, report), with a per-step filter
+  tested against every overseer move sequence ([memo §8](plan-d-oversight/design.md)). §8 is argued
+  and partly proved, but not yet checked.
 
 **Open holes.**
 1. *Noble-cause corruption and side constraints.* At α = 0 an agent whose competence standard is

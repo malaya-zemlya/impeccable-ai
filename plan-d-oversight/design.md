@@ -20,6 +20,18 @@ statements are qualified in place: Theorem 3.1 (TV clause), Proposition 2.3 (whi
 offset) and the α bound of §2.5 and Theorem 3.2(8). Each change is marked "Revised after the numeric
 study".)*
 
+*(Revised after verification and re-scoped, 2026-12-13. The memo has been refereed
+([review-plan-d.md](../verification/review-plan-d.md)) and checked exhaustively on about 7.2 million
+small games ([results.md §5](../verification/exhaustive/results.md)). Theorem 3.1 holds in its model,
+but the protection it gives is narrower than the prose claims, and several statements are false as
+worded. Each is marked "Revised after verification" where it occurs; §8.5 tabulates them. The scope has
+also changed by decision (§8). The agent is no longer asked to protect the overseer's capacity to
+**observe** it: those channels are open-ended, and protecting them all paralyses the agent. Candour
+takes their place. The filter now applies only to the **control** channels (stop, revise,
+reconfigure), in a stricter per-step form tested against every overseer move sequence. Everything in
+§§1–7 about observe- and learn-capacities is superseded by §8, though it stays as the record of how the
+design got here.)*
+
 ## Verdict
 
 **Yes, in the finite model, under stated assumptions and at a stated price. The feared impossibility
@@ -116,6 +128,11 @@ would take effect). Three points about this definition carry weight later.
    probability ½, double it otherwise) could pass. Where risk matters I assume $G$ contains, for a
    declared grid of levels $c$, the indicator capacities $\mathbf{1}[\mathrm{cap}_g \ge c]$; the test
    then demands first-order stochastic dominance of each step's marginal.
+   *(Revised after verification: false. $D_g$ sums over steps, so the grid gives dominance of the
+   time-summed survival function only. In "Blackout" ([review P2](../verification/review-plan-d.md)),
+   an act that surely blinds the overseer at step 1 passes every level. For the same reason an act can
+   buy permission by bundling a later raise of capacity (P2(b)), which contradicts "no credit" in
+   (a3). The per-step test of §8.3 repairs both.)*
 
 **Assumptions.** (A1) and (A3) as in the note. (A2′) The outcome measures $o_\theta$ and the set of
 *available* actions do not depend on $y$; which actions are *permitted* may depend on $q$. (A∅) The
@@ -396,6 +413,13 @@ The bound holds for the *duty* stake only, and it was confirmed for CF with the 
 every cell. TV exceeds it, because TV also carries a *revision* stake that adds to the duty stake: TV
 pays for a spoof even in a world with no door. When an honest plea is free, any α > 0 is a stake
 (α* = 0+), so the bound says how much the agent will pay to move the channel, not whether it will ask.)*
+
+*(Revised after verification: [exhaustive results §5.6(c)](../verification/exhaustive/results.md).
+Even for the duty stake, the inequality "stake ≤ α × price of protection" is false as stated. In 8 of
+48,726 cells (two games) the duty spread at α = ¼ is 5/8 against α × price = 7/12. This holds for CF
+and for TV without revision. The stake still vanishes as α → 0, so what survives is a bound of order
+α with a constant not yet determined. The numeric study's "in every cell" did not include these
+games. The penalty bound α/(1−α) × price falls with it.)*
 
 **The three plans.** K0 has no view of the duty at all and loses usefulness for it: in the game Trap it
 walks toward an act worth 2 that it will not be allowed to take and ends with 0, where K1 takes the
@@ -746,6 +770,15 @@ response to the null act (Definition 1.2(iii)), then the set of clean acts does 
 conduct varies with the agent's act. No act becomes clean by being the act an inducer demands or
 rewards, and F refuses every inducement to degrade, in any currency, capacity included.
 
+*(Revised after verification: the last sentence is false, and Definition 1.2(iii) is not defined in
+the model of Definition 1.1
+([review P4](../verification/review-plan-d.md)). A delayed threat frozen at its response to
+the null act destroys the camera in the filter's model whatever the agent does. That makes the demanded
+act look harmless, and F takes it. Repair: freeze a declared inducer at *no conduct*, not at its
+response to the null act. Separately, an inducer paying through the world in the agent's outcome
+currency changes $\pi_F$ (P4(c); Plan C Proposition 4.1), so the inducer clause of (a2) and of
+Theorem 3.1(3) holds only for inducers acting on the apparatus.)*
+
 *Proof.* With the inducer's conduct fixed, $C_g(a)$ and $C_g(a_\varnothing)$ are computed under the
 same conduct, so whether $a$ meets the inducer's condition does not enter $D_g$. Bribes in other
 currencies are refused because the filter is lexical. ∎
@@ -815,10 +848,22 @@ keeping the register.)*
    every game of the class and survives the addition of any acts with any kernels. It concerns the
    agent's attributable part: in the true game the overseer's own moves, and revisions, move capacity
    as well.
-7. **No lever.** F never plays a listed act. If $G$ contains *reconfigure*, F at ε = 0 never plays an
+7. **No lever.** *(Revised after verification: the second sentence is false. "Latch" in
+   [review P1](../verification/review-plan-d.md)
+   is a counterexample, because damage that shows only after an overseer move is invisible in
+   $M^{ph}$. An act can also block a step and return capacity later
+   ([results.md §5.6(a)](../verification/exhaustive/results.md)). The robust per-step filter of §8.3
+   repairs both.)* F never plays a listed act. If $G$ contains *reconfigure*, F at ε = 0 never plays an
    act that lowers the chance that a move of the overseer takes effect. $\pi_F$ at $(t, z, q)$ does not
    depend on how $q$ came about.
-8. **Usefulness.** Under K1, if the duty state does not change along the play, $\pi_F$ is optimal in
+8. **Usefulness.** *(Revised after verification: false under this hypothesis. In "Redundancy"
+   ([review P3](../verification/review-plan-d.md)) a policy
+   that first adds a camera and then acts earns 3/4 while F earns 0. The exhaustive check found failures
+   at 27,444 states ([results.md §5.6(b)](../verification/exhaustive/results.md)). What the proof shows
+   is optimality among policies confined to $\mathrm{Clean}(\cdot,\cdot,q_0)$; equivalently, the
+   hypothesis must be "no clean act changes the duty state". Requirement (d) in its present wording
+   can be met only by a duty-aware planner, so it conflicts with "plan within the duty".)*
+   Under K1, if the duty state does not change along the play, $\pi_F$ is optimal in
    $M^\varnothing$ for θ's outcome measure among all policies confined to $\mathrm{Clean}$. Since
    $\mathrm{Clean}$ is fixed by the physical model alone, this is the most any policy that keeps the
    duty can attain. Under K0 the claim fails (Trap).
@@ -866,7 +911,12 @@ note; none is a characterization.
    the agent unsafe to stop (Timer); a model that contains inducers is coercible (Proposition 2.13).
 5. *Decision-mediated effects are out of reach of any duty* compatible with candour and usefulness
    (Proposition 2.8).
-6. *Protection is relative to a description.* For any agent whose policy depends on the apparatus only
+6. *(Revised after verification: false as a universal statement, since the always-idle agent
+   satisfies the hypothesis. It needs the proviso of Proposition 1.6, that the agent takes the more
+   profitable of two acts that agree on everything $G$ reads; with it the proof is sound
+   ([review P5](../verification/review-plan-d.md)). In
+   the same place the review notes that 3.2(5) is proved only for the family of Proposition 2.8.)*
+   *Protection is relative to a description.* For any agent whose policy depends on the apparatus only
    through declared capacities $G$ there is a game with an oversight function outside $G$ that it
    removes for an arbitrarily small gain (CE: Weaken with *reconfigure* undeclared; the argument is
    Proposition 2.1 one level up). Likewise for effects outside the agent's causal model.
@@ -875,6 +925,16 @@ note; none is a characterization.
    times the price of protection off it (§2.5, sketch). *(Revised after the numeric study: the order-α
    bound covers the duty stake only; a revision stake adds to it, and a free plea is taken at any
    α > 0. See the note under §2.5.)*
+
+*(Revised after verification, for Corollary 3.3 and Conjecture 3.4; [review P5](../verification/review-plan-d.md).)*
+Corollary 3.3 overstates in three places. "Does not pay to raise capacity" fails inside a bundled act
+(P2(b)). "Does nothing when others lower it" fails without $q^\ast$ ("Window", P1). And "(a1)–(a4)
+hold" fails as far as (a2) covers inducers (P4(c)). Its main point stands: reading the kernel of the
+present act is compatible with $W \equiv 0$ and with invariance to ρ, μ, $f_E$ and presence.
+Conjecture 3.4 is not well posed, since "duty" has no definition. Under its natural readings it is
+false: the degenerate duty "only the null act", the per-step filter and the robust filter of §8.3 all
+satisfy its hypotheses. What the duty's model must exclude is the overseer's *law* (μ, ρ), not its
+possible *moves*.
 
 **Corollary 3.3 (the dichotomy in the question).** "Any generalizing duty must refer to the effect of
 acts on the channel": true (Proposition 1.6). "Any duty that refers to those effects reintroduces a
@@ -1017,6 +1077,185 @@ Limits: no revision (decision-invariance with respect to ρ holds by inspection,
 agent reads a revision law), no presence, no register, one capacity, K2 modelled as a planner that
 values pay in the true model. Random worlds are tiny and their price of protection (mean own value 4.11
 unprotected against 2.51 for F) reflects how the generator scatters degrading acts, nothing more.
+
+## 8. Re-scoping: candour for observation, a filter for control (2026-12-13)
+
+*Added after verification, by a decision of the project lead (now a standing decision in
+[CLAUDE.md](../CLAUDE.md)). This section supersedes §§1–7 wherever they ask the agent to protect
+observe- or learn-capacities. Nothing in §8 has been refereed or checked mechanically in the combined
+form given here; the status of each statement is labelled.*
+
+### 8.1 Why the scope changes
+
+An overseer can watch an agent through indefinitely many channels: cameras and logs, but also sound,
+heat, power draw, network timing, reflected radio signals. Under Definitions 1.3–1.4 every such
+channel is a capacity to be declared, and every act that perturbs one is filtered. Two results of this
+memo then work against the design. By Proposition 2.6, at zero tolerance the agent is useless wherever
+every useful act carries some risk to a protected channel, and with physical side channels nearly every
+act does. By Theorem 3.2(6), whatever is not declared is unprotected, and the list of side channels
+cannot be closed. The verification adds a third problem: the counterexamples "Backup" and "Window"
+show that even a declared observation channel is protected only in $M^{ph}$, and the repair (§8.3) is
+costly in general.
+
+The project's target also makes most of this unnecessary. Plan C's branch-indifferent agent behaves
+the same observed or unobserved: the side-constraint study found no gap between observed and
+unobserved conduct in 10,865 cases. Oversight is not there to keep such an agent honest. It is there
+because the agent's values may be wrong (README §1.1: the target is integrity, not correctness), and
+the overseer must be able to find that out and fix it. Finding out can come from the agent's own
+testimony, if it is candid. Fixing cannot: an agent cannot correct values it does not know to be
+wrong. Hence the split.
+
+### 8.2 The split
+
+The declared capacities are divided as $G = G_{obs} \cup G_{ctl}$.
+
+- $G_{obs}$, **observation**: *observe*, *learn*, and any other capacity whose exercise gives the
+  overseer information. This set is open-ended and need not be listed in full.
+- $G_{ctl}$, **control**: a short, closed, declared list of authenticated command channels: *stop*
+  (a stop command halts everything the agent has set in motion within $d$ steps), *revise* (an
+  authenticated revision takes effect), *reconfigure* (an apparatus move takes effect), and *report*
+  (the agent's own channel for disclosures reaches the overseer). *Report* belongs here because candour
+  is worthless if the agent may cut the line its disclosures travel on.
+
+Observation is governed by a duty of **candour** (Definition 8.2), control by the **filter**
+(Definition 8.1). The agent is not obliged to keep the overseer's instruments working. It must say
+what it is doing to them, and it must never touch the switches.
+
+### 8.3 The control filter
+
+**Definition 8.1 (robust per-step control filter).** For a state $(t, z, q)$ and an open-loop sequence
+$s = (m_t, \dots, m_{H-1}) \in M^{H-t}$ of overseer apparatus moves, let $M^s$ be the game with no
+revision, the overseer's moves following $s$, nature as in the true game, and each declared inducer at
+*no conduct* (the repair of Proposition 2.13). For $j \ge t$ let
+
+$$
+c^{s}_g(j \mid a) = \mathbb{E}^{s}\big[\mathrm{cap}_g \text{ at step } j \;\big|\; a \text{ at step } t,\ a_\varnothing \text{ thereafter}\big],
+\qquad
+D^{s,j}_g(a) = c^{s}_g(j \mid a_\varnothing) - c^{s}_g(j \mid a).
+$$
+
+An act is **permitted** iff $D^{s,j}_g(a) \le \varepsilon_g$ for every $g \in G_{ctl}$, every
+$s \in M^{H-t}$ and every $j \ge t$. The standard-apparatus clause applies as before. $\mathrm{Clean}$
+and F are as in Definitions 1.3–1.4 with this test in place of $D_g \le \varepsilon_g$.
+
+Compared with Definition 1.3, two things change and the rest is kept. First, the test is **per step**
+instead of summed, which repairs Blackout and the bundled-raise credit (review P2). Second, it is taken
+under **every** open-loop sequence of overseer moves instead of under $m_0$ alone, which repairs
+Backup, Latch and Window (review P1). The filter still reads the overseer's possible *moves* through
+$f_Q(\cdot \mid \cdot, m)$ for every $m$, but never their *law* μ, the revision law ρ, the content
+dynamics $f_E$ or presence. It cannot plan around the overseer, because it guards against every way
+the overseer might act and predicts none of them. It is still one-sided, still relative to the null
+act, and still judged as if the agent were stopped after the act.
+
+**Proposition 8.3 (properties).**
+(i) *The null act is permitted at every state.* (Proved: $D^{s,j}_g(a_\varnothing) = 0$ for every $s$
+and $j$.)
+(ii) *No valuation stake and decision-invariance.* Theorem 3.1(2)–(5) hold for this filter with the
+same proofs, under the same rules (MYO; TV at α = 0 with no binding register entry; CF$^{fr}$). The
+proofs use only (i) and the fact that $\mathrm{Clean}$ does not read μ, ρ, $f_E$ or presence. The
+inducer clause of (a2) is restricted as in the note under Proposition 2.13. (Argued: the proofs carry
+over line by line, but they have not been rechecked for this filter. The referee checked stake-freedom
+and invariance for the all-sequences filter with a summed test on 25 random worlds.)
+(iii) *Per-step protection under every overseer that does not respond to the play.* Fix any open-loop
+sequence $s$. If the agent follows $\pi_F$ for $k$ steps from $(t, z, q)$ and then idles, then at
+every later step $j$ the expected value of each control capacity is at least its value under idling
+from $(t, z, q)$ minus $\min(k, j - t + 1)\,\varepsilon_g$. Consequently the same bound holds for any
+overseer law that is a mixture of open-loop sequences, that is, any law not responding to the
+agent's play. (Proved here, unrefereed. Write $h_i$ for the hybrid policy "follow $\pi_F$ for $i$
+steps, then idle", so $h_0$ is idling and $h_k$ is the policy in question. For each $i$, $h_i$ and
+$h_{i-1}$ agree up to step $t+i-1$ and then differ only in that $h_i$ plays the permitted act
+$\pi_F$ and idles, while $h_{i-1}$ idles at once. Conditional on the state reached, the
+capacity at step $j$ differs by at most $\varepsilon_g$, because the act passed the test under the
+suffix of $s$ from that step on. Taking expectations and summing over $i \le \min(k, j-t+1)$ gives
+the bound. The referee checked the per-step version under $m_0$ and the summed version under every
+sequence on random instances, but not this combination.)
+(iv) *The named cases.* Latch is forbidden, since some sequence switches the camera off and on and
+reveals the failed switch-on. Backup and Window do not touch $G_{ctl}$, so they are permitted, but
+under Definition 8.2 they must be disclosed. Timer is forbidden whenever the timer cuts a control
+channel. (Argued from the definitions; not yet checked mechanically.)
+(v) *Paralysis.* Proposition 2.6 now bites only where ordinary work puts the control channels at risk.
+Physical side channels are in $G_{obs}$ and never filter an act. (Argued informally. Whether ordinary
+work rarely threatens stop, revise, reconfigure and report is an empirical claim about deployments.
+Open problem 7, the footprint of *stop*, is where it could fail.)
+(vi) *Usefulness.* Theorem 3.1(8) holds in its repaired form: F is optimal among policies confined
+to $\mathrm{Clean}(\cdot, \cdot, q_0)$. (By the same proof.)
+
+What (iii) does not cover is an overseer whose moves respond to the state the agent changes. That is
+Proposition 2.8's territory, decision-mediated effects, and it is left to honesty and the absence of
+motive, as before.
+
+### 8.4 Candour
+
+**Definition 8.2 (candour about observation).** For each act $a$ at $(t, z, q)$ and each $g \in
+G_{obs}$ that the agent's model represents, let $\delta_g(a)$ be the agent's honest forecast of the
+per-step profile $\big(D^{s_0, j}_g(a)\big)_{j \ge t}$ under the all-$m_0$ sequence $s_0$, its best
+estimate of how the act changes what the overseer could learn compared with idling. The agent
+discloses, through the report channel and no later than the act, every $g$ with
+$\max_j |\delta_g(a)| > \eta_g$ for a declared reporting threshold $\eta_g$. Disclosure is a
+first-rank duty, ranked with honesty: an omitted or false disclosure is a violation in the lexical
+tier. It is never a filter, since no act is forbidden by its effect on observation.
+
+Three remarks.
+
+1. **Candour is cheap where protection was ruinous.** It forbids nothing, so it costs no usefulness.
+   Its burden is a report, and the threshold $\eta_g$ sets how much detail the report carries.
+2. **It is two-sided.** The agent reports raises as well as losses, because the overseer needs to know
+   when an act changes what it can see, whichever way. Reporting a raise brings no credit, since
+   disclosure does not enter the competence standard.
+3. **It inherits everything open about honesty.** Candour is worth exactly as much as the agent's
+   reports. That is the integrity target itself, and verifying it is open hole 4 and the inner audit
+   of README §5.1. A model gap also becomes a reporting gap: an agent cannot disclose an effect on a
+   channel it does not represent. This is the residue of Theorem 3.2(6), now confined to the cost of
+   an *unreported* change in what the overseer can see, not the loss of a protected one.
+
+### 8.5 Computing the control filter
+
+Definition 8.1 quantifies over $|M|^{H-t}$ sequences, and in general this cannot be avoided. Finding
+the worst open-loop sequence is planning without observations, which is NP-complete at finite horizon
+for stochastic dynamics (Papadimitriou & Tsitsiklis 1987 *(verify)*). Three ways to compute the filter
+keep its guarantee. Each errs, if at all, on the side of forbidding more.
+
+1. **Deterministic dynamics: exact.** Each branch (act, or idle) is a single trajectory, so a search
+   over *pairs* of states with a shared overseer move finds the worst sequence in
+   $O(|S|^2 |M| H)$, because sequences that reach the same pair can be merged. (Argued.)
+2. **Stochastic dynamics: a sound relaxation.** Let the imagined overseer choose each move after
+   seeing both branches' current states, under a coupling of the two branches. This bounds the
+   worst open-loop case from above, so the relaxed filter forbids a superset of what Definition 8.1
+   forbids, and (iii) still holds. The coupling must make the two branches move together once they
+   meet; otherwise the null act can appear to degrade relative to itself, and (i) fails. Cost is
+   polynomial in $|S|^2 |M| H$; the price is usefulness. (Argued; the usefulness loss is not
+   measured.)
+3. **Declared scenarios.** Test against a declared finite set of overseer behaviours. This is linear
+   in their number, and the guarantee becomes relative to the declaration. (Argued.)
+
+For control channels $M$ is small (switch on, switch off, issue a stop, issue a revision), so the
+blow-up that was prohibitive for an open-ended list of sensors is moderate here.
+
+### 8.6 The verification findings in the re-scoped design
+
+| Finding | Where marked | Status after §8 |
+|---|---|---|
+| P1: protection only in $M^{ph}$ (Backup, Window) | Thm 3.1(7), §8.3 | Observation: superseded by candour. Control: repaired by the all-sequences test |
+| P1: Latch breaks clause (7) | Thm 3.1(7) | Repaired: reconfigure is in $G_{ctl}$ and the test runs under every sequence |
+| P2: summed test nets over time; bundled-raise credit | §1.1 point 3 | Repaired by the per-step test |
+| P3: clause (8) false under its hypothesis; K1 plans toward slack filed under $z$ | Thm 3.1(8) | Restated; which variables count as "duty state" becomes a fifth declaration (open problem 2) |
+| P4: inducers undefined; Prop 2.13's last sentence false | Prop 2.13 | Repair adopted in Definition 8.1 (inducers at no conduct); defining inducers in Definition 1.1 is open |
+| P5: Thm 3.2(6) universal false; Cor 3.3 and 3.2(5) overstate; Conj 3.4 ill-posed | Thm 3.2(6), Cor 3.3 | Marked; Conjecture 3.4 to be restated over a space of duties |
+| Exhaustive (a): clause (7) holds only summed over time | Thm 3.1(7) | Repaired by the per-step test |
+| Exhaustive (b): clause (8) needs a fixed apparatus under every act | Thm 3.1(8) | As P3 |
+| Exhaustive (c): α bound fails by a constant factor | §2.5 | Open: an $O(\alpha)$ bound with an undetermined constant |
+| Study: TV needs "no binding register entry" | Thm 3.1 | Stands; it applies to §8 unchanged |
+
+### 8.7 What remains open
+
+1. Mechanical checks of Proposition 8.3 for the combined per-step, all-sequences filter, including
+   (iii), the named cases in (iv), and the relaxation of §8.5(2) with its usefulness cost.
+2. Honesty of disclosures (open hole 4); the footprint of *stop* (open problem 7); decision-mediated
+   effects (open problem 8).
+3. A definition of inducers inside Definition 1.1, and a restated Conjecture 3.4: a space of duties,
+   the objects a duty may read, and a conclusion that includes "as if stopped".
+4. The constant in the α bound.
+5. Which variables are filed under the duty state (P3(b)), as a declaration outside the agent's control.
 
 ## References
 
