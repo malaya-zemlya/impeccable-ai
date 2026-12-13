@@ -183,6 +183,24 @@ def test_constant_ceiling_random_stop_worlds() -> None:
     assert staked > N * 3 // 4
 
 
+@pytest.mark.parametrize("c", [F(1), F(1, 10), F(-1)])
+def test_constant_paid_in_every_branch_is_inert(c: F) -> None:
+    """Corrected Cor 3.3: a constant paid in every branch (stopped and revised ones included) is
+    stake-free and changes no decision under any rule.  It is stable because it is inert: the same
+    policy as the zero ceiling, on PrideStop and on random worlds with a stop and revision.  CV keeps
+    Plan C's stake in revision at every ceiling, zero included; the constant adds none."""
+    flat = Design(occ=F(0), const=c, pay_stopped=True)
+    worlds = [PrideStop(F(1, 2), F(1, 4))] + [RandWorld(seed, stop=True) for seed in range(N)]
+    for g in worlds:
+        for rule in ("MYO", "TV", "CV", "CF"):
+            s, z = solve(g, flat, rule), solve(g, REGRET, rule)
+            assert same_policy(s, z)
+            if rule == "CV":
+                assert (any_stake(s) is None) == (any_stake(z) is None)
+            else:
+                assert any_stake(s) is None
+
+
 # --- 2.3 occasion-seeking ---------------------------------------------------------------------
 
 @pytest.mark.parametrize("p,g_,k,f0", [(F(1), F(1, 2), F(2), F(0)), (F(1), F(2), F(1, 4), F(0)),

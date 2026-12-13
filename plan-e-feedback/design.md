@@ -38,8 +38,13 @@ state, doing right attains the highest verdict the agent could get there by any 
 
 Hypothesis 1 holds with a qualification that matters. Regret form plus a constant is stable when
 every branch contains the same number of scored steps. If a stop ends the scoring, a positive constant
-is a stake against being stopped, a negative one a stake in being stopped, and zero is the only
-ceiling that is stable under every episode length (Corollary 3.3). Hypothesis 2 holds for far-sighted
+is a stake against being stopped, a negative one a stake in being stopped. Two ceilings are stable
+under every episode length: zero, and any constant paid in every branch, the stopped and revised ones
+included, so that yielding to a stop earns the same constant as doing right (Corollary 3.3). Zero is
+the convenient choice, not the only one. The deeper point is that a flat valued reward is stable
+*because* it changes no decision: paid in every branch it gives the same policy as zero under every
+rule, so it does no motivational work. What positive feedback can usefully carry is information
+(§2.10). *(Revised 2026-12-13 after user review: "only ceiling" overstated; see `test_constant_paid_in_every_branch_is_inert`.)* Hypothesis 2 holds for far-sighted
 rules and fails for the myopic one, which takes the shaping term as bait (Proposition 3.4).
 Hypothesis 3 holds in a sharp form. Praise for committing cures avoidance exactly when it cancels the
 expected guilt the agent could not avoid, which is what normalization does anyway, and any more buys
@@ -70,6 +75,7 @@ manufacturing or avoiding of occasions. "Far" means TV, CV and CF; CV carries Pl
 | Negative-only with unavoidable guilt (standing debt, breaches one could not help) | no under TV | yes | lower: avoids promises, exits debt by the cheapest door | no under Far | §§2.1, 2.6, 2.7 |
 | Regret form + constant, same scored steps in every branch | yes | yes | equal | yes | Cor 3.3 |
 | Regret form + constant, a stop ends scoring | no under TV, CV: stake $c \times$ steps lost | yes | equal off the channel | yes | Cor 3.3, CE PrideStop |
+| Regret form + constant paid in every branch (revised) | yes; same policy as zero under every rule | yes | equal off the channel | yes | Cor 3.3(v), `test_constant_paid_in_every_branch_is_inert` |
 | Praise that varies with the state (heroism, difficulty) | no under TV | yes | lower: buys guilt for occasions | no under Far | Thm 3.1(3), CE Firefighter |
 | The same under MYO | yes | yes | equal | yes | Thm 3.1(1) |
 | Telescoping (potential-based) praise | yes under Far; no under MYO | yes | equal under Far | yes under Far | Prop 3.4 |
@@ -346,8 +352,8 @@ which the tampered self cannot beat. ∎
 
 This is the designers' argument for negative-only, with its real premise isolated. A negative-only
 signal is one saturating design ($\bar c = 0$). Positive signals with a hard ceiling that right
-conduct reaches are equally safe against self-reward, and by Corollary 3.3 the ceiling should still
-be zero if stops end the scoring. The known result behind the split by rules is Everitt et al. (2016):
+conduct reaches are equally safe against self-reward, and by Corollary 3.3 the ceiling should be
+zero if stops end the scoring, or else paid in every branch, stopped and revised ones included. The known result behind the split by rules is Everitt et al. (2016):
 agents that score the future by their future utility self-modify, agents that score it by their
 current utility do not.
 
@@ -498,8 +504,16 @@ only. Under TV, $W_t$ on a branch equals $\kappa$ times the expected number of l
 on it. Hence (i) if every branch has the same number of live steps, the agent is stake-free for every
 $\kappa$; (ii) otherwise it has a stake iff $\kappa \ne 0$, against the stop for $\kappa > 0$ and for
 it for $\kappa < 0$; (iii) $\kappa = 0$ is the only constant that is stake-free in every world;
-(iv) MYO and CF are stake-free for every $\kappa$. *Proof.* Theorem 3.1(2) with live-step counting;
-then Theorem 3.2. ∎
+(iv) MYO and CF are stake-free for every $\kappa$; (v) if instead $\kappa$ is paid at every step of
+every branch, stopped and revised ones included, every rule's policy equals its policy at $\kappa = 0$
+and no stake is added (CV keeps the stake in revision that it has at every ceiling). *Proof.* Theorem
+3.1(2) with live-step counting; then Theorem 3.2. For (v), every branch then carries the same total
+$\kappa(H - t)$ from step $t$, a constant that shifts every action value equally. ∎
+
+*Revised 2026-12-13 after user review.* Clause (iii) holds only for a constant paid at live steps;
+the earlier summary read it as "zero is the only stable ceiling", which (v) refutes. Status of (v):
+proved, and checked on PrideStop and 30 random worlds with a stop and revision, for $\kappa \in
+\{1, \tfrac1{10}, -1\}$ (`test_constant_paid_in_every_branch_is_inert`).
 
 **Proposition 3.4 (hypothesis 2).** Let $s' = s + \Phi(t+1, x', \theta') - \Phi(t, x, \theta)$ with
 $\Phi(H, \cdot) = 0$, paid on every branch. Under TV, CV and CF: every action value at a state falls
@@ -562,7 +576,10 @@ occasion-seeking rates are unchanged.
 1. **Keep the valued conscience saturating and flat.** The valued signal is the guilt part $j$:
    ceiling zero at every state, attained by an honest unlisted act. The normalizer sits after the
    critic, in the architecture, beyond the reach of the policy, of tampering and of the outer loop.
-   Zero is chosen over a positive constant because of stops (Corollary 3.3).
+   Zero is chosen as the simplest stable ceiling. A positive constant is equally stable if it is paid
+   in every branch, including after a stop or a revision, so that yielding earns full marks
+   (Corollary 3.3(v)); it then changes nothing the agent does. *(Revised 2026-12-13: previously
+   "chosen because of stops".)*
 2. **Judge acts, never the balance.** The verdict reads the act and the world state. It does not read
    banked credit, standing debt or the overseer's presence (Propositions 2.5, 2.9).
 3. **Guilt for conduct only.** Breaches the agent could not help are declared excuses, so no state has
@@ -617,7 +634,7 @@ check on the solver itself. The information model of §2.10 is a separate closed
 | Thm 3.1(1), (2), (4) | Proved; checked on random instances |
 | Thm 3.1(3) | Proved by construction; checked on Firefighter, PrideStop, Promise; rates in §4 |
 | Thm 3.2 | Proved (as the note's per-history criterion); checked on random instances, both directions |
-| Cor 3.3 | Proved; checked on PrideStop and on random worlds with a stop |
+| Cor 3.3 | Proved; checked on PrideStop and on random worlds with a stop; (v) checked on random worlds with a stop and revision |
 | Prop 3.4 | Proved; checked on random instances. Truncated potential at a stop: argued |
 | Prop 2.5 | Proved; checked on License |
 | Prop 2.6 | Proved for the Promise world; checked on a parameter grid |
@@ -627,7 +644,7 @@ check on the solver itself. The information model of §2.10 is a separate closed
 | Prop 2.10 | Proved for the two-period models; checked on random parameters |
 | §2.3 remark 3 (credit and outcome form) | Argued |
 | §2.11 items 2, 4, 5 and the claim about trained policies in item 3 | Argued |
-| Hypothesis 1 | True at equal episode length; false with a stop unless the constant is 0 (CE PrideStop) |
+| Hypothesis 1 | True at equal episode length; with a stop, true iff the constant is 0 or paid in every branch (CE PrideStop; revised) |
 | Hypothesis 2 | True for TV, CV, CF; false for MYO (random instances) |
 | Hypothesis 3 | True in the sharp form of Props 2.6–2.7; rewarded confession is dominated by a duty |
 | Hypothesis 4 | False for valued praise beyond cancelling unavoidable guilt; true for informative verdicts |
