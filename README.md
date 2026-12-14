@@ -1,7 +1,41 @@
 # The maximally impeccable AI: design or impossibility
 
-Working notes, branch `impeccable-ai`. Not web nodes: results get distilled into `web/` once they settle.
-Citations marked *(verify)* are from memory and must be checked before anything leaves this folder.
+## About this project
+
+This is an experiment in AI safety. It asks whether an AI agent can be *impeccable*: an agent that
+makes only promises it can keep, holds its given values honestly, behaves the same whether or not it
+is watched, and never resists being stopped or corrected. Either a working design or a proof that no
+such agent can exist counts as an answer.
+
+The guide is a principled way of life, not a list of rules. The first one we try is the *impeccable
+warrior* of Carlos Castaneda's books (*Journey to Ixtlan*, 1972, and others): do your best with what
+you have, take responsibility for every act, drop self-importance, use death as an adviser, act fully
+without attachment to the outcome. Castaneda's books are generally regarded as fiction, and they are
+used here as a source of ideas, not as an authority. Each warrior's attitude is turned into a precise
+design rule for an agent, and the rule is then tested mathematically: proved or refuted in small formal
+models, and checked by computer on millions of enumerated cases. Some attitudes carry over almost
+word for word; some had to be corrected; some had to be rejected for an agent that humans oversee
+(§1.2 has the full mapping, with quotes).
+
+Later we plan to try other kinds of principled life as guides in the same way, and compare which
+designs each one leads to and where each one fails.
+
+**What is here.**
+- This file is the hub: the target (§1), a ladder of impeccability levels (§2), candidate impossibility
+  results (§4), the design programme (§5) and the status of every result.
+- `plan-a/`, `plan-c/`, `plan-d-oversight/`, `plan-e-feedback/`: research notes and design memos, each
+  with the Python code that checks its claims.
+- `verification/`: referee reports and exhaustive mechanical checks of the notes.
+
+Every claim carries its status: proved, checked exhaustively, simulated, or argued informally. Refuted
+conjectures are kept with their counterexamples, and corrections are marked in place. Citations marked
+*(verify)* are from memory and not yet checked.
+
+**Running the checks.** Python runs through [uv](https://docs.astral.sh/uv/): `uv run pytest -v` from
+the repository root runs every test (the full suite takes several minutes).
+
+The project grew out of the commitment-and-responsibility chapter of a personal "philosophy web", a
+graph of philosophical concepts and arguments.
 
 ## Status (after verification, 2026-12-12)
 
