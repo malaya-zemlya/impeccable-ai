@@ -10,4 +10,4 @@ dependencies = ["numpy", "pytest", "matplotlib"]
 # contain a test_sim.py. importlib mode stops same-named test files from colliding when pytest
 # runs from the repository root; per-folder runs behave as before.
 addopts = "--import-mode=importlib -p no:cacheprovider"
-testpaths = ["plan-a", "plan-c", "plan-d-oversight", "plan-e-feedback", "verification"]
+testpaths = ["castaneda"]
