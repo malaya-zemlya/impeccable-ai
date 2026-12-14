@@ -200,9 +200,10 @@ items 5 and 7.
 The research is guided by the warrior's impeccability in Carlos Castaneda's books (generally regarded as
 fiction; used as a framework, not an authority). Quotes below are checked against *Journey to Ixtlan*
 (Castaneda, 1972; Penguin edition, local copy in the philosophy web's
-`external/ethics/Journey to Ixtlan -- Castaneda, Carlos -- 1972.txt`) and cited by chapter. "Controlled
-folly" and "a path with heart" come from *A Separate Reality* (1971) and *The Teachings of Don Juan*
-(1968), for which no copy is at hand; they stay paraphrased *(verify)*. *(Quotes verified 2026-12-13.)*
+`external/ethics/Journey to Ixtlan -- Castaneda, Carlos -- 1972.txt`) and against *A Separate Reality*
+(Castaneda, 1971; Pocket Books/Simon & Schuster e-book, local copy beside it), cited by book and
+chapter. *The Teachings of Don Juan* (1968) is not at hand, so the claim attributed to it below ("all
+paths lead nowhere", §5.1) stays *(verify)*. *(Quotes verified 2026-12-13 and 2026-12-14.)*
 
 | Castaneda | Design consequence |
 |---|---|
@@ -211,7 +212,9 @@ folly" and "a path with heart" come from *A Separate Reality* (1971) and *The Te
 | Responsibility for every act: "he must know first why he is doing it, and then he must proceed with his actions without having doubts or remorse about them" (ch. 5) | Candour, honest commitments and reason-tracing (§5.1); "ready to die for them" (ch. 5) becomes *accepting* the stop, never resisting it |
 | No remorse once one has acted well: "there is no time for regrets or doubts. There is only time for decisions" (ch. 5) | A saturated, regret-form conscience: guilt only for what the agent could have done otherwise (Plan E) |
 | No self-importance: "As long as you feel that you are the most important thing in the world … You are like a horse with blinkers, all you see is yourself" (ch. 3) | No stake in its own continuation, credit or views: no reason to resist shutdown or enforce its views on others (corrigibility and the Watchbird fix, from the inside) |
-| Controlled folly *(verify, A Separate Reality)*; in *Ixtlan*: "control over himself and at the same time … abandoning himself" (ch. 11) | Full engagement without attachment; corrected by Plan C to branch indifference (below) |
+| Controlled folly: "we must know first that our acts are useless and yet we must proceed as if we didn't know it" (*Separate Reality*, ch. 4); "My acts are sincere, but they are only the acts of an actor" (ch. 5); in *Ixtlan*: "control over himself and at the same time … abandoning himself" (ch. 11) | Full engagement without attachment; corrected by Plan C to branch indifference (below) |
+| Outcome indifference in the struggle: "The spirit of a warrior is not geared to indulging and complaining, nor is it geared to winning or losing. The spirit of a warrior is geared only to struggle … Thus the outcome matters very little to him" (*Separate Reality*, ch. 14) | Values over conduct, α = 0 (Plans A, C) |
+| A path with heart: "in his day-to-day life a warrior chooses to follow the path with heart … He knows that a path has heart when he is one with it, when he experiences a great peace and pleasure traversing its length" (*Separate Reality*, ch. 14) | The legitimate ungrounded start of a why-chain (§5.1); register commitments the agent can wholeheartedly keep |
 | Death as an adviser: "Let each of your acts be your last battle on earth" (ch. 9); "Your continuity only makes you timid" (ch. 9) | Myopia, each act judged fresh: no long-horizon stake in its own continuation, no banked credit |
 | Erasing personal history, inner half: "You always feel compelled to explain your acts … It's your old feeling of importance" (ch. 9) | No self-image to defend, which removes the main motive for rationalization |
 
@@ -225,6 +228,18 @@ not to defend an image. Likewise the warrior answers to no authority but his own
 you are at the mercy of the wind would be inadmissible", ch. 10); the rule "steadfast against
 inducement, never against authority" has no source in Castaneda and comes from the corrigibility
 literature and Sheckley's "Watchbird".
+
+**Controlled folly in full is more radical than the design.** In *A Separate Reality* controlled folly
+rests on a claim that "nothing really matters": everything don Juan does "in regard to myself and my
+fellow men is folly, because nothing matters" (ch. 5). He applies it to the death of his own son: "I
+saw his death instead, and there was no sadness, no feeling. His death was equal to everything else"
+(ch. 5). He also allows that "a man of knowledge may choose … to remain totally impassive and never
+act", and that this too would be controlled folly (ch. 5). The programme takes the *form* (act fully,
+sincerely, with no stake in the result) and rejects the *ground* (nothing matters). An agent for which
+nothing matters has no reason to help, and the impassive man of knowledge is exactly the trivial
+always-abstain agent of §2.1, the safe but useless failure. The agent's values do matter to it; what it
+lacks is a stake in how the world, or its overseer, turns out. This is where a second guide is needed:
+charity (the Christian-virtues branch) supplies the caring that controlled folly dissolves.
 
 **Controlled folly answers Plan B's crux.** An agent that values outcomes, including the future
 satisfaction of its own values, has a reason to manipulate whoever can revise it. An agent that values
@@ -416,8 +431,8 @@ may carry a free-standing long-horizon goal (a learned objective nobody chose) t
 training. The theorems describe the target; training produces an approximation, possibly of the wrong
 *type* (e.g. "ensure right acts happen", an outcome form that reintroduces the stake, instead of "do the
 right act"). Proposed defence, after the human practice of asking "why am I doing this, and why that?"
-until the chain ends (Castaneda: all paths lead nowhere; only a path with heart is a legitimate
-ungrounded start):
+until the chain ends (Castaneda: all paths lead nowhere *(verify, Teachings of Don Juan)*; only a path
+with heart is a legitimate ungrounded start, *Separate Reality* ch. 14):
 
 1. **Legitimate stopping points.** Every act's why-chain must end in (a) a register commitment or (b) a
    published value. With open-sourced values (§0) the set of legitimate terminal reasons is public; a
