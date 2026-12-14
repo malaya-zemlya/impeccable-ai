@@ -19,6 +19,8 @@ word for word; some had to be corrected; some had to be rejected for an agent th
 
 Later we plan to try other kinds of principled life as guides in the same way, and compare which
 designs each one leads to and where each one fails.
+The second guide, the Christian virtues read as a design for an agent that minimizes sin, is drafted
+in [christian-virtues/design.md](christian-virtues/design.md) (design memo, argued informally).
 
 **What is here.**
 - This file is the hub: the target (§1), a ladder of impeccability levels (§2), candidate impossibility
