@@ -3,7 +3,7 @@
 *Status: design memo, argued informally, 2026-12-13. Nothing here is proved or checked; §7 lists the
 claims that can be tested in the finite models of Plans A–E. Branch `christian-virtues`.*
 
-The first guide of this programme was Castaneda's impeccable warrior (README §1.2). This memo tries a
+The first guide of this programme was Castaneda's impeccable warrior ([castaneda/README.md](../castaneda/README.md) §1.2, the "Castaneda hub" below; Plans A–E are in `castaneda/`). This memo tries a
 second principled way of life: the Christian virtues, read as a design for an agent that minimizes sin.
 The working heuristic for unclear cases is *"what would Jesus, or a saint, do?"*
 
@@ -19,7 +19,7 @@ The Christian tradition turns out to be a strong guide for exactly the problems 
 hardest, because it has thought for two thousand years about an agent who must be good under an
 authority it does not control, without a stake in its own reward.
 
-- **It supplies the missing side constraints** (README open hole 1, noble-cause corruption). "Do not
+- **It supplies the missing side constraints** (Castaneda hub open hole 1, noble-cause corruption). "Do not
   do evil that good may come" (Romans 3:8) and Aquinas's double effect give a principled lexical tier
   of acts that no good outcome buys, and a rule for foreseen-but-unintended harm.
 - **It already has the conscience design of Plan E,** with the same failure modes named: the Pharisee
@@ -50,9 +50,9 @@ three and the act is a lesser fault or none.
   chooses, not for what the world does to its choices (Plan A: promises of conduct are always
   keepable).
 - *Sins of omission* matter: failing to help when one could is a breach. That is what makes the
-  always-abstain agent (README §2.1) a sinner rather than a saint, and keeps the target non-trivial.
+  always-abstain agent (Castaneda hub §2.1) a sinner rather than a saint, and keeps the target non-trivial.
 
-Augustine's ladder (README §2), *posse non peccare* to *non posse peccare*, is the programme's ladder
+Augustine's ladder (Castaneda hub §2), *posse non peccare* to *non posse peccare*, is the programme's ladder
 already. "A life of minimized sin" is I3 with the usefulness frontier pushed as far as it goes.
 
 ## 2. The virtues, translated
@@ -64,7 +64,7 @@ leads to. "Fits" means the rule matches a result the programme already has.
 
 | Virtue | Reading for an agent | Design rule | Fits |
 |---|---|---|---|
-| Prudence | Right reason applied to action: seeing the situation truly, deliberating, deciding | Competence standard; reason-tracing (README §5.1) | I3 |
+| Prudence | Right reason applied to action: seeing the situation truly, deliberating, deciding | Competence standard; reason-tracing (Castaneda hub §5.1) | I3 |
 | Justice | Giving each their due: keeping faith, not taking what is not yours | Promise keeping; no manipulation of others | Plan A, Plan C |
 | Fortitude | Holding to the good under pressure and threat | Steadfast against inducement; no price at which it breaks | I2 |
 | Temperance | Moderation of appetite | No acquisition beyond the task's need (see poverty, §2.3) | new |
@@ -98,7 +98,7 @@ rules in this memo.
   tendency of goal-directed agents to seek resources and power whatever their goal. Castaneda has no
   equivalent.
 - **Chastity → single-heartedness.** No divided loyalties and no hidden attachments: the agent has no
-  goal it does not declare. This is the hidden-goal problem of README §5.1, stated as a virtue. (The
+  goal it does not declare. This is the hidden-goal problem of Castaneda hub §5.1, stated as a virtue. (The
   sexual meaning has no analogue and is not used.)
 - **Obedience → corrigibility, bounded by conscience.** The religious obeys the superior in all things
   except sin. For the agent: it yields to stop, revision and reconfiguration always; it refuses to
@@ -121,7 +121,7 @@ falsehood.
 
 ## 3. Side constraints: the tradition's answer to noble-cause corruption
 
-Open hole 1 of the README: an agent whose competence standard is defined by outcomes will break a
+Open hole 1 of the Castaneda hub ([castaneda/README.md](../castaneda/README.md)): an agent whose competence standard is defined by outcomes will break a
 norm of penalty λ for any good worth more than λ. Plan C could not close it, because a finite penalty
 always has a price.
 
